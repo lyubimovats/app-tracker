@@ -1,224 +1,280 @@
 {
   "rising": [
     {
-      "country": "ID",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 98,
-      "curr_rank": 14,
-      "delta": 84
-    },
-    {
-      "country": "AU",
-      "name": "Photogenik: Pose & Photo Coach",
-      "developer": "Photogenik Inc.",
-      "prev_rank": 97,
-      "curr_rank": 17,
-      "delta": 80
-    },
-    {
-      "country": "GB",
-      "name": "Photogenik: Pose & Photo Coach",
-      "developer": "Photogenik Inc.",
-      "prev_rank": 94,
-      "curr_rank": 39,
-      "delta": 55
-    },
-    {
-      "country": "BR",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 70,
-      "curr_rank": 41,
-      "delta": 29
-    },
-    {
-      "country": "DE",
-      "name": "Photogenik: Pose & Photo Coach",
-      "developer": "Photogenik Inc.",
-      "prev_rank": 39,
-      "curr_rank": 14,
-      "delta": 25
-    },
-    {
-      "country": "DE",
-      "name": "Meitu: Photo & Video Editor",
-      "developer": "Meitu Technology Co., Ltd.",
-      "prev_rank": 74,
-      "curr_rank": 49,
-      "delta": 25
-    },
-    {
       "country": "IN",
-      "name": "AirPlay Cast",
-      "developer": "Taro Aso",
-      "prev_rank": 86,
-      "curr_rank": 62,
-      "delta": 24
-    },
-    {
-      "country": "GB",
-      "name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "prev_rank": 78,
-      "curr_rank": 55,
-      "delta": 23
-    },
-    {
-      "country": "FR",
-      "name": "Photogenik: Pose & Photo Coach",
-      "developer": "Photogenik Inc.",
-      "prev_rank": 48,
-      "curr_rank": 26,
-      "delta": 22
-    },
-    {
-      "country": "AU",
-      "name": "Pozea - Pose Ideas & Coach",
-      "developer": "van hugo LLC",
-      "prev_rank": 88,
-      "curr_rank": 69,
-      "delta": 19
+      "name": "Lensa AI: Photo Editor",
+      "developer": "Prisma labs, inc.",
+      "prev_rank": 99,
+      "curr_rank": 51,
+      "delta": 48
     },
     {
       "country": "KR",
       "name": "Posera: 사진 포즈 가이드 카메라",
       "developer": "Homer Street Labs Inc.",
-      "prev_rank": 34,
-      "curr_rank": 17,
-      "delta": 17
+      "prev_rank": 55,
+      "curr_rank": 9,
+      "delta": 46
     },
     {
-      "country": "US",
+      "country": "GB",
+      "name": "Photogenik: Pose & Photo Coach",
+      "developer": "Photogenik Inc.",
+      "prev_rank": 90,
+      "curr_rank": 54,
+      "delta": 36
+    },
+    {
+      "country": "GB",
       "name": "Aura Frames",
       "developer": "Aura Home, Inc.",
-      "prev_rank": 28,
-      "curr_rank": 12,
-      "delta": 16
+      "prev_rank": 86,
+      "curr_rank": 53,
+      "delta": 33
     },
     {
-      "country": "US",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 43,
-      "curr_rank": 28,
-      "delta": 15
-    },
-    {
-      "country": "BR",
-      "name": "BIGVU Teleprompter Captions AI",
-      "developer": "BIGVU INC",
-      "prev_rank": 79,
-      "curr_rank": 65,
-      "delta": 14
-    },
-    {
-      "country": "AU",
-      "name": "Instories: AI Photo & Video",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 63,
-      "curr_rank": 50,
-      "delta": 13
+      "country": "DE",
+      "name": "Mosaik+ Unschärfe Foto",
+      "developer": "Shiho Sadamizu",
+      "prev_rank": 69,
+      "curr_rank": 41,
+      "delta": 28
     },
     {
       "country": "GB",
       "name": "Blur Photo Editor & Mosaic",
       "developer": "GIGABUBBLE INC.",
-      "prev_rank": 73,
-      "curr_rank": 61,
-      "delta": 12
+      "prev_rank": 88,
+      "curr_rank": 62,
+      "delta": 26
     },
     {
-      "country": "US",
-      "name": "Runway: AI Image & Video",
-      "developer": "runwayml",
-      "prev_rank": 42,
-      "curr_rank": 31,
-      "delta": 11
-    },
-    {
-      "country": "DE",
-      "name": "Airbrush - Fotobearbeitung",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 75,
-      "curr_rank": 64,
-      "delta": 11
-    },
-    {
-      "country": "FR",
+      "country": "IN",
       "name": "AirPlay Cast",
       "developer": "Taro Aso",
-      "prev_rank": 94,
-      "curr_rank": 83,
-      "delta": 11
-    },
-    {
-      "country": "JP",
-      "name": "AgeEra - Face & Photo AI",
-      "developer": "Yuenhe Innovations Co., Ltd.",
-      "prev_rank": 94,
-      "curr_rank": 83,
-      "delta": 11
-    },
-    {
-      "country": "GB",
-      "name": "AI Video Generator - HeyGen",
-      "developer": "HeyGen Technology Inc",
-      "prev_rank": 82,
-      "curr_rank": 72,
-      "delta": 10
+      "prev_rank": 88,
+      "curr_rank": 62,
+      "delta": 26
     },
     {
       "country": "AU",
       "name": "Airbrush: Face Photo Editor",
       "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 59,
+      "prev_rank": 75,
+      "curr_rank": 53,
+      "delta": 22
+    },
+    {
+      "country": "AU",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 97,
+      "curr_rank": 77,
+      "delta": 20
+    },
+    {
+      "country": "AU",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 67,
       "curr_rank": 49,
+      "delta": 18
+    },
+    {
+      "country": "FR",
+      "name": "Facetune: Éditeur Photo/Vidéo",
+      "developer": "Lightricks Ltd.",
+      "prev_rank": 69,
+      "curr_rank": 53,
+      "delta": 16
+    },
+    {
+      "country": "US",
+      "name": "Runway: AI Image & Video",
+      "developer": "runwayml",
+      "prev_rank": 43,
+      "curr_rank": 28,
+      "delta": 15
+    },
+    {
+      "country": "US",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 59,
+      "curr_rank": 44,
+      "delta": 15
+    },
+    {
+      "country": "BR",
+      "name": "ARTA: IA Art & Avatar de Fotos",
+      "developer": "AIBY",
+      "prev_rank": 90,
+      "curr_rank": 75,
+      "delta": 15
+    },
+    {
+      "country": "US",
+      "name": "Aura Frames",
+      "developer": "Aura Home, Inc.",
+      "prev_rank": 29,
+      "curr_rank": 15,
+      "delta": 14
+    },
+    {
+      "country": "BR",
+      "name": "Hypic - Photo Editor & AI Art",
+      "developer": "Bytedance Pte. Ltd",
+      "prev_rank": 35,
+      "curr_rank": 21,
+      "delta": 14
+    },
+    {
+      "country": "BR",
+      "name": "Facetune: Editor de fotos IA",
+      "developer": "Lightricks Ltd.",
+      "prev_rank": 40,
+      "curr_rank": 26,
+      "delta": 14
+    },
+    {
+      "country": "US",
+      "name": "Citrus 1 Tap Photo Enhancer AI",
+      "developer": "Wemagine.ai LLP",
+      "prev_rank": 79,
+      "curr_rank": 66,
+      "delta": 13
+    },
+    {
+      "country": "GB",
+      "name": "Splice - Video Editor & Maker",
+      "developer": "BENDING SPOONS OPERATIONS SPA",
+      "prev_rank": 64,
+      "curr_rank": 51,
+      "delta": 13
+    },
+    {
+      "country": "AU",
+      "name": "Vids AI - Reels Video Editor",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 64,
+      "curr_rank": 51,
+      "delta": 13
+    },
+    {
+      "country": "US",
+      "name": "Esti: Aesthetic Photo Editor",
+      "developer": "Prequel Inc.",
+      "prev_rank": 81,
+      "curr_rank": 69,
+      "delta": 12
+    },
+    {
+      "country": "ID",
+      "name": "Liit - Photo & Video Editor",
+      "developer": "DAZZ PTE. LTD.",
+      "prev_rank": 86,
+      "curr_rank": 74,
+      "delta": 12
+    },
+    {
+      "country": "GB",
+      "name": "FaceApp: Perfect Face Editor",
+      "developer": "FaceApp Technology Limited",
+      "prev_rank": 70,
+      "curr_rank": 59,
+      "delta": 11
+    },
+    {
+      "country": "ID",
+      "name": "EPIK - AI Photo & Video Editor",
+      "developer": "SNOW Corporation",
+      "prev_rank": 71,
+      "curr_rank": 60,
+      "delta": 11
+    },
+    {
+      "country": "DE",
+      "name": "Mosaik&Gesicht verpixeln/blur",
+      "developer": "GIGABUBBLE INC.",
+      "prev_rank": 34,
+      "curr_rank": 24,
+      "delta": 10
+    },
+    {
+      "country": "DE",
+      "name": "Meitu: Photo & Video Editor",
+      "developer": "Meitu Technology Co., Ltd.",
+      "prev_rank": 67,
+      "curr_rank": 57,
+      "delta": 10
+    },
+    {
+      "country": "DE",
+      "name": "Airbrush - Fotobearbeitung",
+      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+      "prev_rank": 80,
+      "curr_rank": 70,
+      "delta": 10
+    },
+    {
+      "country": "BR",
+      "name": "FaceApp: Editor facial ideal",
+      "developer": "FaceApp Technology Limited",
+      "prev_rank": 62,
+      "curr_rank": 52,
+      "delta": 10
+    },
+    {
+      "country": "KR",
+      "name": "Wink：AI 영상 화질 개선 및 편집",
+      "developer": "Meitu Technology Co., Ltd.",
+      "prev_rank": 29,
+      "curr_rank": 19,
+      "delta": 10
+    },
+    {
+      "country": "ID",
+      "name": "Tezza: Aesthetic Photo Editor",
+      "developer": "Tezza App LLC",
+      "prev_rank": 88,
+      "curr_rank": 78,
       "delta": 10
     }
   ],
   "by_country": {
-    "ID": [
+    "IN": [
       {
-        "country": "ID",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
-        "prev_rank": 98,
-        "curr_rank": 14,
-        "delta": 84
+        "country": "IN",
+        "name": "Lensa AI: Photo Editor",
+        "developer": "Prisma labs, inc.",
+        "prev_rank": 99,
+        "curr_rank": 51,
+        "delta": 48
+      },
+      {
+        "country": "IN",
+        "name": "AirPlay Cast",
+        "developer": "Taro Aso",
+        "prev_rank": 88,
+        "curr_rank": 62,
+        "delta": 26
       }
     ],
-    "AU": [
+    "KR": [
       {
-        "country": "AU",
-        "name": "Photogenik: Pose & Photo Coach",
-        "developer": "Photogenik Inc.",
-        "prev_rank": 97,
-        "curr_rank": 17,
-        "delta": 80
+        "country": "KR",
+        "name": "Posera: 사진 포즈 가이드 카메라",
+        "developer": "Homer Street Labs Inc.",
+        "prev_rank": 55,
+        "curr_rank": 9,
+        "delta": 46
       },
       {
-        "country": "AU",
-        "name": "Pozea - Pose Ideas & Coach",
-        "developer": "van hugo LLC",
-        "prev_rank": 88,
-        "curr_rank": 69,
-        "delta": 19
-      },
-      {
-        "country": "AU",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 63,
-        "curr_rank": 50,
-        "delta": 13
-      },
-      {
-        "country": "AU",
-        "name": "Airbrush: Face Photo Editor",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 59,
-        "curr_rank": 49,
+        "country": "KR",
+        "name": "Wink：AI 영상 화질 개선 및 편집",
+        "developer": "Meitu Technology Co., Ltd.",
+        "prev_rank": 29,
+        "curr_rank": 19,
         "delta": 10
       }
     ],
@@ -227,151 +283,221 @@
         "country": "GB",
         "name": "Photogenik: Pose & Photo Coach",
         "developer": "Photogenik Inc.",
-        "prev_rank": 94,
-        "curr_rank": 39,
-        "delta": 55
+        "prev_rank": 90,
+        "curr_rank": 54,
+        "delta": 36
       },
       {
         "country": "GB",
         "name": "Aura Frames",
         "developer": "Aura Home, Inc.",
-        "prev_rank": 78,
-        "curr_rank": 55,
-        "delta": 23
+        "prev_rank": 86,
+        "curr_rank": 53,
+        "delta": 33
       },
       {
         "country": "GB",
         "name": "Blur Photo Editor & Mosaic",
         "developer": "GIGABUBBLE INC.",
-        "prev_rank": 73,
-        "curr_rank": 61,
-        "delta": 12
+        "prev_rank": 88,
+        "curr_rank": 62,
+        "delta": 26
       },
       {
         "country": "GB",
-        "name": "AI Video Generator - HeyGen",
-        "developer": "HeyGen Technology Inc",
-        "prev_rank": 82,
-        "curr_rank": 72,
-        "delta": 10
-      }
-    ],
-    "BR": [
-      {
-        "country": "BR",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
-        "prev_rank": 70,
-        "curr_rank": 41,
-        "delta": 29
+        "name": "Splice - Video Editor & Maker",
+        "developer": "BENDING SPOONS OPERATIONS SPA",
+        "prev_rank": 64,
+        "curr_rank": 51,
+        "delta": 13
       },
       {
-        "country": "BR",
-        "name": "BIGVU Teleprompter Captions AI",
-        "developer": "BIGVU INC",
-        "prev_rank": 79,
-        "curr_rank": 65,
-        "delta": 14
+        "country": "GB",
+        "name": "FaceApp: Perfect Face Editor",
+        "developer": "FaceApp Technology Limited",
+        "prev_rank": 70,
+        "curr_rank": 59,
+        "delta": 11
       }
     ],
     "DE": [
       {
         "country": "DE",
-        "name": "Photogenik: Pose & Photo Coach",
-        "developer": "Photogenik Inc.",
-        "prev_rank": 39,
-        "curr_rank": 14,
-        "delta": 25
+        "name": "Mosaik+ Unschärfe Foto",
+        "developer": "Shiho Sadamizu",
+        "prev_rank": 69,
+        "curr_rank": 41,
+        "delta": 28
+      },
+      {
+        "country": "DE",
+        "name": "Mosaik&Gesicht verpixeln/blur",
+        "developer": "GIGABUBBLE INC.",
+        "prev_rank": 34,
+        "curr_rank": 24,
+        "delta": 10
       },
       {
         "country": "DE",
         "name": "Meitu: Photo & Video Editor",
         "developer": "Meitu Technology Co., Ltd.",
-        "prev_rank": 74,
-        "curr_rank": 49,
-        "delta": 25
+        "prev_rank": 67,
+        "curr_rank": 57,
+        "delta": 10
       },
       {
         "country": "DE",
         "name": "Airbrush - Fotobearbeitung",
         "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 75,
-        "curr_rank": 64,
-        "delta": 11
+        "prev_rank": 80,
+        "curr_rank": 70,
+        "delta": 10
       }
     ],
-    "IN": [
+    "AU": [
       {
-        "country": "IN",
-        "name": "AirPlay Cast",
-        "developer": "Taro Aso",
-        "prev_rank": 86,
-        "curr_rank": 62,
-        "delta": 24
+        "country": "AU",
+        "name": "Airbrush: Face Photo Editor",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+        "prev_rank": 75,
+        "curr_rank": 53,
+        "delta": 22
+      },
+      {
+        "country": "AU",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 97,
+        "curr_rank": 77,
+        "delta": 20
+      },
+      {
+        "country": "AU",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 67,
+        "curr_rank": 49,
+        "delta": 18
+      },
+      {
+        "country": "AU",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 64,
+        "curr_rank": 51,
+        "delta": 13
       }
     ],
     "FR": [
       {
         "country": "FR",
-        "name": "Photogenik: Pose & Photo Coach",
-        "developer": "Photogenik Inc.",
-        "prev_rank": 48,
-        "curr_rank": 26,
-        "delta": 22
-      },
-      {
-        "country": "FR",
-        "name": "AirPlay Cast",
-        "developer": "Taro Aso",
-        "prev_rank": 94,
-        "curr_rank": 83,
-        "delta": 11
-      }
-    ],
-    "KR": [
-      {
-        "country": "KR",
-        "name": "Posera: 사진 포즈 가이드 카메라",
-        "developer": "Homer Street Labs Inc.",
-        "prev_rank": 34,
-        "curr_rank": 17,
-        "delta": 17
+        "name": "Facetune: Éditeur Photo/Vidéo",
+        "developer": "Lightricks Ltd.",
+        "prev_rank": 69,
+        "curr_rank": 53,
+        "delta": 16
       }
     ],
     "US": [
       {
         "country": "US",
-        "name": "Aura Frames",
-        "developer": "Aura Home, Inc.",
-        "prev_rank": 28,
-        "curr_rank": 12,
-        "delta": 16
-      },
-      {
-        "country": "US",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml",
         "prev_rank": 43,
         "curr_rank": 28,
         "delta": 15
       },
       {
         "country": "US",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml",
-        "prev_rank": 42,
-        "curr_rank": 31,
-        "delta": 11
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 59,
+        "curr_rank": 44,
+        "delta": 15
+      },
+      {
+        "country": "US",
+        "name": "Aura Frames",
+        "developer": "Aura Home, Inc.",
+        "prev_rank": 29,
+        "curr_rank": 15,
+        "delta": 14
+      },
+      {
+        "country": "US",
+        "name": "Citrus 1 Tap Photo Enhancer AI",
+        "developer": "Wemagine.ai LLP",
+        "prev_rank": 79,
+        "curr_rank": 66,
+        "delta": 13
+      },
+      {
+        "country": "US",
+        "name": "Esti: Aesthetic Photo Editor",
+        "developer": "Prequel Inc.",
+        "prev_rank": 81,
+        "curr_rank": 69,
+        "delta": 12
       }
     ],
-    "JP": [
+    "BR": [
       {
-        "country": "JP",
-        "name": "AgeEra - Face & Photo AI",
-        "developer": "Yuenhe Innovations Co., Ltd.",
-        "prev_rank": 94,
-        "curr_rank": 83,
+        "country": "BR",
+        "name": "ARTA: IA Art & Avatar de Fotos",
+        "developer": "AIBY",
+        "prev_rank": 90,
+        "curr_rank": 75,
+        "delta": 15
+      },
+      {
+        "country": "BR",
+        "name": "Hypic - Photo Editor & AI Art",
+        "developer": "Bytedance Pte. Ltd",
+        "prev_rank": 35,
+        "curr_rank": 21,
+        "delta": 14
+      },
+      {
+        "country": "BR",
+        "name": "Facetune: Editor de fotos IA",
+        "developer": "Lightricks Ltd.",
+        "prev_rank": 40,
+        "curr_rank": 26,
+        "delta": 14
+      },
+      {
+        "country": "BR",
+        "name": "FaceApp: Editor facial ideal",
+        "developer": "FaceApp Technology Limited",
+        "prev_rank": 62,
+        "curr_rank": 52,
+        "delta": 10
+      }
+    ],
+    "ID": [
+      {
+        "country": "ID",
+        "name": "Liit - Photo & Video Editor",
+        "developer": "DAZZ PTE. LTD.",
+        "prev_rank": 86,
+        "curr_rank": 74,
+        "delta": 12
+      },
+      {
+        "country": "ID",
+        "name": "EPIK - AI Photo & Video Editor",
+        "developer": "SNOW Corporation",
+        "prev_rank": 71,
+        "curr_rank": 60,
         "delta": 11
+      },
+      {
+        "country": "ID",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC",
+        "prev_rank": 88,
+        "curr_rank": 78,
+        "delta": 10
       }
     ]
   },
@@ -379,12 +505,12 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Empose: Aesthetic Poses leads with +84 jump in ID"
+      "text": "Lensa AI: Photo Editor leads with +48 jump in IN"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "AU has 4 rising apps - highest activity today"
+      "text": "GB has 5 rising apps - highest activity today"
     },
     {
       "type": "app-note",
@@ -394,12 +520,12 @@
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "Photogenik: Pose & Photo Coach rising in 4 markets: AU, GB, DE, FR"
+      "text": "Aura Frames rising in 2 markets: GB, US"
     }
   ],
   "meta": {
-    "prev_date": "2026-11-23",
-    "curr_date": "2026-11-28",
+    "prev_date": "2026-11-24",
+    "curr_date": "2026-11-29",
     "days": 5
   }
 }
