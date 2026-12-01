@@ -1,194 +1,22 @@
 {
   "rising": [
     {
-      "country": "KR",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 94,
-      "curr_rank": 57,
-      "delta": 37
-    },
-    {
-      "country": "DE",
-      "name": "Passfoto - PhotoAiD",
-      "developer": "Photo Aid",
-      "prev_rank": 93,
-      "curr_rank": 62,
-      "delta": 31
-    },
-    {
-      "country": "GB",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 90,
-      "curr_rank": 62,
-      "delta": 28
-    },
-    {
-      "country": "AU",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 83,
-      "curr_rank": 56,
-      "delta": 27
-    },
-    {
-      "country": "US",
-      "name": "Captions: AI Edits Your Video",
-      "developer": "Captions, LLC (US)",
-      "prev_rank": 71,
-      "curr_rank": 52,
-      "delta": 19
-    },
-    {
-      "country": "US",
-      "name": "PromoCut: AI Video Editor",
-      "developer": "Dipper LLC",
-      "prev_rank": 68,
-      "curr_rank": 54,
-      "delta": 14
-    },
-    {
-      "country": "US",
-      "name": "VideoGPT - AI Video Generator",
-      "developer": "ElevenThirteen LLC",
-      "prev_rank": 70,
-      "curr_rank": 56,
-      "delta": 14
-    },
-    {
-      "country": "DE",
-      "name": "ElevenLabs: AI Voice Generator",
-      "developer": "ElevenLabs, Inc.",
-      "prev_rank": 34,
-      "curr_rank": 21,
-      "delta": 13
-    },
-    {
-      "country": "AU",
-      "name": "Runway: AI Image & Video",
-      "developer": "runwayml",
-      "prev_rank": 98,
-      "curr_rank": 87,
-      "delta": 11
-    },
-    {
-      "country": "FR",
-      "name": "Blow Up AI: Deviens Viral",
-      "developer": "Mountains Studio LLC",
-      "prev_rank": 75,
-      "curr_rank": 65,
-      "delta": 10
-    },
-    {
       "country": "IN",
-      "name": "PixelLab: Text Photo Editor",
-      "developer": "App Holdings",
-      "prev_rank": 94,
-      "curr_rank": 84,
+      "name": "Dance AI - Video Generator",
+      "developer": "DeePix AI",
+      "prev_rank": 69,
+      "curr_rank": 59,
       "delta": 10
     }
   ],
   "by_country": {
-    "KR": [
-      {
-        "country": "KR",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 94,
-        "curr_rank": 57,
-        "delta": 37
-      }
-    ],
-    "DE": [
-      {
-        "country": "DE",
-        "name": "Passfoto - PhotoAiD",
-        "developer": "Photo Aid",
-        "prev_rank": 93,
-        "curr_rank": 62,
-        "delta": 31
-      },
-      {
-        "country": "DE",
-        "name": "ElevenLabs: AI Voice Generator",
-        "developer": "ElevenLabs, Inc.",
-        "prev_rank": 34,
-        "curr_rank": 21,
-        "delta": 13
-      }
-    ],
-    "GB": [
-      {
-        "country": "GB",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 90,
-        "curr_rank": 62,
-        "delta": 28
-      }
-    ],
-    "AU": [
-      {
-        "country": "AU",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 83,
-        "curr_rank": 56,
-        "delta": 27
-      },
-      {
-        "country": "AU",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml",
-        "prev_rank": 98,
-        "curr_rank": 87,
-        "delta": 11
-      }
-    ],
-    "US": [
-      {
-        "country": "US",
-        "name": "Captions: AI Edits Your Video",
-        "developer": "Captions, LLC (US)",
-        "prev_rank": 71,
-        "curr_rank": 52,
-        "delta": 19
-      },
-      {
-        "country": "US",
-        "name": "PromoCut: AI Video Editor",
-        "developer": "Dipper LLC",
-        "prev_rank": 68,
-        "curr_rank": 54,
-        "delta": 14
-      },
-      {
-        "country": "US",
-        "name": "VideoGPT - AI Video Generator",
-        "developer": "ElevenThirteen LLC",
-        "prev_rank": 70,
-        "curr_rank": 56,
-        "delta": 14
-      }
-    ],
-    "FR": [
-      {
-        "country": "FR",
-        "name": "Blow Up AI: Deviens Viral",
-        "developer": "Mountains Studio LLC",
-        "prev_rank": 75,
-        "curr_rank": 65,
-        "delta": 10
-      }
-    ],
     "IN": [
       {
         "country": "IN",
-        "name": "PixelLab: Text Photo Editor",
-        "developer": "App Holdings",
-        "prev_rank": 94,
-        "curr_rank": 84,
+        "name": "Dance AI - Video Generator",
+        "developer": "DeePix AI",
+        "prev_rank": 69,
+        "curr_rank": 59,
         "delta": 10
       }
     ]
@@ -197,22 +25,17 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Shots: Photo & Video Generator leads with +37 jump in KR"
+      "text": "Dance AI - Video Generator leads with +10 jump in IN"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "US has 3 rising apps - highest activity today"
-    },
-    {
-      "type": "trending",
-      "icon": "🚀",
-      "text": "Shots: Photo & Video Generator rising in 3 markets: KR, GB, AU"
+      "text": "IN has 1 rising apps - highest activity today"
     }
   ],
   "meta": {
-    "prev_date": "2026-11-29",
-    "curr_date": "2026-11-30",
+    "prev_date": "2026-11-30",
+    "curr_date": "2026-12-01",
     "days": 1
   }
 }
