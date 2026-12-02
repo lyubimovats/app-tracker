@@ -1,23 +1,339 @@
 {
   "rising": [
     {
+      "country": "AU",
+      "name": "Zoombo: AI Image&Video Editor",
+      "developer": "CoNext Limited",
+      "prev_rank": 98,
+      "curr_rank": 57,
+      "delta": 41
+    },
+    {
+      "country": "FR",
+      "name": "WayShot:Aesthetic Photo Editor",
+      "developer": "Romangic Lab LLC",
+      "prev_rank": 82,
+      "curr_rank": 50,
+      "delta": 32
+    },
+    {
+      "country": "GB",
+      "name": "Muse: Reels Video Editor",
+      "developer": "Bigrowth",
+      "prev_rank": 89,
+      "curr_rank": 65,
+      "delta": 24
+    },
+    {
+      "country": "AU",
+      "name": "Runway: AI Image & Video",
+      "developer": "runwayml",
+      "prev_rank": 89,
+      "curr_rank": 66,
+      "delta": 23
+    },
+    {
+      "country": "DE",
+      "name": "WayShot:Aesthetic Photo Editor",
+      "developer": "Romangic Lab LLC",
+      "prev_rank": 64,
+      "curr_rank": 43,
+      "delta": 21
+    },
+    {
       "country": "IN",
-      "name": "Dance AI - Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 69,
+      "name": "Highfield Video AI",
+      "developer": "Metro Air Service Inc.",
+      "prev_rank": 94,
+      "curr_rank": 73,
+      "delta": 21
+    },
+    {
+      "country": "US",
+      "name": "AgeEra - Face & Photo AI",
+      "developer": "Yuenhe Innovations Co., Ltd.",
+      "prev_rank": 29,
+      "curr_rank": 11,
+      "delta": 18
+    },
+    {
+      "country": "BR",
+      "name": "ARTA: IA Art & Avatar de Fotos",
+      "developer": "AIBY",
+      "prev_rank": 77,
       "curr_rank": 59,
+      "delta": 18
+    },
+    {
+      "country": "AU",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 59,
+      "curr_rank": 42,
+      "delta": 17
+    },
+    {
+      "country": "US",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 96,
+      "curr_rank": 80,
+      "delta": 16
+    },
+    {
+      "country": "BR",
+      "name": "AI Catch: IA Vídeo Gerador",
+      "developer": "Prominent Fortune PTE. LTD",
+      "prev_rank": 46,
+      "curr_rank": 30,
+      "delta": 16
+    },
+    {
+      "country": "US",
+      "name": "Esti: Aesthetic Photo Editor",
+      "developer": "Prequel Inc.",
+      "prev_rank": 69,
+      "curr_rank": 55,
+      "delta": 14
+    },
+    {
+      "country": "GB",
+      "name": "AgeEra - Face & Photo AI",
+      "developer": "Yuenhe Innovations Co., Ltd.",
+      "prev_rank": 55,
+      "curr_rank": 41,
+      "delta": 14
+    },
+    {
+      "country": "US",
+      "name": "DanceHit: AI Dance Generator",
+      "developer": "SCALEUP YAZILIM HIZMETLERI",
+      "prev_rank": 46,
+      "curr_rank": 33,
+      "delta": 13
+    },
+    {
+      "country": "US",
+      "name": "AI Avatar Generator - HeyGen",
+      "developer": "HeyGen Technology Inc",
+      "prev_rank": 74,
+      "curr_rank": 61,
+      "delta": 13
+    },
+    {
+      "country": "FR",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 84,
+      "curr_rank": 71,
+      "delta": 13
+    },
+    {
+      "country": "GB",
+      "name": "AI Video Generator - HeyGen",
+      "developer": "HeyGen Technology Inc",
+      "prev_rank": 80,
+      "curr_rank": 68,
+      "delta": 12
+    },
+    {
+      "country": "AU",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 94,
+      "curr_rank": 82,
+      "delta": 12
+    },
+    {
+      "country": "US",
+      "name": "Glowify - AI Hairstyle Try On",
+      "developer": "Flarial Interactive",
+      "prev_rank": 95,
+      "curr_rank": 84,
+      "delta": 11
+    },
+    {
+      "country": "IN",
+      "name": "AgeMe – AI Face & Photo",
+      "developer": "Chengdu Yishunliu Trading Co.,Ltd.",
+      "prev_rank": 43,
+      "curr_rank": 33,
       "delta": 10
     }
   ],
   "by_country": {
+    "AU": [
+      {
+        "country": "AU",
+        "name": "Zoombo: AI Image&Video Editor",
+        "developer": "CoNext Limited",
+        "prev_rank": 98,
+        "curr_rank": 57,
+        "delta": 41
+      },
+      {
+        "country": "AU",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml",
+        "prev_rank": 89,
+        "curr_rank": 66,
+        "delta": 23
+      },
+      {
+        "country": "AU",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 59,
+        "curr_rank": 42,
+        "delta": 17
+      },
+      {
+        "country": "AU",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 94,
+        "curr_rank": 82,
+        "delta": 12
+      }
+    ],
+    "FR": [
+      {
+        "country": "FR",
+        "name": "WayShot:Aesthetic Photo Editor",
+        "developer": "Romangic Lab LLC",
+        "prev_rank": 82,
+        "curr_rank": 50,
+        "delta": 32
+      },
+      {
+        "country": "FR",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 84,
+        "curr_rank": 71,
+        "delta": 13
+      }
+    ],
+    "GB": [
+      {
+        "country": "GB",
+        "name": "Muse: Reels Video Editor",
+        "developer": "Bigrowth",
+        "prev_rank": 89,
+        "curr_rank": 65,
+        "delta": 24
+      },
+      {
+        "country": "GB",
+        "name": "AgeEra - Face & Photo AI",
+        "developer": "Yuenhe Innovations Co., Ltd.",
+        "prev_rank": 55,
+        "curr_rank": 41,
+        "delta": 14
+      },
+      {
+        "country": "GB",
+        "name": "AI Video Generator - HeyGen",
+        "developer": "HeyGen Technology Inc",
+        "prev_rank": 80,
+        "curr_rank": 68,
+        "delta": 12
+      }
+    ],
+    "DE": [
+      {
+        "country": "DE",
+        "name": "WayShot:Aesthetic Photo Editor",
+        "developer": "Romangic Lab LLC",
+        "prev_rank": 64,
+        "curr_rank": 43,
+        "delta": 21
+      }
+    ],
     "IN": [
       {
         "country": "IN",
-        "name": "Dance AI - Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 69,
-        "curr_rank": 59,
+        "name": "Highfield Video AI",
+        "developer": "Metro Air Service Inc.",
+        "prev_rank": 94,
+        "curr_rank": 73,
+        "delta": 21
+      },
+      {
+        "country": "IN",
+        "name": "AgeMe – AI Face & Photo",
+        "developer": "Chengdu Yishunliu Trading Co.,Ltd.",
+        "prev_rank": 43,
+        "curr_rank": 33,
         "delta": 10
+      }
+    ],
+    "US": [
+      {
+        "country": "US",
+        "name": "AgeEra - Face & Photo AI",
+        "developer": "Yuenhe Innovations Co., Ltd.",
+        "prev_rank": 29,
+        "curr_rank": 11,
+        "delta": 18
+      },
+      {
+        "country": "US",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 96,
+        "curr_rank": 80,
+        "delta": 16
+      },
+      {
+        "country": "US",
+        "name": "Esti: Aesthetic Photo Editor",
+        "developer": "Prequel Inc.",
+        "prev_rank": 69,
+        "curr_rank": 55,
+        "delta": 14
+      },
+      {
+        "country": "US",
+        "name": "DanceHit: AI Dance Generator",
+        "developer": "SCALEUP YAZILIM HIZMETLERI",
+        "prev_rank": 46,
+        "curr_rank": 33,
+        "delta": 13
+      },
+      {
+        "country": "US",
+        "name": "AI Avatar Generator - HeyGen",
+        "developer": "HeyGen Technology Inc",
+        "prev_rank": 74,
+        "curr_rank": 61,
+        "delta": 13
+      },
+      {
+        "country": "US",
+        "name": "Glowify - AI Hairstyle Try On",
+        "developer": "Flarial Interactive",
+        "prev_rank": 95,
+        "curr_rank": 84,
+        "delta": 11
+      }
+    ],
+    "BR": [
+      {
+        "country": "BR",
+        "name": "ARTA: IA Art & Avatar de Fotos",
+        "developer": "AIBY",
+        "prev_rank": 77,
+        "curr_rank": 59,
+        "delta": 18
+      },
+      {
+        "country": "BR",
+        "name": "AI Catch: IA Vídeo Gerador",
+        "developer": "Prominent Fortune PTE. LTD",
+        "prev_rank": 46,
+        "curr_rank": 30,
+        "delta": 16
       }
     ]
   },
@@ -25,17 +341,22 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Dance AI - Video Generator leads with +10 jump in IN"
+      "text": "Zoombo: AI Image&Video Editor leads with +41 jump in AU"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "IN has 1 rising apps - highest activity today"
+      "text": "US has 6 rising apps - highest activity today"
+    },
+    {
+      "type": "trending",
+      "icon": "🚀",
+      "text": "Instories: AI Photo & Video rising in 3 markets: AU, US, FR"
     }
   ],
   "meta": {
-    "prev_date": "2026-11-30",
-    "curr_date": "2026-12-01",
+    "prev_date": "2026-12-01",
+    "curr_date": "2026-12-02",
     "days": 1
   }
 }
