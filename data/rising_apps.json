@@ -5,15 +5,31 @@
       "name": "Photogenik: Pose & Photo Coach",
       "developer": "Photogenik Inc.",
       "prev_rank": 98,
-      "curr_rank": 82,
-      "delta": 16
+      "curr_rank": 80,
+      "delta": 18
     },
     {
-      "country": "FR",
-      "name": "Airbrush - Éditeur Photo",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 96,
-      "curr_rank": 81,
+      "country": "IN",
+      "name": "FaceAlly: AI Baby & Age Editor",
+      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+      "prev_rank": 72,
+      "curr_rank": 55,
+      "delta": 17
+    },
+    {
+      "country": "DE",
+      "name": "FaceApp: Gesichtsbearbeitung",
+      "developer": "FaceApp Technology Limited",
+      "prev_rank": 58,
+      "curr_rank": 43,
+      "delta": 15
+    },
+    {
+      "country": "DE",
+      "name": "Citrus 1 Tap Photo Enhancer AI",
+      "developer": "Wemagine.ai LLP",
+      "prev_rank": 100,
+      "curr_rank": 85,
       "delta": 15
     },
     {
@@ -25,11 +41,11 @@
       "delta": 15
     },
     {
-      "country": "DE",
-      "name": "FaceApp: Gesichtsbearbeitung",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 58,
-      "curr_rank": 44,
+      "country": "GB",
+      "name": "Blur Photo Editor & Mosaic",
+      "developer": "GIGABUBBLE INC.",
+      "prev_rank": 70,
+      "curr_rank": 56,
       "delta": 14
     },
     {
@@ -49,43 +65,51 @@
       "delta": 14
     },
     {
-      "country": "KR",
-      "name": "Instories: AI 영상 & 스토리 도구",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 98,
-      "curr_rank": 85,
-      "delta": 13
-    },
-    {
-      "country": "IN",
-      "name": "Flick AI : AI Video Generator",
-      "developer": "Umesh Mangukiya",
-      "prev_rank": 90,
-      "curr_rank": 77,
-      "delta": 13
-    },
-    {
-      "country": "DE",
-      "name": "Citrus 1 Tap Photo Enhancer AI",
-      "developer": "Wemagine.ai LLP",
-      "prev_rank": 100,
-      "curr_rank": 88,
-      "delta": 12
-    },
-    {
       "country": "US",
       "name": "Esti: Aesthetic Photo Editor",
       "developer": "Prequel Inc.",
       "prev_rank": 49,
-      "curr_rank": 38,
-      "delta": 11
+      "curr_rank": 36,
+      "delta": 13
     },
     {
-      "country": "GB",
-      "name": "Meitu: AI Photo & Video Editor",
-      "developer": "Meitu Technology Co., Ltd.",
-      "prev_rank": 86,
-      "curr_rank": 75,
+      "country": "ID",
+      "name": "InShot - AI Video Editor",
+      "developer": "SHANTANU PTE. LTD.",
+      "prev_rank": 44,
+      "curr_rank": 31,
+      "delta": 13
+    },
+    {
+      "country": "DE",
+      "name": "Remini - Einfach Bessere Fotos",
+      "developer": "BENDING SPOONS OPERATIONS SPA",
+      "prev_rank": 99,
+      "curr_rank": 87,
+      "delta": 12
+    },
+    {
+      "country": "IN",
+      "name": "AirPlay Cast",
+      "developer": "Taro Aso",
+      "prev_rank": 70,
+      "curr_rank": 58,
+      "delta": 12
+    },
+    {
+      "country": "IN",
+      "name": "FaceApp: Perfect Face Editor",
+      "developer": "FaceApp Technology Limited",
+      "prev_rank": 99,
+      "curr_rank": 87,
+      "delta": 12
+    },
+    {
+      "country": "IN",
+      "name": "PixelLab: Text Photo Editor",
+      "developer": "App Holdings",
+      "prev_rank": 92,
+      "curr_rank": 81,
       "delta": 11
     },
     {
@@ -105,27 +129,43 @@
       "delta": 10
     },
     {
-      "country": "US",
-      "name": "Citrus 1 Tap Photo Enhancer AI",
-      "developer": "Wemagine.ai LLP",
-      "prev_rank": 84,
-      "curr_rank": 74,
+      "country": "DE",
+      "name": "Collage Maker - LiveCollage AI",
+      "developer": "VIDEO EDITOR PTE. LTD.",
+      "prev_rank": 65,
+      "curr_rank": 55,
       "delta": 10
     },
     {
-      "country": "GB",
-      "name": "VideoGPT - AI Video Generator",
-      "developer": "ElevenThirteen LLC",
-      "prev_rank": 77,
-      "curr_rank": 67,
+      "country": "FR",
+      "name": "Remini - Améliorer Photos",
+      "developer": "BENDING SPOONS OPERATIONS SPA",
+      "prev_rank": 78,
+      "curr_rank": 68,
       "delta": 10
     },
     {
-      "country": "GB",
-      "name": "Retake AI: Face & Photo Editor",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 97,
-      "curr_rank": 87,
+      "country": "FR",
+      "name": "Airbrush - Éditeur Photo",
+      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+      "prev_rank": 96,
+      "curr_rank": 86,
+      "delta": 10
+    },
+    {
+      "country": "KR",
+      "name": "Instories: AI 영상 & 스토리 도구",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 98,
+      "curr_rank": 88,
+      "delta": 10
+    },
+    {
+      "country": "IN",
+      "name": "Flick AI : AI Video Generator",
+      "developer": "Umesh Mangukiya",
+      "prev_rank": 90,
+      "curr_rank": 80,
       "delta": 10
     }
   ],
@@ -136,42 +176,82 @@
         "name": "Photogenik: Pose & Photo Coach",
         "developer": "Photogenik Inc.",
         "prev_rank": 98,
-        "curr_rank": 82,
-        "delta": 16
+        "curr_rank": 80,
+        "delta": 18
       },
       {
         "country": "DE",
         "name": "FaceApp: Gesichtsbearbeitung",
         "developer": "FaceApp Technology Limited",
         "prev_rank": 58,
-        "curr_rank": 44,
-        "delta": 14
+        "curr_rank": 43,
+        "delta": 15
       },
       {
         "country": "DE",
         "name": "Citrus 1 Tap Photo Enhancer AI",
         "developer": "Wemagine.ai LLP",
         "prev_rank": 100,
-        "curr_rank": 88,
-        "delta": 12
-      }
-    ],
-    "FR": [
-      {
-        "country": "FR",
-        "name": "Airbrush - Éditeur Photo",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 96,
-        "curr_rank": 81,
+        "curr_rank": 85,
         "delta": 15
       },
       {
-        "country": "FR",
-        "name": "FaceApp: Editor facial idéal",
+        "country": "DE",
+        "name": "Remini - Einfach Bessere Fotos",
+        "developer": "BENDING SPOONS OPERATIONS SPA",
+        "prev_rank": 99,
+        "curr_rank": 87,
+        "delta": 12
+      },
+      {
+        "country": "DE",
+        "name": "Collage Maker - LiveCollage AI",
+        "developer": "VIDEO EDITOR PTE. LTD.",
+        "prev_rank": 65,
+        "curr_rank": 55,
+        "delta": 10
+      }
+    ],
+    "IN": [
+      {
+        "country": "IN",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+        "prev_rank": 72,
+        "curr_rank": 55,
+        "delta": 17
+      },
+      {
+        "country": "IN",
+        "name": "AirPlay Cast",
+        "developer": "Taro Aso",
+        "prev_rank": 70,
+        "curr_rank": 58,
+        "delta": 12
+      },
+      {
+        "country": "IN",
+        "name": "FaceApp: Perfect Face Editor",
         "developer": "FaceApp Technology Limited",
-        "prev_rank": 61,
-        "curr_rank": 47,
-        "delta": 14
+        "prev_rank": 99,
+        "curr_rank": 87,
+        "delta": 12
+      },
+      {
+        "country": "IN",
+        "name": "PixelLab: Text Photo Editor",
+        "developer": "App Holdings",
+        "prev_rank": 92,
+        "curr_rank": 81,
+        "delta": 11
+      },
+      {
+        "country": "IN",
+        "name": "Flick AI : AI Video Generator",
+        "developer": "Umesh Mangukiya",
+        "prev_rank": 90,
+        "curr_rank": 80,
+        "delta": 10
       }
     ],
     "KR": [
@@ -188,8 +268,44 @@
         "name": "Instories: AI 영상 & 스토리 도구",
         "developer": "Ylee Studio LTD",
         "prev_rank": 98,
-        "curr_rank": 85,
-        "delta": 13
+        "curr_rank": 88,
+        "delta": 10
+      }
+    ],
+    "GB": [
+      {
+        "country": "GB",
+        "name": "Blur Photo Editor & Mosaic",
+        "developer": "GIGABUBBLE INC.",
+        "prev_rank": 70,
+        "curr_rank": 56,
+        "delta": 14
+      }
+    ],
+    "FR": [
+      {
+        "country": "FR",
+        "name": "FaceApp: Editor facial idéal",
+        "developer": "FaceApp Technology Limited",
+        "prev_rank": 61,
+        "curr_rank": 47,
+        "delta": 14
+      },
+      {
+        "country": "FR",
+        "name": "Remini - Améliorer Photos",
+        "developer": "BENDING SPOONS OPERATIONS SPA",
+        "prev_rank": 78,
+        "curr_rank": 68,
+        "delta": 10
+      },
+      {
+        "country": "FR",
+        "name": "Airbrush - Éditeur Photo",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+        "prev_rank": 96,
+        "curr_rank": 86,
+        "delta": 10
       }
     ],
     "AU": [
@@ -202,24 +318,14 @@
         "delta": 14
       }
     ],
-    "IN": [
-      {
-        "country": "IN",
-        "name": "Flick AI : AI Video Generator",
-        "developer": "Umesh Mangukiya",
-        "prev_rank": 90,
-        "curr_rank": 77,
-        "delta": 13
-      }
-    ],
     "US": [
       {
         "country": "US",
         "name": "Esti: Aesthetic Photo Editor",
         "developer": "Prequel Inc.",
         "prev_rank": 49,
-        "curr_rank": 38,
-        "delta": 11
+        "curr_rank": 36,
+        "delta": 13
       },
       {
         "country": "US",
@@ -236,40 +342,16 @@
         "prev_rank": 59,
         "curr_rank": 49,
         "delta": 10
-      },
-      {
-        "country": "US",
-        "name": "Citrus 1 Tap Photo Enhancer AI",
-        "developer": "Wemagine.ai LLP",
-        "prev_rank": 84,
-        "curr_rank": 74,
-        "delta": 10
       }
     ],
-    "GB": [
+    "ID": [
       {
-        "country": "GB",
-        "name": "Meitu: AI Photo & Video Editor",
-        "developer": "Meitu Technology Co., Ltd.",
-        "prev_rank": 86,
-        "curr_rank": 75,
-        "delta": 11
-      },
-      {
-        "country": "GB",
-        "name": "VideoGPT - AI Video Generator",
-        "developer": "ElevenThirteen LLC",
-        "prev_rank": 77,
-        "curr_rank": 67,
-        "delta": 10
-      },
-      {
-        "country": "GB",
-        "name": "Retake AI: Face & Photo Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 97,
-        "curr_rank": 87,
-        "delta": 10
+        "country": "ID",
+        "name": "InShot - AI Video Editor",
+        "developer": "SHANTANU PTE. LTD.",
+        "prev_rank": 44,
+        "curr_rank": 31,
+        "delta": 13
       }
     ]
   },
@@ -277,17 +359,12 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Photogenik: Pose & Photo Coach leads with +16 jump in DE"
+      "text": "Photogenik: Pose & Photo Coach leads with +18 jump in DE"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "US has 4 rising apps - highest activity today"
-    },
-    {
-      "type": "trending",
-      "icon": "🚀",
-      "text": "Citrus 1 Tap Photo Enhancer AI rising in 2 markets: DE, US"
+      "text": "DE has 5 rising apps - highest activity today"
     }
   ],
   "meta": {
