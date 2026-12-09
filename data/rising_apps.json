@@ -1,156 +1,230 @@
 {
   "rising": [
     {
-      "country": "KR",
-      "name": "Higgsfield: AI 영상 생성기",
-      "developer": "Felix Lindner",
-      "prev_rank": 86,
-      "curr_rank": 64,
-      "delta": 22
-    },
-    {
-      "country": "US",
+      "country": "DE",
       "name": "Empose: Aesthetic Poses",
       "developer": "Hakan Bayindir",
-      "prev_rank": 82,
-      "curr_rank": 61,
-      "delta": 21
+      "prev_rank": 83,
+      "curr_rank": 27,
+      "delta": 56
     },
     {
-      "country": "KR",
-      "name": "힉스필드 Video AI - 바이럴 영상을 내꺼로",
-      "developer": "Dongwon Ahn",
-      "prev_rank": 23,
-      "curr_rank": 7,
-      "delta": 16
+      "country": "AU",
+      "name": "Photoroom: AI Photo & Video",
+      "developer": "Photoroom",
+      "prev_rank": 99,
+      "curr_rank": 70,
+      "delta": 29
+    },
+    {
+      "country": "ID",
+      "name": "Priz AI: Video & Photo Editor",
+      "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+      "prev_rank": 96,
+      "curr_rank": 78,
+      "delta": 18
+    },
+    {
+      "country": "IN",
+      "name": "FaceAlly: AI Baby & Age Editor",
+      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+      "prev_rank": 71,
+      "curr_rank": 54,
+      "delta": 17
     },
     {
       "country": "US",
       "name": "Evoto: Photo Editor & Retouch",
       "developer": "TRUESIGHT PTE. LTD.",
-      "prev_rank": 83,
-      "curr_rank": 70,
+      "prev_rank": 70,
+      "curr_rank": 54,
+      "delta": 16
+    },
+    {
+      "country": "DE",
+      "name": "AgeEra - Face & Photo AI",
+      "developer": "Yuenhe Innovations Co., Ltd.",
+      "prev_rank": 78,
+      "curr_rank": 62,
+      "delta": 16
+    },
+    {
+      "country": "DE",
+      "name": "Photoroom: KI-Foto & Video",
+      "developer": "Photoroom",
+      "prev_rank": 80,
+      "curr_rank": 67,
       "delta": 13
     },
     {
-      "country": "ID",
-      "name": "Picsart AI Video Generator",
-      "developer": "PicsArt, Inc.",
-      "prev_rank": 71,
-      "curr_rank": 58,
+      "country": "BR",
+      "name": "Photoroom: Foto & Vídeo IA",
+      "developer": "Photoroom",
+      "prev_rank": 43,
+      "curr_rank": 30,
       "delta": 13
+    },
+    {
+      "country": "GB",
+      "name": "AgeEra - Face & Photo AI",
+      "developer": "Yuenhe Innovations Co., Ltd.",
+      "prev_rank": 29,
+      "curr_rank": 17,
+      "delta": 12
     },
     {
       "country": "US",
       "name": "Instories: AI Photo & Video",
       "developer": "Ylee Studio LTD",
-      "prev_rank": 86,
-      "curr_rank": 74,
-      "delta": 12
-    },
-    {
-      "country": "US",
-      "name": "Glowify - AI Hairstyle Try On",
-      "developer": "Flarial Interactive",
-      "prev_rank": 84,
-      "curr_rank": 73,
-      "delta": 11
-    },
-    {
-      "country": "DE",
-      "name": "Hypic - Photo Editor & AI Art",
-      "developer": "Bytedance Pte. Ltd",
-      "prev_rank": 36,
-      "curr_rank": 26,
+      "prev_rank": 74,
+      "curr_rank": 64,
       "delta": 10
     },
     {
-      "country": "DE",
-      "name": "Passfoto - PhotoAiD",
-      "developer": "Photo Aid",
-      "prev_rank": 70,
-      "curr_rank": 60,
+      "country": "FR",
+      "name": "Photoroom: Photo & Vidéo IA",
+      "developer": "Photoroom",
+      "prev_rank": 42,
+      "curr_rank": 32,
+      "delta": 10
+    },
+    {
+      "country": "KR",
+      "name": "Higgsfield: AI 영상 생성기",
+      "developer": "Felix Lindner",
+      "prev_rank": 64,
+      "curr_rank": 54,
+      "delta": 10
+    },
+    {
+      "country": "IN",
+      "name": "AI Video Generator - HeyGen",
+      "developer": "HeyGen Technology Inc",
+      "prev_rank": 99,
+      "curr_rank": 89,
       "delta": 10
     }
   ],
   "by_country": {
-    "KR": [
+    "DE": [
       {
-        "country": "KR",
-        "name": "Higgsfield: AI 영상 생성기",
-        "developer": "Felix Lindner",
-        "prev_rank": 86,
-        "curr_rank": 64,
-        "delta": 22
-      },
-      {
-        "country": "KR",
-        "name": "힉스필드 Video AI - 바이럴 영상을 내꺼로",
-        "developer": "Dongwon Ahn",
-        "prev_rank": 23,
-        "curr_rank": 7,
-        "delta": 16
-      }
-    ],
-    "US": [
-      {
-        "country": "US",
+        "country": "DE",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir",
-        "prev_rank": 82,
-        "curr_rank": 61,
-        "delta": 21
-      },
-      {
-        "country": "US",
-        "name": "Evoto: Photo Editor & Retouch",
-        "developer": "TRUESIGHT PTE. LTD.",
         "prev_rank": 83,
-        "curr_rank": 70,
+        "curr_rank": 27,
+        "delta": 56
+      },
+      {
+        "country": "DE",
+        "name": "AgeEra - Face & Photo AI",
+        "developer": "Yuenhe Innovations Co., Ltd.",
+        "prev_rank": 78,
+        "curr_rank": 62,
+        "delta": 16
+      },
+      {
+        "country": "DE",
+        "name": "Photoroom: KI-Foto & Video",
+        "developer": "Photoroom",
+        "prev_rank": 80,
+        "curr_rank": 67,
         "delta": 13
-      },
+      }
+    ],
+    "AU": [
       {
-        "country": "US",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 86,
-        "curr_rank": 74,
-        "delta": 12
-      },
-      {
-        "country": "US",
-        "name": "Glowify - AI Hairstyle Try On",
-        "developer": "Flarial Interactive",
-        "prev_rank": 84,
-        "curr_rank": 73,
-        "delta": 11
+        "country": "AU",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom",
+        "prev_rank": 99,
+        "curr_rank": 70,
+        "delta": 29
       }
     ],
     "ID": [
       {
         "country": "ID",
-        "name": "Picsart AI Video Generator",
-        "developer": "PicsArt, Inc.",
+        "name": "Priz AI: Video & Photo Editor",
+        "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+        "prev_rank": 96,
+        "curr_rank": 78,
+        "delta": 18
+      }
+    ],
+    "IN": [
+      {
+        "country": "IN",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
         "prev_rank": 71,
-        "curr_rank": 58,
+        "curr_rank": 54,
+        "delta": 17
+      },
+      {
+        "country": "IN",
+        "name": "AI Video Generator - HeyGen",
+        "developer": "HeyGen Technology Inc",
+        "prev_rank": 99,
+        "curr_rank": 89,
+        "delta": 10
+      }
+    ],
+    "US": [
+      {
+        "country": "US",
+        "name": "Evoto: Photo Editor & Retouch",
+        "developer": "TRUESIGHT PTE. LTD.",
+        "prev_rank": 70,
+        "curr_rank": 54,
+        "delta": 16
+      },
+      {
+        "country": "US",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 74,
+        "curr_rank": 64,
+        "delta": 10
+      }
+    ],
+    "BR": [
+      {
+        "country": "BR",
+        "name": "Photoroom: Foto & Vídeo IA",
+        "developer": "Photoroom",
+        "prev_rank": 43,
+        "curr_rank": 30,
         "delta": 13
       }
     ],
-    "DE": [
+    "GB": [
       {
-        "country": "DE",
-        "name": "Hypic - Photo Editor & AI Art",
-        "developer": "Bytedance Pte. Ltd",
-        "prev_rank": 36,
-        "curr_rank": 26,
+        "country": "GB",
+        "name": "AgeEra - Face & Photo AI",
+        "developer": "Yuenhe Innovations Co., Ltd.",
+        "prev_rank": 29,
+        "curr_rank": 17,
+        "delta": 12
+      }
+    ],
+    "FR": [
+      {
+        "country": "FR",
+        "name": "Photoroom: Photo & Vidéo IA",
+        "developer": "Photoroom",
+        "prev_rank": 42,
+        "curr_rank": 32,
         "delta": 10
-      },
+      }
+    ],
+    "KR": [
       {
-        "country": "DE",
-        "name": "Passfoto - PhotoAiD",
-        "developer": "Photo Aid",
-        "prev_rank": 70,
-        "curr_rank": 60,
+        "country": "KR",
+        "name": "Higgsfield: AI 영상 생성기",
+        "developer": "Felix Lindner",
+        "prev_rank": 64,
+        "curr_rank": 54,
         "delta": 10
       }
     ]
@@ -159,17 +233,22 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Higgsfield: AI 영상 생성기 leads with +22 jump in KR"
+      "text": "Empose: Aesthetic Poses leads with +56 jump in DE"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "US has 4 rising apps - highest activity today"
+      "text": "DE has 3 rising apps - highest activity today"
+    },
+    {
+      "type": "trending",
+      "icon": "🚀",
+      "text": "AgeEra - Face & Photo AI rising in 2 markets: DE, GB"
     }
   ],
   "meta": {
-    "prev_date": "2026-12-07",
-    "curr_date": "2026-12-08",
+    "prev_date": "2026-12-08",
+    "curr_date": "2026-12-09",
     "days": 1
   }
 }
