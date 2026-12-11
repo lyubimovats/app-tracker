@@ -1,20 +1,12 @@
 {
   "rising": [
     {
-      "country": "ID",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 98,
-      "curr_rank": 59,
-      "delta": 39
-    },
-    {
       "country": "US",
       "name": "Empose: Aesthetic Poses",
       "developer": "Hakan Bayindir",
       "prev_rank": 71,
-      "curr_rank": 39,
-      "delta": 32
+      "curr_rank": 28,
+      "delta": 43
     },
     {
       "country": "KR",
@@ -25,12 +17,12 @@
       "delta": 32
     },
     {
-      "country": "BR",
-      "name": "BIGVU Teleprompter Captions AI",
-      "developer": "BIGVU INC",
-      "prev_rank": 94,
-      "curr_rank": 74,
-      "delta": 20
+      "country": "ID",
+      "name": "Empose: Aesthetic Poses",
+      "developer": "Hakan Bayindir",
+      "prev_rank": 98,
+      "curr_rank": 67,
+      "delta": 31
     },
     {
       "country": "BR",
@@ -41,6 +33,38 @@
       "delta": 18
     },
     {
+      "country": "IN",
+      "name": "AI Video Generator - HeyGen",
+      "developer": "HeyGen Technology Inc",
+      "prev_rank": 88,
+      "curr_rank": 70,
+      "delta": 18
+    },
+    {
+      "country": "ID",
+      "name": "Priz AI: Video & Photo Editor",
+      "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+      "prev_rank": 78,
+      "curr_rank": 60,
+      "delta": 18
+    },
+    {
+      "country": "BR",
+      "name": "BIGVU Teleprompter Captions AI",
+      "developer": "BIGVU INC",
+      "prev_rank": 94,
+      "curr_rank": 77,
+      "delta": 17
+    },
+    {
+      "country": "US",
+      "name": "PromoCut: AI Video Editor",
+      "developer": "Dipper LLC",
+      "prev_rank": 62,
+      "curr_rank": 48,
+      "delta": 14
+    },
+    {
       "country": "DE",
       "name": "Priz AI: Video & Photo Editor",
       "developer": "Guangzhou Jianpushi Technology Co., Ltd",
@@ -49,20 +73,44 @@
       "delta": 14
     },
     {
-      "country": "KR",
-      "name": "Instories: AI 영상 & 스토리 도구",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 95,
-      "curr_rank": 81,
-      "delta": 14
+      "country": "GB",
+      "name": "Higgsfield: AI Video Maker",
+      "developer": "Felix Lindner",
+      "prev_rank": 93,
+      "curr_rank": 80,
+      "delta": 13
     },
     {
-      "country": "ID",
-      "name": "Priz AI: Video & Photo Editor",
-      "developer": "Guangzhou Jianpushi Technology Co., Ltd",
-      "prev_rank": 78,
-      "curr_rank": 64,
-      "delta": 14
+      "country": "GB",
+      "name": "Vids AI - Reels Video Editor",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 95,
+      "curr_rank": 82,
+      "delta": 13
+    },
+    {
+      "country": "US",
+      "name": "VSCO: Photo & Video Editor",
+      "developer": "Visual Supply Company",
+      "prev_rank": 65,
+      "curr_rank": 53,
+      "delta": 12
+    },
+    {
+      "country": "BR",
+      "name": "ARTA: IA Art & Avatar de Fotos",
+      "developer": "AIBY",
+      "prev_rank": 52,
+      "curr_rank": 40,
+      "delta": 12
+    },
+    {
+      "country": "GB",
+      "name": "AI Trendy Photo Editor",
+      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+      "prev_rank": 59,
+      "curr_rank": 48,
+      "delta": 11
     },
     {
       "country": "GB",
@@ -81,27 +129,11 @@
       "delta": 11
     },
     {
-      "country": "KR",
-      "name": "미우 AI (MeeAww): AI 동영상·이미지 생성기",
-      "developer": "COUNTDN AI Corp.",
-      "prev_rank": 87,
-      "curr_rank": 76,
-      "delta": 11
-    },
-    {
       "country": "US",
-      "name": "Photoroom: AI Photo & Video",
-      "developer": "Photoroom",
-      "prev_rank": 70,
-      "curr_rank": 60,
-      "delta": 10
-    },
-    {
-      "country": "GB",
-      "name": "AI Trendy Photo Editor",
-      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 59,
-      "curr_rank": 49,
+      "name": "Tezza: Aesthetic Photo Editor",
+      "developer": "Tezza App LLC",
+      "prev_rank": 86,
+      "curr_rank": 76,
       "delta": 10
     },
     {
@@ -113,56 +145,54 @@
       "delta": 10
     },
     {
-      "country": "ID",
-      "name": "Kiva: AI Product Video & Ads",
-      "developer": "Artemis NovoCore Limited",
-      "prev_rank": 65,
-      "curr_rank": 55,
+      "country": "JP",
+      "name": "Filmora：AI動画作成・動画編集",
+      "developer": "Shenzhen Wondershare Software Co., Ltd",
+      "prev_rank": 80,
+      "curr_rank": 70,
+      "delta": 10
+    },
+    {
+      "country": "AU",
+      "name": "PicCollage: Magic Photo Editor",
+      "developer": "Cardinal Blue",
+      "prev_rank": 45,
+      "curr_rank": 35,
       "delta": 10
     }
   ],
   "by_country": {
-    "ID": [
-      {
-        "country": "ID",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
-        "prev_rank": 98,
-        "curr_rank": 59,
-        "delta": 39
-      },
-      {
-        "country": "ID",
-        "name": "Priz AI: Video & Photo Editor",
-        "developer": "Guangzhou Jianpushi Technology Co., Ltd",
-        "prev_rank": 78,
-        "curr_rank": 64,
-        "delta": 14
-      },
-      {
-        "country": "ID",
-        "name": "Kiva: AI Product Video & Ads",
-        "developer": "Artemis NovoCore Limited",
-        "prev_rank": 65,
-        "curr_rank": 55,
-        "delta": 10
-      }
-    ],
     "US": [
       {
         "country": "US",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir",
         "prev_rank": 71,
-        "curr_rank": 39,
-        "delta": 32
+        "curr_rank": 28,
+        "delta": 43
       },
       {
         "country": "US",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom",
-        "prev_rank": 70,
-        "curr_rank": 60,
+        "name": "PromoCut: AI Video Editor",
+        "developer": "Dipper LLC",
+        "prev_rank": 62,
+        "curr_rank": 48,
+        "delta": 14
+      },
+      {
+        "country": "US",
+        "name": "VSCO: Photo & Video Editor",
+        "developer": "Visual Supply Company",
+        "prev_rank": 65,
+        "curr_rank": 53,
+        "delta": 12
+      },
+      {
+        "country": "US",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC",
+        "prev_rank": 86,
+        "curr_rank": 76,
         "delta": 10
       }
     ],
@@ -174,39 +204,59 @@
         "prev_rank": 100,
         "curr_rank": 68,
         "delta": 32
+      }
+    ],
+    "ID": [
+      {
+        "country": "ID",
+        "name": "Empose: Aesthetic Poses",
+        "developer": "Hakan Bayindir",
+        "prev_rank": 98,
+        "curr_rank": 67,
+        "delta": 31
       },
       {
-        "country": "KR",
-        "name": "Instories: AI 영상 & 스토리 도구",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 95,
-        "curr_rank": 81,
-        "delta": 14
-      },
-      {
-        "country": "KR",
-        "name": "미우 AI (MeeAww): AI 동영상·이미지 생성기",
-        "developer": "COUNTDN AI Corp.",
-        "prev_rank": 87,
-        "curr_rank": 76,
-        "delta": 11
+        "country": "ID",
+        "name": "Priz AI: Video & Photo Editor",
+        "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+        "prev_rank": 78,
+        "curr_rank": 60,
+        "delta": 18
       }
     ],
     "BR": [
-      {
-        "country": "BR",
-        "name": "BIGVU Teleprompter Captions AI",
-        "developer": "BIGVU INC",
-        "prev_rank": 94,
-        "curr_rank": 74,
-        "delta": 20
-      },
       {
         "country": "BR",
         "name": "Vids AI - Cria Reels e Stories",
         "developer": "Viral Vision Ltd.",
         "prev_rank": 85,
         "curr_rank": 67,
+        "delta": 18
+      },
+      {
+        "country": "BR",
+        "name": "BIGVU Teleprompter Captions AI",
+        "developer": "BIGVU INC",
+        "prev_rank": 94,
+        "curr_rank": 77,
+        "delta": 17
+      },
+      {
+        "country": "BR",
+        "name": "ARTA: IA Art & Avatar de Fotos",
+        "developer": "AIBY",
+        "prev_rank": 52,
+        "curr_rank": 40,
+        "delta": 12
+      }
+    ],
+    "IN": [
+      {
+        "country": "IN",
+        "name": "AI Video Generator - HeyGen",
+        "developer": "HeyGen Technology Inc",
+        "prev_rank": 88,
+        "curr_rank": 70,
         "delta": 18
       }
     ],
@@ -231,19 +281,35 @@
     "GB": [
       {
         "country": "GB",
-        "name": "BeautyCam-Digicam&Photo Editor",
-        "developer": "Meitu Technology Co., Ltd.",
-        "prev_rank": 82,
-        "curr_rank": 71,
-        "delta": 11
+        "name": "Higgsfield: AI Video Maker",
+        "developer": "Felix Lindner",
+        "prev_rank": 93,
+        "curr_rank": 80,
+        "delta": 13
+      },
+      {
+        "country": "GB",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 95,
+        "curr_rank": 82,
+        "delta": 13
       },
       {
         "country": "GB",
         "name": "AI Trendy Photo Editor",
         "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
         "prev_rank": 59,
-        "curr_rank": 49,
-        "delta": 10
+        "curr_rank": 48,
+        "delta": 11
+      },
+      {
+        "country": "GB",
+        "name": "BeautyCam-Digicam&Photo Editor",
+        "developer": "Meitu Technology Co., Ltd.",
+        "prev_rank": 82,
+        "curr_rank": 71,
+        "delta": 11
       }
     ],
     "FR": [
@@ -255,23 +321,48 @@
         "curr_rank": 81,
         "delta": 11
       }
+    ],
+    "JP": [
+      {
+        "country": "JP",
+        "name": "Filmora：AI動画作成・動画編集",
+        "developer": "Shenzhen Wondershare Software Co., Ltd",
+        "prev_rank": 80,
+        "curr_rank": 70,
+        "delta": 10
+      }
+    ],
+    "AU": [
+      {
+        "country": "AU",
+        "name": "PicCollage: Magic Photo Editor",
+        "developer": "Cardinal Blue",
+        "prev_rank": 45,
+        "curr_rank": 35,
+        "delta": 10
+      }
     ]
   },
   "insights": [
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Empose: Aesthetic Poses leads with +39 jump in ID"
+      "text": "Empose: Aesthetic Poses leads with +43 jump in US"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "ID has 3 rising apps - highest activity today"
+      "text": "US has 4 rising apps - highest activity today"
+    },
+    {
+      "type": "app-note",
+      "icon": "📱",
+      "text": "Vids AI apps trending with 2 variants rising"
     },
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "Empose: Aesthetic Poses rising in 2 markets: ID, US"
+      "text": "Empose: Aesthetic Poses rising in 2 markets: US, ID"
     }
   ],
   "meta": {

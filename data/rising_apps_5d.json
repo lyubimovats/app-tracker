@@ -1,304 +1,512 @@
 {
   "rising": [
     {
+      "country": "US",
+      "name": "Empose: Aesthetic Poses",
+      "developer": "Hakan Bayindir",
+      "prev_rank": 86,
+      "curr_rank": 28,
+      "delta": 58
+    },
+    {
       "country": "DE",
       "name": "BeautyCam-Digicam&Photo Editor",
       "developer": "Meitu Technology Co., Ltd.",
-      "prev_rank": 83,
-      "curr_rank": 44,
-      "delta": 39
+      "prev_rank": 95,
+      "curr_rank": 37,
+      "delta": 58
+    },
+    {
+      "country": "US",
+      "name": "Evoto: Photo Editor & Retouch",
+      "developer": "TRUESIGHT PTE. LTD.",
+      "prev_rank": 98,
+      "curr_rank": 47,
+      "delta": 51
     },
     {
       "country": "DE",
       "name": "Empose: Aesthetic Poses",
       "developer": "Hakan Bayindir",
-      "prev_rank": 57,
-      "curr_rank": 21,
-      "delta": 36
-    },
-    {
-      "country": "GB",
-      "name": "ReelMe: AI Photo & Video",
-      "developer": "TPC INVEST PTE.LTD",
-      "prev_rank": 99,
-      "curr_rank": 65,
-      "delta": 34
+      "prev_rank": 56,
+      "curr_rank": 15,
+      "delta": 41
     },
     {
       "country": "KR",
       "name": "Higgsfield: AI 영상 생성기",
       "developer": "Felix Lindner",
-      "prev_rank": 84,
-      "curr_rank": 54,
-      "delta": 30
-    },
-    {
-      "country": "AU",
-      "name": "Photoroom: AI Photo & Video",
-      "developer": "Photoroom",
-      "prev_rank": 99,
-      "curr_rank": 69,
-      "delta": 30
-    },
-    {
-      "country": "KR",
-      "name": "Evoto 이보토 - 사진 편집 & AI 보정",
-      "developer": "TRUESIGHT PTE. LTD.",
-      "prev_rank": 100,
-      "curr_rank": 75,
-      "delta": 25
-    },
-    {
-      "country": "DE",
-      "name": "Passfoto - PhotoAiD",
-      "developer": "Photo Aid",
-      "prev_rank": 95,
-      "curr_rank": 72,
-      "delta": 23
-    },
-    {
-      "country": "KR",
-      "name": "타입캐스트 - AI 음성 제작",
-      "developer": "Neosapience, Inc.",
-      "prev_rank": 75,
-      "curr_rank": 52,
-      "delta": 23
-    },
-    {
-      "country": "KR",
-      "name": "힉스필드 Video AI - 바이럴 영상을 내꺼로",
-      "developer": "Dongwon Ahn",
-      "prev_rank": 28,
-      "curr_rank": 7,
-      "delta": 21
-    },
-    {
-      "country": "ID",
-      "name": "ElevenLabs: AI Voice Generator",
-      "developer": "ElevenLabs, Inc.",
-      "prev_rank": 66,
-      "curr_rank": 45,
-      "delta": 21
+      "prev_rank": 89,
+      "curr_rank": 53,
+      "delta": 36
     },
     {
       "country": "US",
       "name": "VSCO: Photo & Video Editor",
       "developer": "Visual Supply Company",
       "prev_rank": 85,
-      "curr_rank": 65,
-      "delta": 20
+      "curr_rank": 53,
+      "delta": 32
     },
     {
       "country": "GB",
       "name": "AI Trendy Photo Editor",
       "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 79,
-      "curr_rank": 59,
-      "delta": 20
+      "prev_rank": 76,
+      "curr_rank": 48,
+      "delta": 28
     },
     {
-      "country": "DE",
-      "name": "Cantina: AI Video & Characters",
-      "developer": "Cantina, Inc",
-      "prev_rank": 78,
-      "curr_rank": 58,
-      "delta": 20
-    },
-    {
-      "country": "US",
-      "name": "Instories: AI Photo & Video",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 86,
-      "curr_rank": 68,
-      "delta": 18
-    },
-    {
-      "country": "IN",
-      "name": "FaceAlly: AI Baby & Age Editor",
-      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-      "prev_rank": 72,
-      "curr_rank": 54,
-      "delta": 18
+      "country": "AU",
+      "name": "AI Trendy Photo Editor",
+      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+      "prev_rank": 75,
+      "curr_rank": 47,
+      "delta": 28
     },
     {
       "country": "GB",
-      "name": "Blur Photo Editor & Mosaic",
-      "developer": "GIGABUBBLE INC.",
-      "prev_rank": 70,
-      "curr_rank": 53,
-      "delta": 17
+      "name": "ReelMe: AI Photo & Video",
+      "developer": "TPC INVEST PTE.LTD",
+      "prev_rank": 93,
+      "curr_rank": 67,
+      "delta": 26
+    },
+    {
+      "country": "DE",
+      "name": "Passfoto - PhotoAiD",
+      "developer": "Photo Aid",
+      "prev_rank": 96,
+      "curr_rank": 73,
+      "delta": 23
+    },
+    {
+      "country": "BR",
+      "name": "Criador de Video IA - Vimo AI",
+      "developer": "Mobile Ocean",
+      "prev_rank": 80,
+      "curr_rank": 58,
+      "delta": 22
+    },
+    {
+      "country": "ID",
+      "name": "Picsart AI Video Generator",
+      "developer": "PicsArt, Inc.",
+      "prev_rank": 80,
+      "curr_rank": 58,
+      "delta": 22
+    },
+    {
+      "country": "ID",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 60,
+      "curr_rank": 39,
+      "delta": 21
     },
     {
       "country": "FR",
       "name": "Photoroom: Photo & Vidéo IA",
       "developer": "Photoroom",
-      "prev_rank": 48,
-      "curr_rank": 31,
-      "delta": 17
+      "prev_rank": 50,
+      "curr_rank": 30,
+      "delta": 20
     },
     {
       "country": "JP",
       "name": "AIトレンド写真編集＆作成",
       "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
       "prev_rank": 85,
-      "curr_rank": 68,
-      "delta": 17
-    },
-    {
-      "country": "AU",
-      "name": "AI Trendy Photo Editor",
-      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 67,
-      "curr_rank": 51,
-      "delta": 16
+      "curr_rank": 67,
+      "delta": 18
     },
     {
       "country": "US",
       "name": "Captions: AI Edits Your Video",
       "developer": "Captions, LLC (US)",
-      "prev_rank": 61,
+      "prev_rank": 63,
       "curr_rank": 46,
-      "delta": 15
+      "delta": 17
+    },
+    {
+      "country": "GB",
+      "name": "Vids AI - Reels Video Editor",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 99,
+      "curr_rank": 82,
+      "delta": 17
+    },
+    {
+      "country": "DE",
+      "name": "Photoroom: KI-Foto & Video",
+      "developer": "Photoroom",
+      "prev_rank": 75,
+      "curr_rank": 58,
+      "delta": 17
+    },
+    {
+      "country": "US",
+      "name": "Photoroom: AI Photo & Video",
+      "developer": "Photoroom",
+      "prev_rank": 83,
+      "curr_rank": 67,
+      "delta": 16
+    },
+    {
+      "country": "US",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 88,
+      "curr_rank": 72,
+      "delta": 16
+    },
+    {
+      "country": "IN",
+      "name": "AI Video Generator - HeyGen",
+      "developer": "HeyGen Technology Inc",
+      "prev_rank": 86,
+      "curr_rank": 70,
+      "delta": 16
     },
     {
       "country": "US",
       "name": "PicCollage: Magic Photo Editor",
       "developer": "Cardinal Blue",
-      "prev_rank": 70,
-      "curr_rank": 55,
-      "delta": 15
-    },
-    {
-      "country": "ID",
-      "name": "InShot - AI Video Editor",
-      "developer": "SHANTANU PTE. LTD.",
-      "prev_rank": 44,
-      "curr_rank": 29,
-      "delta": 15
-    },
-    {
-      "country": "KR",
-      "name": "Posera: 사진 포즈 가이드 카메라",
-      "developer": "Homer Street Labs Inc.",
-      "prev_rank": 35,
-      "curr_rank": 21,
-      "delta": 14
-    },
-    {
-      "country": "KR",
-      "name": "ElevenLabs: AI Voice Generator",
-      "developer": "ElevenLabs, Inc.",
-      "prev_rank": 70,
+      "prev_rank": 71,
       "curr_rank": 56,
+      "delta": 15
+    },
+    {
+      "country": "US",
+      "name": "AI Photo Video Editor, Enhance",
+      "developer": "COOL SUMMER LIMITED",
+      "prev_rank": 99,
+      "curr_rank": 84,
+      "delta": 15
+    },
+    {
+      "country": "FR",
+      "name": "Blow Up AI: Deviens Viral",
+      "developer": "Mountains Studio LLC",
+      "prev_rank": 74,
+      "curr_rank": 59,
+      "delta": 15
+    },
+    {
+      "country": "GB",
+      "name": "Photoroom: AI Photo & Video",
+      "developer": "Photoroom",
+      "prev_rank": 79,
+      "curr_rank": 65,
       "delta": 14
     },
     {
       "country": "FR",
       "name": "WayShot:Aesthetic Photo Editor",
       "developer": "Romangic Lab LLC",
-      "prev_rank": 39,
-      "curr_rank": 26,
-      "delta": 13
+      "prev_rank": 34,
+      "curr_rank": 20,
+      "delta": 14
     },
     {
-      "country": "ID",
-      "name": "Collage Maker - Photo Editor",
-      "developer": "Shamble, Inc.",
+      "country": "US",
+      "name": "Vids AI - Reels Video Editor",
+      "developer": "Viral Vision Ltd.",
       "prev_rank": 81,
       "curr_rank": 68,
       "delta": 13
     },
     {
-      "country": "DE",
-      "name": "Photoroom: KI-Foto & Video",
-      "developer": "Photoroom",
-      "prev_rank": 80,
-      "curr_rank": 68,
-      "delta": 12
+      "country": "US",
+      "name": "Adobe Premiere: Video Editor",
+      "developer": "Adobe Inc.",
+      "prev_rank": 91,
+      "curr_rank": 78,
+      "delta": 13
     },
     {
-      "country": "BR",
-      "name": "Criador de Video IA - Vimo AI",
-      "developer": "Mobile Ocean",
-      "prev_rank": 78,
-      "curr_rank": 66,
+      "country": "KR",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 77,
+      "curr_rank": 64,
+      "delta": 13
+    },
+    {
+      "country": "US",
+      "name": "AI Photo Generator: ARTA",
+      "developer": "AIBY",
+      "prev_rank": 53,
+      "curr_rank": 41,
       "delta": 12
     },
     {
       "country": "US",
-      "name": "AI Avatar Generator - HeyGen",
-      "developer": "HeyGen Technology Inc",
-      "prev_rank": 66,
-      "curr_rank": 56,
+      "name": "PromoCut: AI Video Editor",
+      "developer": "Dipper LLC",
+      "prev_rank": 60,
+      "curr_rank": 48,
+      "delta": 12
+    },
+    {
+      "country": "KR",
+      "name": "Evoto 이보토 - 사진 편집 & AI 보정",
+      "developer": "TRUESIGHT PTE. LTD.",
+      "prev_rank": 96,
+      "curr_rank": 84,
+      "delta": 12
+    },
+    {
+      "country": "US",
+      "name": "Shots: Photo & Video Generator",
+      "developer": "DeePix AI",
+      "prev_rank": 44,
+      "curr_rank": 33,
+      "delta": 11
+    },
+    {
+      "country": "ID",
+      "name": "Kiva: AI Product Video & Ads",
+      "developer": "Artemis NovoCore Limited",
+      "prev_rank": 68,
+      "curr_rank": 57,
+      "delta": 11
+    },
+    {
+      "country": "US",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 52,
+      "curr_rank": 42,
+      "delta": 10
+    },
+    {
+      "country": "US",
+      "name": "Glowify - AI Hairstyle Try On",
+      "developer": "Flarial Interactive",
+      "prev_rank": 76,
+      "curr_rank": 66,
+      "delta": 10
+    },
+    {
+      "country": "BR",
+      "name": "ARTA: IA Art & Avatar de Fotos",
+      "developer": "AIBY",
+      "prev_rank": 50,
+      "curr_rank": 40,
+      "delta": 10
+    },
+    {
+      "country": "BR",
+      "name": "Editor de Fotos AI Trend",
+      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+      "prev_rank": 58,
+      "curr_rank": 48,
+      "delta": 10
+    },
+    {
+      "country": "BR",
+      "name": "Vids AI - Cria Reels e Stories",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 77,
+      "curr_rank": 67,
+      "delta": 10
+    },
+    {
+      "country": "KR",
+      "name": "타입캐스트 - AI 음성 제작",
+      "developer": "Neosapience, Inc.",
+      "prev_rank": 70,
+      "curr_rank": 60,
+      "delta": 10
+    },
+    {
+      "country": "IN",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 34,
+      "curr_rank": 24,
+      "delta": 10
+    },
+    {
+      "country": "IN",
+      "name": "Runway: AI Image & Video",
+      "developer": "runwayml",
+      "prev_rank": 78,
+      "curr_rank": 68,
+      "delta": 10
+    },
+    {
+      "country": "AU",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 51,
+      "curr_rank": 41,
+      "delta": 10
+    },
+    {
+      "country": "AU",
+      "name": "BeautyCam-Digicam&Photo Editor",
+      "developer": "Meitu Technology Co., Ltd.",
+      "prev_rank": 67,
+      "curr_rank": 57,
       "delta": 10
     }
   ],
   "by_country": {
+    "US": [
+      {
+        "country": "US",
+        "name": "Empose: Aesthetic Poses",
+        "developer": "Hakan Bayindir",
+        "prev_rank": 86,
+        "curr_rank": 28,
+        "delta": 58
+      },
+      {
+        "country": "US",
+        "name": "Evoto: Photo Editor & Retouch",
+        "developer": "TRUESIGHT PTE. LTD.",
+        "prev_rank": 98,
+        "curr_rank": 47,
+        "delta": 51
+      },
+      {
+        "country": "US",
+        "name": "VSCO: Photo & Video Editor",
+        "developer": "Visual Supply Company",
+        "prev_rank": 85,
+        "curr_rank": 53,
+        "delta": 32
+      },
+      {
+        "country": "US",
+        "name": "Captions: AI Edits Your Video",
+        "developer": "Captions, LLC (US)",
+        "prev_rank": 63,
+        "curr_rank": 46,
+        "delta": 17
+      },
+      {
+        "country": "US",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom",
+        "prev_rank": 83,
+        "curr_rank": 67,
+        "delta": 16
+      },
+      {
+        "country": "US",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 88,
+        "curr_rank": 72,
+        "delta": 16
+      },
+      {
+        "country": "US",
+        "name": "PicCollage: Magic Photo Editor",
+        "developer": "Cardinal Blue",
+        "prev_rank": 71,
+        "curr_rank": 56,
+        "delta": 15
+      },
+      {
+        "country": "US",
+        "name": "AI Photo Video Editor, Enhance",
+        "developer": "COOL SUMMER LIMITED",
+        "prev_rank": 99,
+        "curr_rank": 84,
+        "delta": 15
+      },
+      {
+        "country": "US",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 81,
+        "curr_rank": 68,
+        "delta": 13
+      },
+      {
+        "country": "US",
+        "name": "Adobe Premiere: Video Editor",
+        "developer": "Adobe Inc.",
+        "prev_rank": 91,
+        "curr_rank": 78,
+        "delta": 13
+      },
+      {
+        "country": "US",
+        "name": "AI Photo Generator: ARTA",
+        "developer": "AIBY",
+        "prev_rank": 53,
+        "curr_rank": 41,
+        "delta": 12
+      },
+      {
+        "country": "US",
+        "name": "PromoCut: AI Video Editor",
+        "developer": "Dipper LLC",
+        "prev_rank": 60,
+        "curr_rank": 48,
+        "delta": 12
+      },
+      {
+        "country": "US",
+        "name": "Shots: Photo & Video Generator",
+        "developer": "DeePix AI",
+        "prev_rank": 44,
+        "curr_rank": 33,
+        "delta": 11
+      },
+      {
+        "country": "US",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 52,
+        "curr_rank": 42,
+        "delta": 10
+      },
+      {
+        "country": "US",
+        "name": "Glowify - AI Hairstyle Try On",
+        "developer": "Flarial Interactive",
+        "prev_rank": 76,
+        "curr_rank": 66,
+        "delta": 10
+      }
+    ],
     "DE": [
       {
         "country": "DE",
         "name": "BeautyCam-Digicam&Photo Editor",
         "developer": "Meitu Technology Co., Ltd.",
-        "prev_rank": 83,
-        "curr_rank": 44,
-        "delta": 39
+        "prev_rank": 95,
+        "curr_rank": 37,
+        "delta": 58
       },
       {
         "country": "DE",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir",
-        "prev_rank": 57,
-        "curr_rank": 21,
-        "delta": 36
+        "prev_rank": 56,
+        "curr_rank": 15,
+        "delta": 41
       },
       {
         "country": "DE",
         "name": "Passfoto - PhotoAiD",
         "developer": "Photo Aid",
-        "prev_rank": 95,
-        "curr_rank": 72,
+        "prev_rank": 96,
+        "curr_rank": 73,
         "delta": 23
-      },
-      {
-        "country": "DE",
-        "name": "Cantina: AI Video & Characters",
-        "developer": "Cantina, Inc",
-        "prev_rank": 78,
-        "curr_rank": 58,
-        "delta": 20
       },
       {
         "country": "DE",
         "name": "Photoroom: KI-Foto & Video",
         "developer": "Photoroom",
-        "prev_rank": 80,
-        "curr_rank": 68,
-        "delta": 12
-      }
-    ],
-    "GB": [
-      {
-        "country": "GB",
-        "name": "ReelMe: AI Photo & Video",
-        "developer": "TPC INVEST PTE.LTD",
-        "prev_rank": 99,
-        "curr_rank": 65,
-        "delta": 34
-      },
-      {
-        "country": "GB",
-        "name": "AI Trendy Photo Editor",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 79,
-        "curr_rank": 59,
-        "delta": 20
-      },
-      {
-        "country": "GB",
-        "name": "Blur Photo Editor & Mosaic",
-        "developer": "GIGABUBBLE INC.",
-        "prev_rank": 70,
-        "curr_rank": 53,
+        "prev_rank": 75,
+        "curr_rank": 58,
         "delta": 17
       }
     ],
@@ -307,145 +515,153 @@
         "country": "KR",
         "name": "Higgsfield: AI 영상 생성기",
         "developer": "Felix Lindner",
-        "prev_rank": 84,
-        "curr_rank": 54,
-        "delta": 30
-      },
-      {
-        "country": "KR",
-        "name": "Evoto 이보토 - 사진 편집 & AI 보정",
-        "developer": "TRUESIGHT PTE. LTD.",
-        "prev_rank": 100,
-        "curr_rank": 75,
-        "delta": 25
-      },
-      {
-        "country": "KR",
-        "name": "타입캐스트 - AI 음성 제작",
-        "developer": "Neosapience, Inc.",
-        "prev_rank": 75,
-        "curr_rank": 52,
-        "delta": 23
-      },
-      {
-        "country": "KR",
-        "name": "힉스필드 Video AI - 바이럴 영상을 내꺼로",
-        "developer": "Dongwon Ahn",
-        "prev_rank": 28,
-        "curr_rank": 7,
-        "delta": 21
-      },
-      {
-        "country": "KR",
-        "name": "Posera: 사진 포즈 가이드 카메라",
-        "developer": "Homer Street Labs Inc.",
-        "prev_rank": 35,
-        "curr_rank": 21,
-        "delta": 14
+        "prev_rank": 89,
+        "curr_rank": 53,
+        "delta": 36
       },
       {
         "country": "KR",
         "name": "ElevenLabs: AI Voice Generator",
         "developer": "ElevenLabs, Inc.",
+        "prev_rank": 77,
+        "curr_rank": 64,
+        "delta": 13
+      },
+      {
+        "country": "KR",
+        "name": "Evoto 이보토 - 사진 편집 & AI 보정",
+        "developer": "TRUESIGHT PTE. LTD.",
+        "prev_rank": 96,
+        "curr_rank": 84,
+        "delta": 12
+      },
+      {
+        "country": "KR",
+        "name": "타입캐스트 - AI 음성 제작",
+        "developer": "Neosapience, Inc.",
         "prev_rank": 70,
-        "curr_rank": 56,
+        "curr_rank": 60,
+        "delta": 10
+      }
+    ],
+    "GB": [
+      {
+        "country": "GB",
+        "name": "AI Trendy Photo Editor",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 76,
+        "curr_rank": 48,
+        "delta": 28
+      },
+      {
+        "country": "GB",
+        "name": "ReelMe: AI Photo & Video",
+        "developer": "TPC INVEST PTE.LTD",
+        "prev_rank": 93,
+        "curr_rank": 67,
+        "delta": 26
+      },
+      {
+        "country": "GB",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 99,
+        "curr_rank": 82,
+        "delta": 17
+      },
+      {
+        "country": "GB",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom",
+        "prev_rank": 79,
+        "curr_rank": 65,
         "delta": 14
       }
     ],
     "AU": [
       {
         "country": "AU",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom",
-        "prev_rank": 99,
-        "curr_rank": 69,
-        "delta": 30
+        "name": "AI Trendy Photo Editor",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 75,
+        "curr_rank": 47,
+        "delta": 28
       },
       {
         "country": "AU",
-        "name": "AI Trendy Photo Editor",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 51,
+        "curr_rank": 41,
+        "delta": 10
+      },
+      {
+        "country": "AU",
+        "name": "BeautyCam-Digicam&Photo Editor",
+        "developer": "Meitu Technology Co., Ltd.",
         "prev_rank": 67,
-        "curr_rank": 51,
-        "delta": 16
+        "curr_rank": 57,
+        "delta": 10
+      }
+    ],
+    "BR": [
+      {
+        "country": "BR",
+        "name": "Criador de Video IA - Vimo AI",
+        "developer": "Mobile Ocean",
+        "prev_rank": 80,
+        "curr_rank": 58,
+        "delta": 22
+      },
+      {
+        "country": "BR",
+        "name": "ARTA: IA Art & Avatar de Fotos",
+        "developer": "AIBY",
+        "prev_rank": 50,
+        "curr_rank": 40,
+        "delta": 10
+      },
+      {
+        "country": "BR",
+        "name": "Editor de Fotos AI Trend",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 58,
+        "curr_rank": 48,
+        "delta": 10
+      },
+      {
+        "country": "BR",
+        "name": "Vids AI - Cria Reels e Stories",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 77,
+        "curr_rank": 67,
+        "delta": 10
       }
     ],
     "ID": [
       {
         "country": "ID",
+        "name": "Picsart AI Video Generator",
+        "developer": "PicsArt, Inc.",
+        "prev_rank": 80,
+        "curr_rank": 58,
+        "delta": 22
+      },
+      {
+        "country": "ID",
         "name": "ElevenLabs: AI Voice Generator",
         "developer": "ElevenLabs, Inc.",
-        "prev_rank": 66,
-        "curr_rank": 45,
+        "prev_rank": 60,
+        "curr_rank": 39,
         "delta": 21
       },
       {
         "country": "ID",
-        "name": "InShot - AI Video Editor",
-        "developer": "SHANTANU PTE. LTD.",
-        "prev_rank": 44,
-        "curr_rank": 29,
-        "delta": 15
-      },
-      {
-        "country": "ID",
-        "name": "Collage Maker - Photo Editor",
-        "developer": "Shamble, Inc.",
-        "prev_rank": 81,
-        "curr_rank": 68,
-        "delta": 13
-      }
-    ],
-    "US": [
-      {
-        "country": "US",
-        "name": "VSCO: Photo & Video Editor",
-        "developer": "Visual Supply Company",
-        "prev_rank": 85,
-        "curr_rank": 65,
-        "delta": 20
-      },
-      {
-        "country": "US",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 86,
-        "curr_rank": 68,
-        "delta": 18
-      },
-      {
-        "country": "US",
-        "name": "Captions: AI Edits Your Video",
-        "developer": "Captions, LLC (US)",
-        "prev_rank": 61,
-        "curr_rank": 46,
-        "delta": 15
-      },
-      {
-        "country": "US",
-        "name": "PicCollage: Magic Photo Editor",
-        "developer": "Cardinal Blue",
-        "prev_rank": 70,
-        "curr_rank": 55,
-        "delta": 15
-      },
-      {
-        "country": "US",
-        "name": "AI Avatar Generator - HeyGen",
-        "developer": "HeyGen Technology Inc",
-        "prev_rank": 66,
-        "curr_rank": 56,
-        "delta": 10
-      }
-    ],
-    "IN": [
-      {
-        "country": "IN",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 72,
-        "curr_rank": 54,
-        "delta": 18
+        "name": "Kiva: AI Product Video & Ads",
+        "developer": "Artemis NovoCore Limited",
+        "prev_rank": 68,
+        "curr_rank": 57,
+        "delta": 11
       }
     ],
     "FR": [
@@ -453,17 +669,25 @@
         "country": "FR",
         "name": "Photoroom: Photo & Vidéo IA",
         "developer": "Photoroom",
-        "prev_rank": 48,
-        "curr_rank": 31,
-        "delta": 17
+        "prev_rank": 50,
+        "curr_rank": 30,
+        "delta": 20
+      },
+      {
+        "country": "FR",
+        "name": "Blow Up AI: Deviens Viral",
+        "developer": "Mountains Studio LLC",
+        "prev_rank": 74,
+        "curr_rank": 59,
+        "delta": 15
       },
       {
         "country": "FR",
         "name": "WayShot:Aesthetic Photo Editor",
         "developer": "Romangic Lab LLC",
-        "prev_rank": 39,
-        "curr_rank": 26,
-        "delta": 13
+        "prev_rank": 34,
+        "curr_rank": 20,
+        "delta": 14
       }
     ],
     "JP": [
@@ -472,18 +696,34 @@
         "name": "AIトレンド写真編集＆作成",
         "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
         "prev_rank": 85,
-        "curr_rank": 68,
-        "delta": 17
+        "curr_rank": 67,
+        "delta": 18
       }
     ],
-    "BR": [
+    "IN": [
       {
-        "country": "BR",
-        "name": "Criador de Video IA - Vimo AI",
-        "developer": "Mobile Ocean",
+        "country": "IN",
+        "name": "AI Video Generator - HeyGen",
+        "developer": "HeyGen Technology Inc",
+        "prev_rank": 86,
+        "curr_rank": 70,
+        "delta": 16
+      },
+      {
+        "country": "IN",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 34,
+        "curr_rank": 24,
+        "delta": 10
+      },
+      {
+        "country": "IN",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml",
         "prev_rank": 78,
-        "curr_rank": 66,
-        "delta": 12
+        "curr_rank": 68,
+        "delta": 10
       }
     ]
   },
@@ -491,22 +731,27 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "BeautyCam-Digicam&Photo Editor leads with +39 jump in DE"
+      "text": "Empose: Aesthetic Poses leads with +58 jump in US"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "KR has 6 rising apps - highest activity today"
+      "text": "US has 15 rising apps - highest activity today"
+    },
+    {
+      "type": "app-note",
+      "icon": "📱",
+      "text": "Vids AI apps trending with 3 variants rising"
     },
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "ElevenLabs: AI Voice Generator rising in 2 markets: ID, KR"
+      "text": "ElevenLabs: AI Voice Generator rising in 5 markets: ID, KR, US, IN, AU"
     }
   ],
   "meta": {
-    "prev_date": "2026-12-05",
-    "curr_date": "2026-12-10",
+    "prev_date": "2026-12-06",
+    "curr_date": "2026-12-11",
     "days": 5
   }
 }
