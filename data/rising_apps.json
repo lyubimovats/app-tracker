@@ -2,35 +2,43 @@
   "rising": [
     {
       "country": "KR",
-      "name": "Higgsfield: AI 영상 생성기",
-      "developer": "Felix Lindner",
-      "prev_rank": 53,
-      "curr_rank": 29,
-      "delta": 24
-    },
-    {
-      "country": "KR",
       "name": "AI Catch(AI 캐치): AI 영상 생성기",
       "developer": "Prominent Fortune PTE. LTD",
       "prev_rank": 29,
-      "curr_rank": 7,
-      "delta": 22
+      "curr_rank": 3,
+      "delta": 26
     },
     {
       "country": "KR",
       "name": "힉스필드 Video AI - Genjutsu",
       "developer": "Sandman Bedding LLC",
       "prev_rank": 85,
-      "curr_rank": 64,
-      "delta": 21
+      "curr_rank": 61,
+      "delta": 24
+    },
+    {
+      "country": "KR",
+      "name": "AI 트렌드 사진 편집기",
+      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+      "prev_rank": 93,
+      "curr_rank": 69,
+      "delta": 24
+    },
+    {
+      "country": "KR",
+      "name": "Higgsfield: AI 영상 생성기",
+      "developer": "Felix Lindner",
+      "prev_rank": 53,
+      "curr_rank": 30,
+      "delta": 23
     },
     {
       "country": "JP",
       "name": "Anijam：AI動画メーカー",
       "developer": "SEEKOO HK LIMITED",
       "prev_rank": 91,
-      "curr_rank": 72,
-      "delta": 19
+      "curr_rank": 74,
+      "delta": 17
     },
     {
       "country": "DE",
@@ -41,159 +49,111 @@
       "delta": 16
     },
     {
-      "country": "GB",
-      "name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "prev_rank": 61,
-      "curr_rank": 46,
+      "country": "FR",
+      "name": "Pollo AI : Vidéo et image IA",
+      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+      "prev_rank": 99,
+      "curr_rank": 83,
+      "delta": 16
+    },
+    {
+      "country": "US",
+      "name": "ReelMe: AI Photo & Video",
+      "developer": "TPC INVEST PTE.LTD",
+      "prev_rank": 70,
+      "curr_rank": 55,
       "delta": 15
+    },
+    {
+      "country": "ID",
+      "name": "EPIK - AI Photo & Video Editor",
+      "developer": "SNOW Corporation",
+      "prev_rank": 79,
+      "curr_rank": 65,
+      "delta": 14
+    },
+    {
+      "country": "GB",
+      "name": "Photoroom: AI Photo & Video",
+      "developer": "Photoroom",
+      "prev_rank": 65,
+      "curr_rank": 52,
+      "delta": 13
+    },
+    {
+      "country": "DE",
+      "name": "Pollo AI: KI-Video & KI-Bilder",
+      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+      "prev_rank": 89,
+      "curr_rank": 76,
+      "delta": 13
     },
     {
       "country": "BR",
       "name": "Instories: AI Fotos & Videos",
       "developer": "Ylee Studio LTD",
       "prev_rank": 74,
-      "curr_rank": 59,
-      "delta": 15
-    },
-    {
-      "country": "US",
-      "name": "Remini - AI Photo Enhancer",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 85,
-      "curr_rank": 72,
+      "curr_rank": 61,
       "delta": 13
     },
     {
-      "country": "FR",
-      "name": "Collage Maker - LiveCollage AI",
-      "developer": "VIDEO EDITOR PTE. LTD.",
-      "prev_rank": 94,
-      "curr_rank": 81,
-      "delta": 13
-    },
-    {
-      "country": "BR",
-      "name": "Retake AI: Editor de Fotos",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 79,
-      "curr_rank": 66,
-      "delta": 13
-    },
-    {
-      "country": "KR",
-      "name": "AI 트렌드 사진 편집기",
+      "country": "JP",
+      "name": "AIトレンド写真編集＆作成",
       "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 93,
-      "curr_rank": 80,
-      "delta": 13
-    },
-    {
-      "country": "KR",
-      "name": "Filmora: AI 영상 제작 & 동영상 편집",
-      "developer": "Shenzhen Wondershare Software Co., Ltd",
-      "prev_rank": 97,
-      "curr_rank": 84,
+      "prev_rank": 67,
+      "curr_rank": 54,
       "delta": 13
     },
     {
       "country": "US",
-      "name": "Photoroom: AI Photo & Video",
-      "developer": "Photoroom",
-      "prev_rank": 67,
-      "curr_rank": 57,
-      "delta": 10
-    },
-    {
-      "country": "GB",
-      "name": "Remini - AI Photo Enhancer",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 76,
-      "curr_rank": 66,
-      "delta": 10
+      "name": "EPIK - AI Photo & Video Editor",
+      "developer": "SNOW Corporation",
+      "prev_rank": 87,
+      "curr_rank": 76,
+      "delta": 11
     },
     {
       "country": "DE",
       "name": "Mosaik+ Unschärfe Foto",
       "developer": "Shiho Sadamizu",
       "prev_rank": 63,
-      "curr_rank": 53,
-      "delta": 10
-    },
-    {
-      "country": "BR",
-      "name": "Pollo AI: Vídeo e Imagem IA",
-      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
-      "prev_rank": 75,
-      "curr_rank": 65,
-      "delta": 10
-    },
-    {
-      "country": "JP",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 83,
-      "curr_rank": 73,
-      "delta": 10
-    },
-    {
-      "country": "AU",
-      "name": "Airbrush: Face Photo Editor",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 80,
-      "curr_rank": 70,
-      "delta": 10
-    },
-    {
-      "country": "AU",
-      "name": "Remini - AI Photo Editor",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 83,
-      "curr_rank": 73,
-      "delta": 10
+      "curr_rank": 52,
+      "delta": 11
     }
   ],
   "by_country": {
     "KR": [
       {
         "country": "KR",
-        "name": "Higgsfield: AI 영상 생성기",
-        "developer": "Felix Lindner",
-        "prev_rank": 53,
-        "curr_rank": 29,
-        "delta": 24
-      },
-      {
-        "country": "KR",
         "name": "AI Catch(AI 캐치): AI 영상 생성기",
         "developer": "Prominent Fortune PTE. LTD",
         "prev_rank": 29,
-        "curr_rank": 7,
-        "delta": 22
+        "curr_rank": 3,
+        "delta": 26
       },
       {
         "country": "KR",
         "name": "힉스필드 Video AI - Genjutsu",
         "developer": "Sandman Bedding LLC",
         "prev_rank": 85,
-        "curr_rank": 64,
-        "delta": 21
+        "curr_rank": 61,
+        "delta": 24
       },
       {
         "country": "KR",
         "name": "AI 트렌드 사진 편집기",
         "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
         "prev_rank": 93,
-        "curr_rank": 80,
-        "delta": 13
+        "curr_rank": 69,
+        "delta": 24
       },
       {
         "country": "KR",
-        "name": "Filmora: AI 영상 제작 & 동영상 편집",
-        "developer": "Shenzhen Wondershare Software Co., Ltd",
-        "prev_rank": 97,
-        "curr_rank": 84,
-        "delta": 13
+        "name": "Higgsfield: AI 영상 생성기",
+        "developer": "Felix Lindner",
+        "prev_rank": 53,
+        "curr_rank": 30,
+        "delta": 23
       }
     ],
     "JP": [
@@ -202,16 +162,16 @@
         "name": "Anijam：AI動画メーカー",
         "developer": "SEEKOO HK LIMITED",
         "prev_rank": 91,
-        "curr_rank": 72,
-        "delta": 19
+        "curr_rank": 74,
+        "delta": 17
       },
       {
         "country": "JP",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 83,
-        "curr_rank": 73,
-        "delta": 10
+        "name": "AIトレンド写真編集＆作成",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 67,
+        "curr_rank": 54,
+        "delta": 13
       }
     ],
     "DE": [
@@ -225,29 +185,67 @@
       },
       {
         "country": "DE",
+        "name": "Pollo AI: KI-Video & KI-Bilder",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+        "prev_rank": 89,
+        "curr_rank": 76,
+        "delta": 13
+      },
+      {
+        "country": "DE",
         "name": "Mosaik+ Unschärfe Foto",
         "developer": "Shiho Sadamizu",
         "prev_rank": 63,
-        "curr_rank": 53,
-        "delta": 10
+        "curr_rank": 52,
+        "delta": 11
+      }
+    ],
+    "FR": [
+      {
+        "country": "FR",
+        "name": "Pollo AI : Vidéo et image IA",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+        "prev_rank": 99,
+        "curr_rank": 83,
+        "delta": 16
+      }
+    ],
+    "US": [
+      {
+        "country": "US",
+        "name": "ReelMe: AI Photo & Video",
+        "developer": "TPC INVEST PTE.LTD",
+        "prev_rank": 70,
+        "curr_rank": 55,
+        "delta": 15
+      },
+      {
+        "country": "US",
+        "name": "EPIK - AI Photo & Video Editor",
+        "developer": "SNOW Corporation",
+        "prev_rank": 87,
+        "curr_rank": 76,
+        "delta": 11
+      }
+    ],
+    "ID": [
+      {
+        "country": "ID",
+        "name": "EPIK - AI Photo & Video Editor",
+        "developer": "SNOW Corporation",
+        "prev_rank": 79,
+        "curr_rank": 65,
+        "delta": 14
       }
     ],
     "GB": [
       {
         "country": "GB",
-        "name": "Aura Frames",
-        "developer": "Aura Home, Inc.",
-        "prev_rank": 61,
-        "curr_rank": 46,
-        "delta": 15
-      },
-      {
-        "country": "GB",
-        "name": "Remini - AI Photo Enhancer",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 76,
-        "curr_rank": 66,
-        "delta": 10
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom",
+        "prev_rank": 65,
+        "curr_rank": 52,
+        "delta": 13
       }
     ],
     "BR": [
@@ -256,70 +254,8 @@
         "name": "Instories: AI Fotos & Videos",
         "developer": "Ylee Studio LTD",
         "prev_rank": 74,
-        "curr_rank": 59,
-        "delta": 15
-      },
-      {
-        "country": "BR",
-        "name": "Retake AI: Editor de Fotos",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 79,
-        "curr_rank": 66,
+        "curr_rank": 61,
         "delta": 13
-      },
-      {
-        "country": "BR",
-        "name": "Pollo AI: Vídeo e Imagem IA",
-        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
-        "prev_rank": 75,
-        "curr_rank": 65,
-        "delta": 10
-      }
-    ],
-    "US": [
-      {
-        "country": "US",
-        "name": "Remini - AI Photo Enhancer",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 85,
-        "curr_rank": 72,
-        "delta": 13
-      },
-      {
-        "country": "US",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom",
-        "prev_rank": 67,
-        "curr_rank": 57,
-        "delta": 10
-      }
-    ],
-    "FR": [
-      {
-        "country": "FR",
-        "name": "Collage Maker - LiveCollage AI",
-        "developer": "VIDEO EDITOR PTE. LTD.",
-        "prev_rank": 94,
-        "curr_rank": 81,
-        "delta": 13
-      }
-    ],
-    "AU": [
-      {
-        "country": "AU",
-        "name": "Airbrush: Face Photo Editor",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 80,
-        "curr_rank": 70,
-        "delta": 10
-      },
-      {
-        "country": "AU",
-        "name": "Remini - AI Photo Editor",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 83,
-        "curr_rank": 73,
-        "delta": 10
       }
     ]
   },
@@ -327,17 +263,17 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Higgsfield: AI 영상 생성기 leads with +24 jump in KR"
+      "text": "AI Catch(AI 캐치): AI 영상 생성기 leads with +26 jump in KR"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "KR has 5 rising apps - highest activity today"
+      "text": "KR has 4 rising apps - highest activity today"
     },
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "Remini - AI Photo Enhancer rising in 2 markets: US, GB"
+      "text": "EPIK - AI Photo & Video Editor rising in 2 markets: ID, US"
     }
   ],
   "meta": {
