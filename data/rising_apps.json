@@ -33,27 +33,19 @@
       "delta": 24
     },
     {
-      "country": "DE",
-      "name": "Clicked: AI Editor & Beautify",
-      "developer": "Clicked",
-      "prev_rank": 67,
-      "curr_rank": 49,
-      "delta": 18
-    },
-    {
-      "country": "AU",
-      "name": "Zoombo: AI Image&Video Editor",
-      "developer": "CoNext Limited",
-      "prev_rank": 99,
-      "curr_rank": 81,
-      "delta": 18
-    },
-    {
       "country": "ID",
       "name": "Liit - Photo & Video Editor",
       "developer": "DAZZ PTE. LTD.",
       "prev_rank": 81,
-      "curr_rank": 64,
+      "curr_rank": 62,
+      "delta": 19
+    },
+    {
+      "country": "DE",
+      "name": "Clicked: AI Editor & Beautify",
+      "developer": "Clicked",
+      "prev_rank": 67,
+      "curr_rank": 50,
       "delta": 17
     },
     {
@@ -65,44 +57,28 @@
       "delta": 17
     },
     {
+      "country": "AU",
+      "name": "Zoombo: AI Image&Video Editor",
+      "developer": "CoNext Limited",
+      "prev_rank": 99,
+      "curr_rank": 82,
+      "delta": 17
+    },
+    {
       "country": "DE",
       "name": "Prima: Posen für jedes Foto",
       "developer": "Access2 GmbH",
       "prev_rank": 43,
-      "curr_rank": 28,
-      "delta": 15
-    },
-    {
-      "country": "US",
-      "name": "Prequel: Photo & Video Editor",
-      "developer": "Prequel Inc.",
-      "prev_rank": 78,
-      "curr_rank": 64,
+      "curr_rank": 29,
       "delta": 14
-    },
-    {
-      "country": "GB",
-      "name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "prev_rank": 42,
-      "curr_rank": 30,
-      "delta": 12
-    },
-    {
-      "country": "FR",
-      "name": "Collage Maker - LiveCollage AI",
-      "developer": "VIDEO EDITOR PTE. LTD.",
-      "prev_rank": 98,
-      "curr_rank": 86,
-      "delta": 12
     },
     {
       "country": "BR",
       "name": "Retake AI: Editor de Fotos",
       "developer": "CODEWAY TECHNOLOGIES - FZCO",
       "prev_rank": 60,
-      "curr_rank": 48,
-      "delta": 12
+      "curr_rank": 47,
+      "delta": 13
     },
     {
       "country": "DE",
@@ -113,20 +89,52 @@
       "delta": 11
     },
     {
-      "country": "KR",
-      "name": "Runway: AI 동영상·이미지 생성",
-      "developer": "runwayml",
-      "prev_rank": 71,
-      "curr_rank": 60,
-      "delta": 11
+      "country": "US",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 72,
+      "curr_rank": 62,
+      "delta": 10
+    },
+    {
+      "country": "US",
+      "name": "Prequel: Photo & Video Editor",
+      "developer": "Prequel Inc.",
+      "prev_rank": 78,
+      "curr_rank": 68,
+      "delta": 10
+    },
+    {
+      "country": "GB",
+      "name": "Aura Frames",
+      "developer": "Aura Home, Inc.",
+      "prev_rank": 42,
+      "curr_rank": 32,
+      "delta": 10
+    },
+    {
+      "country": "FR",
+      "name": "Collage Maker - LiveCollage AI",
+      "developer": "VIDEO EDITOR PTE. LTD.",
+      "prev_rank": 98,
+      "curr_rank": 88,
+      "delta": 10
+    },
+    {
+      "country": "BR",
+      "name": "Editor de Fotos AI Trend",
+      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+      "prev_rank": 43,
+      "curr_rank": 33,
+      "delta": 10
     },
     {
       "country": "AU",
       "name": "Remini - AI Photo Editor",
       "developer": "BENDING SPOONS OPERATIONS SPA",
       "prev_rank": 77,
-      "curr_rank": 66,
-      "delta": 11
+      "curr_rank": 67,
+      "delta": 10
     }
   ],
   "by_country": {
@@ -138,14 +146,6 @@
         "prev_rank": 81,
         "curr_rank": 34,
         "delta": 47
-      },
-      {
-        "country": "KR",
-        "name": "Runway: AI 동영상·이미지 생성",
-        "developer": "runwayml",
-        "prev_rank": 71,
-        "curr_rank": 60,
-        "delta": 11
       }
     ],
     "AU": [
@@ -159,14 +159,6 @@
       },
       {
         "country": "AU",
-        "name": "Zoombo: AI Image&Video Editor",
-        "developer": "CoNext Limited",
-        "prev_rank": 99,
-        "curr_rank": 81,
-        "delta": 18
-      },
-      {
-        "country": "AU",
         "name": "Clicked: AI Photo Editor",
         "developer": "Clicked",
         "prev_rank": 50,
@@ -175,11 +167,19 @@
       },
       {
         "country": "AU",
+        "name": "Zoombo: AI Image&Video Editor",
+        "developer": "CoNext Limited",
+        "prev_rank": 99,
+        "curr_rank": 82,
+        "delta": 17
+      },
+      {
+        "country": "AU",
         "name": "Remini - AI Photo Editor",
         "developer": "BENDING SPOONS OPERATIONS SPA",
         "prev_rank": 77,
-        "curr_rank": 66,
-        "delta": 11
+        "curr_rank": 67,
+        "delta": 10
       }
     ],
     "GB": [
@@ -196,8 +196,8 @@
         "name": "Aura Frames",
         "developer": "Aura Home, Inc.",
         "prev_rank": 42,
-        "curr_rank": 30,
-        "delta": 12
+        "curr_rank": 32,
+        "delta": 10
       }
     ],
     "IN": [
@@ -210,22 +210,32 @@
         "delta": 24
       }
     ],
+    "ID": [
+      {
+        "country": "ID",
+        "name": "Liit - Photo & Video Editor",
+        "developer": "DAZZ PTE. LTD.",
+        "prev_rank": 81,
+        "curr_rank": 62,
+        "delta": 19
+      }
+    ],
     "DE": [
       {
         "country": "DE",
         "name": "Clicked: AI Editor & Beautify",
         "developer": "Clicked",
         "prev_rank": 67,
-        "curr_rank": 49,
-        "delta": 18
+        "curr_rank": 50,
+        "delta": 17
       },
       {
         "country": "DE",
         "name": "Prima: Posen für jedes Foto",
         "developer": "Access2 GmbH",
         "prev_rank": 43,
-        "curr_rank": 28,
-        "delta": 15
+        "curr_rank": 29,
+        "delta": 14
       },
       {
         "country": "DE",
@@ -236,24 +246,40 @@
         "delta": 11
       }
     ],
-    "ID": [
+    "BR": [
       {
-        "country": "ID",
-        "name": "Liit - Photo & Video Editor",
-        "developer": "DAZZ PTE. LTD.",
-        "prev_rank": 81,
-        "curr_rank": 64,
-        "delta": 17
+        "country": "BR",
+        "name": "Retake AI: Editor de Fotos",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 60,
+        "curr_rank": 47,
+        "delta": 13
+      },
+      {
+        "country": "BR",
+        "name": "Editor de Fotos AI Trend",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 43,
+        "curr_rank": 33,
+        "delta": 10
       }
     ],
     "US": [
       {
         "country": "US",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 72,
+        "curr_rank": 62,
+        "delta": 10
+      },
+      {
+        "country": "US",
         "name": "Prequel: Photo & Video Editor",
         "developer": "Prequel Inc.",
         "prev_rank": 78,
-        "curr_rank": 64,
-        "delta": 14
+        "curr_rank": 68,
+        "delta": 10
       }
     ],
     "FR": [
@@ -262,18 +288,8 @@
         "name": "Collage Maker - LiveCollage AI",
         "developer": "VIDEO EDITOR PTE. LTD.",
         "prev_rank": 98,
-        "curr_rank": 86,
-        "delta": 12
-      }
-    ],
-    "BR": [
-      {
-        "country": "BR",
-        "name": "Retake AI: Editor de Fotos",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 60,
-        "curr_rank": 48,
-        "delta": 12
+        "curr_rank": 88,
+        "delta": 10
       }
     ]
   },
