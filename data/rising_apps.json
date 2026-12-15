@@ -1,14 +1,6 @@
 {
   "rising": [
     {
-      "country": "US",
-      "name": "FaceAlly: AI Baby & Age Editor",
-      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-      "prev_rank": 91,
-      "curr_rank": 48,
-      "delta": 43
-    },
-    {
       "country": "GB",
       "name": "Empose: Aesthetic Poses",
       "developer": "Hakan Bayindir",
@@ -17,27 +9,27 @@
       "delta": 41
     },
     {
+      "country": "US",
+      "name": "FaceAlly: AI Baby & Age Editor",
+      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+      "prev_rank": 91,
+      "curr_rank": 51,
+      "delta": 40
+    },
+    {
       "country": "FR",
       "name": "Pollo AI : Vidéo et image IA",
       "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
       "prev_rank": 79,
-      "curr_rank": 55,
-      "delta": 24
+      "curr_rank": 51,
+      "delta": 28
     },
     {
       "country": "FR",
       "name": "Prima : idées de poses & photo",
       "developer": "Access2 GmbH",
       "prev_rank": 86,
-      "curr_rank": 64,
-      "delta": 22
-    },
-    {
-      "country": "JP",
-      "name": "AIトレンド写真編集＆作成",
-      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 53,
-      "curr_rank": 32,
+      "curr_rank": 65,
       "delta": 21
     },
     {
@@ -49,12 +41,28 @@
       "delta": 21
     },
     {
-      "country": "KR",
-      "name": "AI 트렌드 사진 편집기",
-      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 48,
-      "curr_rank": 28,
+      "country": "AU",
+      "name": "Photoroom: AI Photo & Video",
+      "developer": "Photoroom",
+      "prev_rank": 96,
+      "curr_rank": 76,
       "delta": 20
+    },
+    {
+      "country": "BR",
+      "name": "Criador de Video IA - Vimo AI",
+      "developer": "Mobile Ocean",
+      "prev_rank": 72,
+      "curr_rank": 54,
+      "delta": 18
+    },
+    {
+      "country": "AU",
+      "name": "VSCO: Photo Editor",
+      "developer": "Visual Supply Company",
+      "prev_rank": 98,
+      "curr_rank": 80,
+      "delta": 18
     },
     {
       "country": "GB",
@@ -65,113 +73,63 @@
       "delta": 17
     },
     {
-      "country": "BR",
-      "name": "Criador de Video IA - Vimo AI",
-      "developer": "Mobile Ocean",
-      "prev_rank": 72,
-      "curr_rank": 56,
-      "delta": 16
-    },
-    {
-      "country": "AU",
-      "name": "VSCO: Photo Editor",
-      "developer": "Visual Supply Company",
-      "prev_rank": 98,
-      "curr_rank": 83,
-      "delta": 15
-    },
-    {
       "country": "KR",
-      "name": "Photoroom(포토룸): AI 사진 & 동영상",
-      "developer": "Photoroom",
-      "prev_rank": 97,
-      "curr_rank": 83,
-      "delta": 14
-    },
-    {
-      "country": "AU",
-      "name": "Photoroom: AI Photo & Video",
-      "developer": "Photoroom",
-      "prev_rank": 96,
-      "curr_rank": 82,
-      "delta": 14
-    },
-    {
-      "country": "AU",
-      "name": "AI Trendy Photo Editor",
+      "name": "AI 트렌드 사진 편집기",
       "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 38,
-      "curr_rank": 25,
-      "delta": 13
-    },
-    {
-      "country": "AU",
-      "name": "Retake AI Face & Selfie Editor",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 86,
-      "curr_rank": 73,
-      "delta": 13
-    },
-    {
-      "country": "KR",
-      "name": "Posera: 사진 포즈 가이드 카메라",
-      "developer": "Homer Street Labs Inc.",
-      "prev_rank": 33,
-      "curr_rank": 21,
-      "delta": 12
+      "prev_rank": 48,
+      "curr_rank": 31,
+      "delta": 17
     },
     {
       "country": "IN",
       "name": "Kapcut Video Editor",
       "developer": "River Scott",
       "prev_rank": 65,
-      "curr_rank": 53,
-      "delta": 12
+      "curr_rank": 48,
+      "delta": 17
     },
     {
       "country": "US",
       "name": "Higgsfield: AI Video Maker・",
       "developer": "Felix Lindner",
       "prev_rank": 96,
-      "curr_rank": 85,
-      "delta": 11
-    },
-    {
-      "country": "GB",
-      "name": "Runway: AI Image & Video",
-      "developer": "runwayml",
-      "prev_rank": 64,
-      "curr_rank": 53,
-      "delta": 11
+      "curr_rank": 82,
+      "delta": 14
     },
     {
       "country": "GB",
       "name": "Photoroom: AI Photo & Video",
       "developer": "Photoroom",
       "prev_rank": 67,
-      "curr_rank": 56,
+      "curr_rank": 54,
+      "delta": 13
+    },
+    {
+      "country": "JP",
+      "name": "AIトレンド写真編集＆作成",
+      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+      "prev_rank": 53,
+      "curr_rank": 42,
       "delta": 11
+    },
+    {
+      "country": "US",
+      "name": "AI Photo Generator: ARTA",
+      "developer": "AIBY",
+      "prev_rank": 49,
+      "curr_rank": 39,
+      "delta": 10
+    },
+    {
+      "country": "KR",
+      "name": "Posera: 사진 포즈 가이드 카메라",
+      "developer": "Homer Street Labs Inc.",
+      "prev_rank": 33,
+      "curr_rank": 23,
+      "delta": 10
     }
   ],
   "by_country": {
-    "US": [
-      {
-        "country": "US",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 91,
-        "curr_rank": 48,
-        "delta": 43
-      },
-      {
-        "country": "US",
-        "name": "Higgsfield: AI Video Maker・",
-        "developer": "Felix Lindner",
-        "prev_rank": 96,
-        "curr_rank": 85,
-        "delta": 11
-      }
-    ],
     "GB": [
       {
         "country": "GB",
@@ -191,19 +149,37 @@
       },
       {
         "country": "GB",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml",
-        "prev_rank": 64,
-        "curr_rank": 53,
-        "delta": 11
-      },
-      {
-        "country": "GB",
         "name": "Photoroom: AI Photo & Video",
         "developer": "Photoroom",
         "prev_rank": 67,
-        "curr_rank": 56,
-        "delta": 11
+        "curr_rank": 54,
+        "delta": 13
+      }
+    ],
+    "US": [
+      {
+        "country": "US",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+        "prev_rank": 91,
+        "curr_rank": 51,
+        "delta": 40
+      },
+      {
+        "country": "US",
+        "name": "Higgsfield: AI Video Maker・",
+        "developer": "Felix Lindner",
+        "prev_rank": 96,
+        "curr_rank": 82,
+        "delta": 14
+      },
+      {
+        "country": "US",
+        "name": "AI Photo Generator: ARTA",
+        "developer": "AIBY",
+        "prev_rank": 49,
+        "curr_rank": 39,
+        "delta": 10
       }
     ],
     "FR": [
@@ -212,25 +188,15 @@
         "name": "Pollo AI : Vidéo et image IA",
         "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
         "prev_rank": 79,
-        "curr_rank": 55,
-        "delta": 24
+        "curr_rank": 51,
+        "delta": 28
       },
       {
         "country": "FR",
         "name": "Prima : idées de poses & photo",
         "developer": "Access2 GmbH",
         "prev_rank": 86,
-        "curr_rank": 64,
-        "delta": 22
-      }
-    ],
-    "JP": [
-      {
-        "country": "JP",
-        "name": "AIトレンド写真編集＆作成",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 53,
-        "curr_rank": 32,
+        "curr_rank": 65,
         "delta": 21
       }
     ],
@@ -248,34 +214,26 @@
         "name": "Kapcut Video Editor",
         "developer": "River Scott",
         "prev_rank": 65,
-        "curr_rank": 53,
-        "delta": 12
+        "curr_rank": 48,
+        "delta": 17
       }
     ],
-    "KR": [
+    "AU": [
       {
-        "country": "KR",
-        "name": "AI 트렌드 사진 편집기",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 48,
-        "curr_rank": 28,
+        "country": "AU",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom",
+        "prev_rank": 96,
+        "curr_rank": 76,
         "delta": 20
       },
       {
-        "country": "KR",
-        "name": "Photoroom(포토룸): AI 사진 & 동영상",
-        "developer": "Photoroom",
-        "prev_rank": 97,
-        "curr_rank": 83,
-        "delta": 14
-      },
-      {
-        "country": "KR",
-        "name": "Posera: 사진 포즈 가이드 카메라",
-        "developer": "Homer Street Labs Inc.",
-        "prev_rank": 33,
-        "curr_rank": 21,
-        "delta": 12
+        "country": "AU",
+        "name": "VSCO: Photo Editor",
+        "developer": "Visual Supply Company",
+        "prev_rank": 98,
+        "curr_rank": 80,
+        "delta": 18
       }
     ],
     "BR": [
@@ -284,42 +242,36 @@
         "name": "Criador de Video IA - Vimo AI",
         "developer": "Mobile Ocean",
         "prev_rank": 72,
-        "curr_rank": 56,
-        "delta": 16
+        "curr_rank": 54,
+        "delta": 18
       }
     ],
-    "AU": [
+    "KR": [
       {
-        "country": "AU",
-        "name": "VSCO: Photo Editor",
-        "developer": "Visual Supply Company",
-        "prev_rank": 98,
-        "curr_rank": 83,
-        "delta": 15
-      },
-      {
-        "country": "AU",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom",
-        "prev_rank": 96,
-        "curr_rank": 82,
-        "delta": 14
-      },
-      {
-        "country": "AU",
-        "name": "AI Trendy Photo Editor",
+        "country": "KR",
+        "name": "AI 트렌드 사진 편집기",
         "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 38,
-        "curr_rank": 25,
-        "delta": 13
+        "prev_rank": 48,
+        "curr_rank": 31,
+        "delta": 17
       },
       {
-        "country": "AU",
-        "name": "Retake AI Face & Selfie Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 86,
-        "curr_rank": 73,
-        "delta": 13
+        "country": "KR",
+        "name": "Posera: 사진 포즈 가이드 카메라",
+        "developer": "Homer Street Labs Inc.",
+        "prev_rank": 33,
+        "curr_rank": 23,
+        "delta": 10
+      }
+    ],
+    "JP": [
+      {
+        "country": "JP",
+        "name": "AIトレンド写真編集＆作成",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 53,
+        "curr_rank": 42,
+        "delta": 11
       }
     ]
   },
@@ -327,12 +279,12 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "FaceAlly: AI Baby & Age Editor leads with +43 jump in US"
+      "text": "Empose: Aesthetic Poses leads with +41 jump in GB"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "GB has 4 rising apps - highest activity today"
+      "text": "GB has 3 rising apps - highest activity today"
     },
     {
       "type": "trending",

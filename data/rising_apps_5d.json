@@ -1,315 +1,179 @@
 {
   "rising": [
     {
-      "country": "US",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 74,
-      "curr_rank": 16,
-      "delta": 58
-    },
-    {
-      "country": "AU",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 69,
-      "curr_rank": 28,
-      "delta": 41
-    },
-    {
-      "country": "IN",
-      "name": "AirPlay Cast",
-      "developer": "Taro Aso",
-      "prev_rank": 100,
-      "curr_rank": 64,
-      "delta": 36
-    },
-    {
       "country": "KR",
       "name": "AI 트렌드 사진 편집기",
       "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 83,
-      "curr_rank": 48,
-      "delta": 35
+      "prev_rank": 88,
+      "curr_rank": 31,
+      "delta": 57
     },
     {
       "country": "US",
-      "name": "VSCO: Photo & Video Editor",
-      "developer": "Visual Supply Company",
-      "prev_rank": 65,
-      "curr_rank": 33,
-      "delta": 32
-    },
-    {
-      "country": "DE",
-      "name": "Pollo AI: KI-Video & KI-Bilder",
-      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
-      "prev_rank": 98,
-      "curr_rank": 66,
-      "delta": 32
-    },
-    {
-      "country": "ID",
-      "name": "Priz AI: Video & Photo Editor",
-      "developer": "Guangzhou Jianpushi Technology Co., Ltd",
-      "prev_rank": 78,
-      "curr_rank": 47,
-      "delta": 31
-    },
-    {
-      "country": "US",
-      "name": "Tezza: Aesthetic Photo Editor",
-      "developer": "Tezza App LLC",
-      "prev_rank": 87,
-      "curr_rank": 58,
-      "delta": 29
-    },
-    {
-      "country": "KR",
-      "name": "AI Catch(AI 캐치): AI 영상 생성기",
-      "developer": "Prominent Fortune PTE. LTD",
-      "prev_rank": 30,
-      "curr_rank": 2,
-      "delta": 28
-    },
-    {
-      "country": "ID",
-      "name": "Liit - Photo & Video Editor",
-      "developer": "DAZZ PTE. LTD.",
-      "prev_rank": 90,
-      "curr_rank": 62,
-      "delta": 28
-    },
-    {
-      "country": "US",
-      "name": "EPIK - AI Photo & Video Editor",
-      "developer": "SNOW Corporation",
-      "prev_rank": 92,
-      "curr_rank": 66,
-      "delta": 26
-    },
-    {
-      "country": "GB",
-      "name": "BeautyCam-Digicam&Photo Editor",
-      "developer": "Meitu Technology Co., Ltd.",
-      "prev_rank": 90,
-      "curr_rank": 66,
-      "delta": 24
-    },
-    {
-      "country": "KR",
-      "name": "bake: AI 숏폼 만들기, 릴스·쇼츠·동영상·편집",
-      "developer": "Hunyeon Studio",
-      "prev_rank": 58,
-      "curr_rank": 34,
-      "delta": 24
-    },
-    {
-      "country": "KR",
-      "name": "힉스필드 Video AI - Genjutsu",
-      "developer": "Sandman Bedding LLC",
-      "prev_rank": 89,
-      "curr_rank": 65,
-      "delta": 24
-    },
-    {
-      "country": "GB",
-      "name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "prev_rank": 54,
-      "curr_rank": 32,
-      "delta": 22
-    },
-    {
-      "country": "DE",
-      "name": "Prima: Posen für jedes Foto",
-      "developer": "Access2 GmbH",
-      "prev_rank": 51,
-      "curr_rank": 29,
-      "delta": 22
-    },
-    {
-      "country": "ID",
-      "name": "VSCO: Photo Editor",
-      "developer": "Visual Supply Company",
-      "prev_rank": 74,
-      "curr_rank": 52,
-      "delta": 22
-    },
-    {
-      "country": "BR",
-      "name": "Retake AI: Editor de Fotos",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 68,
-      "curr_rank": 47,
-      "delta": 21
-    },
-    {
-      "country": "BR",
-      "name": "Instories: AI Fotos & Videos",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 75,
-      "curr_rank": 54,
-      "delta": 21
+      "name": "Empose: Aesthetic Poses",
+      "developer": "Hakan Bayindir",
+      "prev_rank": 71,
+      "curr_rank": 21,
+      "delta": 50
     },
     {
       "country": "AU",
-      "name": "Airbrush: Face Photo Editor",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 84,
-      "curr_rank": 64,
-      "delta": 20
-    },
-    {
-      "country": "US",
-      "name": "AI Trend Photo Editor & Maker",
-      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 88,
-      "curr_rank": 69,
-      "delta": 19
-    },
-    {
-      "country": "FR",
-      "name": "Remini - Améliorer Photos",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 85,
-      "curr_rank": 66,
-      "delta": 19
-    },
-    {
-      "country": "BR",
-      "name": "Editor de Fotos AI Trend",
-      "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 51,
-      "curr_rank": 33,
-      "delta": 18
-    },
-    {
-      "country": "US",
-      "name": "BeautyPlus-Selfie Photo Editor",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 72,
-      "curr_rank": 55,
-      "delta": 17
-    },
-    {
-      "country": "ID",
       "name": "Empose: Aesthetic Poses",
       "developer": "Hakan Bayindir",
-      "prev_rank": 99,
-      "curr_rank": 83,
-      "delta": 16
-    },
-    {
-      "country": "DE",
-      "name": "Photoroom: KI-Foto & Video",
-      "developer": "Photoroom",
-      "prev_rank": 67,
-      "curr_rank": 52,
-      "delta": 15
-    },
-    {
-      "country": "KR",
-      "name": "구도캠: AI 사진구도 가이드",
-      "developer": "Seunguk Lee",
-      "prev_rank": 99,
-      "curr_rank": 84,
-      "delta": 15
-    },
-    {
-      "country": "DE",
-      "name": "Mosaik+ Unschärfe Foto",
-      "developer": "Shiho Sadamizu",
-      "prev_rank": 65,
-      "curr_rank": 51,
-      "delta": 14
-    },
-    {
-      "country": "BR",
-      "name": "Remini - Realçador de Fotos IA",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 66,
-      "curr_rank": 52,
-      "delta": 14
+      "prev_rank": 73,
+      "curr_rank": 31,
+      "delta": 42
     },
     {
       "country": "IN",
       "name": "FaceAlly: AI Baby & Age Editor",
       "developer": "Chengdu Dance Elephant Technology Co., LTD.",
       "prev_rank": 54,
-      "curr_rank": 40,
-      "delta": 14
+      "curr_rank": 19,
+      "delta": 35
+    },
+    {
+      "country": "FR",
+      "name": "Prima : idées de poses & photo",
+      "developer": "Access2 GmbH",
+      "prev_rank": 97,
+      "curr_rank": 65,
+      "delta": 32
     },
     {
       "country": "US",
-      "name": "Citrus 1 Tap Photo Enhancer AI",
-      "developer": "Wemagine.ai LLP",
-      "prev_rank": 84,
-      "curr_rank": 71,
-      "delta": 13
+      "name": "VSCO: Photo & Video Editor",
+      "developer": "Visual Supply Company",
+      "prev_rank": 65,
+      "curr_rank": 37,
+      "delta": 28
+    },
+    {
+      "country": "KR",
+      "name": "bake: AI 숏폼 만들기, 릴스·쇼츠·동영상·편집",
+      "developer": "Hunyeon Studio",
+      "prev_rank": 57,
+      "curr_rank": 29,
+      "delta": 28
     },
     {
       "country": "DE",
-      "name": "FaceApp: Gesichtsbearbeitung",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 60,
-      "curr_rank": 47,
-      "delta": 13
-    },
-    {
-      "country": "JP",
-      "name": "SNOW スノー - AIプロフィール",
-      "developer": "SNOW Corporation",
-      "prev_rank": 32,
-      "curr_rank": 19,
-      "delta": 13
-    },
-    {
-      "country": "JP",
-      "name": "EPIK エピック - AI写真＆動画編集",
-      "developer": "SNOW Corporation",
-      "prev_rank": 63,
-      "curr_rank": 50,
-      "delta": 13
+      "name": "Pollo AI: KI-Video & KI-Bilder",
+      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+      "prev_rank": 94,
+      "curr_rank": 68,
+      "delta": 26
     },
     {
       "country": "JP",
       "name": "AIトレンド写真編集＆作成",
       "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-      "prev_rank": 66,
-      "curr_rank": 53,
-      "delta": 13
-    },
-    {
-      "country": "JP",
-      "name": "Filmora：AI動画作成・動画編集",
-      "developer": "Shenzhen Wondershare Software Co., Ltd",
-      "prev_rank": 82,
-      "curr_rank": 69,
-      "delta": 13
-    },
-    {
-      "country": "JP",
-      "name": "Remini - 高画質化するAI写真アプリ",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 100,
-      "curr_rank": 87,
-      "delta": 13
+      "prev_rank": 68,
+      "curr_rank": 42,
+      "delta": 26
     },
     {
       "country": "KR",
-      "name": "Higgsfield: AI 영상 생성기",
-      "developer": "Felix Lindner",
-      "prev_rank": 54,
-      "curr_rank": 41,
-      "delta": 13
+      "name": "AI Catch(AI 캐치): AI 영상 생성기",
+      "developer": "Prominent Fortune PTE. LTD",
+      "prev_rank": 30,
+      "curr_rank": 4,
+      "delta": 26
+    },
+    {
+      "country": "BR",
+      "name": "Retake AI: Editor de Fotos",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 74,
+      "curr_rank": 51,
+      "delta": 23
+    },
+    {
+      "country": "US",
+      "name": "EPIK - AI Photo & Video Editor",
+      "developer": "SNOW Corporation",
+      "prev_rank": 89,
+      "curr_rank": 69,
+      "delta": 20
+    },
+    {
+      "country": "KR",
+      "name": "힉스필드 Video AI - Genjutsu",
+      "developer": "Sandman Bedding LLC",
+      "prev_rank": 91,
+      "curr_rank": 72,
+      "delta": 19
+    },
+    {
+      "country": "ID",
+      "name": "VSCO: Photo Editor",
+      "developer": "Visual Supply Company",
+      "prev_rank": 74,
+      "curr_rank": 56,
+      "delta": 18
+    },
+    {
+      "country": "DE",
+      "name": "Photoroom: KI-Foto & Video",
+      "developer": "Photoroom",
+      "prev_rank": 68,
+      "curr_rank": 51,
+      "delta": 17
+    },
+    {
+      "country": "US",
+      "name": "Tezza: Aesthetic Photo Editor",
+      "developer": "Tezza App LLC",
+      "prev_rank": 86,
+      "curr_rank": 70,
+      "delta": 16
+    },
+    {
+      "country": "AU",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 97,
+      "curr_rank": 81,
+      "delta": 16
+    },
+    {
+      "country": "GB",
+      "name": "Photoroom: AI Photo & Video",
+      "developer": "Photoroom",
+      "prev_rank": 69,
+      "curr_rank": 54,
+      "delta": 15
+    },
+    {
+      "country": "AU",
+      "name": "Airbrush: Face Photo Editor",
+      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+      "prev_rank": 88,
+      "curr_rank": 73,
+      "delta": 15
     },
     {
       "country": "IN",
-      "name": "B612 AI Photo&Video Editor",
-      "developer": "SNOW Corporation",
-      "prev_rank": 62,
-      "curr_rank": 49,
+      "name": "AirPlay Cast",
+      "developer": "Taro Aso",
+      "prev_rank": 100,
+      "curr_rank": 86,
+      "delta": 14
+    },
+    {
+      "country": "ID",
+      "name": "Kiva: AI Product Video & Ads",
+      "developer": "Artemis NovoCore Limited",
+      "prev_rank": 65,
+      "curr_rank": 51,
+      "delta": 14
+    },
+    {
+      "country": "DE",
+      "name": "Prima: Posen für jedes Foto",
+      "developer": "Access2 GmbH",
+      "prev_rank": 50,
+      "curr_rank": 37,
       "delta": 13
     },
     {
@@ -322,206 +186,168 @@
     },
     {
       "country": "US",
-      "name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "prev_rank": 21,
-      "curr_rank": 9,
-      "delta": 12
-    },
-    {
-      "country": "US",
-      "name": "ReelMe: AI Photo & Video",
-      "developer": "TPC INVEST PTE.LTD",
-      "prev_rank": 76,
-      "curr_rank": 64,
-      "delta": 12
-    },
-    {
-      "country": "US",
-      "name": "FaceApp: Perfect Face Editor",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 79,
-      "curr_rank": 67,
-      "delta": 12
-    },
-    {
-      "country": "GB",
-      "name": "FaceApp: Perfect Face Editor",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 71,
-      "curr_rank": 59,
-      "delta": 12
-    },
-    {
-      "country": "ID",
-      "name": "SNOW - AI Profile",
-      "developer": "SNOW Corporation",
-      "prev_rank": 63,
-      "curr_rank": 51,
-      "delta": 12
-    },
-    {
-      "country": "AU",
       "name": "Retake AI Face & Selfie Editor",
       "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 98,
-      "curr_rank": 86,
+      "prev_rank": 72,
+      "curr_rank": 60,
       "delta": 12
     },
     {
-      "country": "DE",
-      "name": "Facetune: KI Foto Video Editor",
-      "developer": "Lightricks Ltd.",
-      "prev_rank": 52,
-      "curr_rank": 41,
-      "delta": 11
+      "country": "GB",
+      "name": "Meitu: AI Photo & Video Editor",
+      "developer": "Meitu Technology Co., Ltd.",
+      "prev_rank": 81,
+      "curr_rank": 69,
+      "delta": 12
     },
     {
-      "country": "FR",
-      "name": "FaceApp: Editor facial idéal",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 54,
-      "curr_rank": 43,
+      "country": "BR",
+      "name": "Criador de Video IA - Vimo AI",
+      "developer": "Mobile Ocean",
+      "prev_rank": 66,
+      "curr_rank": 54,
+      "delta": 12
+    },
+    {
+      "country": "ID",
+      "name": "Liit - Photo & Video Editor",
+      "developer": "DAZZ PTE. LTD.",
+      "prev_rank": 89,
+      "curr_rank": 77,
+      "delta": 12
+    },
+    {
+      "country": "BR",
+      "name": "Vids AI - Cria Reels e Stories",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 85,
+      "curr_rank": 74,
       "delta": 11
     },
     {
       "country": "ID",
-      "name": "Kiva: AI Product Video & Ads",
-      "developer": "Artemis NovoCore Limited",
-      "prev_rank": 65,
-      "curr_rank": 54,
+      "name": "Priz AI: Video & Photo Editor",
+      "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+      "prev_rank": 78,
+      "curr_rank": 67,
       "delta": 11
     },
     {
-      "country": "GB",
-      "name": "Facetune: Video & Photo Editor",
-      "developer": "Lightricks Ltd.",
-      "prev_rank": 35,
-      "curr_rank": 25,
+      "country": "US",
+      "name": "Aura Frames",
+      "developer": "Aura Home, Inc.",
+      "prev_rank": 20,
+      "curr_rank": 10,
       "delta": 10
     },
     {
       "country": "DE",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 27,
-      "curr_rank": 17,
-      "delta": 10
-    },
-    {
-      "country": "DE",
-      "name": "Airbrush - Fotobearbeitung",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 86,
-      "curr_rank": 76,
-      "delta": 10
-    },
-    {
-      "country": "FR",
-      "name": "Instories: AI Photo & Video",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 92,
-      "curr_rank": 82,
+      "name": "Priz AI: Video & Photo Editor",
+      "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+      "prev_rank": 98,
+      "curr_rank": 88,
       "delta": 10
     },
     {
       "country": "BR",
-      "name": "Posely: Foto e Vídeo de Carro",
-      "developer": "Broverse",
-      "prev_rank": 44,
-      "curr_rank": 34,
+      "name": "FaceApp: Editor facial ideal",
+      "developer": "FaceApp Technology Limited",
+      "prev_rank": 58,
+      "curr_rank": 48,
       "delta": 10
     },
     {
-      "country": "ID",
-      "name": "SnapEdit: Photo Editor AI",
-      "developer": "SilverAI Joint Stock Company",
-      "prev_rank": 85,
-      "curr_rank": 75,
+      "country": "BR",
+      "name": "Instories: AI Fotos & Videos",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 79,
+      "curr_rank": 69,
       "delta": 10
     }
   ],
   "by_country": {
+    "KR": [
+      {
+        "country": "KR",
+        "name": "AI 트렌드 사진 편집기",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 88,
+        "curr_rank": 31,
+        "delta": 57
+      },
+      {
+        "country": "KR",
+        "name": "bake: AI 숏폼 만들기, 릴스·쇼츠·동영상·편집",
+        "developer": "Hunyeon Studio",
+        "prev_rank": 57,
+        "curr_rank": 29,
+        "delta": 28
+      },
+      {
+        "country": "KR",
+        "name": "AI Catch(AI 캐치): AI 영상 생성기",
+        "developer": "Prominent Fortune PTE. LTD",
+        "prev_rank": 30,
+        "curr_rank": 4,
+        "delta": 26
+      },
+      {
+        "country": "KR",
+        "name": "힉스필드 Video AI - Genjutsu",
+        "developer": "Sandman Bedding LLC",
+        "prev_rank": 91,
+        "curr_rank": 72,
+        "delta": 19
+      }
+    ],
     "US": [
       {
         "country": "US",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir",
-        "prev_rank": 74,
-        "curr_rank": 16,
-        "delta": 58
+        "prev_rank": 71,
+        "curr_rank": 21,
+        "delta": 50
       },
       {
         "country": "US",
         "name": "VSCO: Photo & Video Editor",
         "developer": "Visual Supply Company",
         "prev_rank": 65,
-        "curr_rank": 33,
-        "delta": 32
-      },
-      {
-        "country": "US",
-        "name": "Tezza: Aesthetic Photo Editor",
-        "developer": "Tezza App LLC",
-        "prev_rank": 87,
-        "curr_rank": 58,
-        "delta": 29
+        "curr_rank": 37,
+        "delta": 28
       },
       {
         "country": "US",
         "name": "EPIK - AI Photo & Video Editor",
         "developer": "SNOW Corporation",
-        "prev_rank": 92,
-        "curr_rank": 66,
-        "delta": 26
-      },
-      {
-        "country": "US",
-        "name": "AI Trend Photo Editor & Maker",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 88,
+        "prev_rank": 89,
         "curr_rank": 69,
-        "delta": 19
+        "delta": 20
       },
       {
         "country": "US",
-        "name": "BeautyPlus-Selfie Photo Editor",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC",
+        "prev_rank": 86,
+        "curr_rank": 70,
+        "delta": 16
+      },
+      {
+        "country": "US",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
         "prev_rank": 72,
-        "curr_rank": 55,
-        "delta": 17
-      },
-      {
-        "country": "US",
-        "name": "Citrus 1 Tap Photo Enhancer AI",
-        "developer": "Wemagine.ai LLP",
-        "prev_rank": 84,
-        "curr_rank": 71,
-        "delta": 13
+        "curr_rank": 60,
+        "delta": 12
       },
       {
         "country": "US",
         "name": "Aura Frames",
         "developer": "Aura Home, Inc.",
-        "prev_rank": 21,
-        "curr_rank": 9,
-        "delta": 12
-      },
-      {
-        "country": "US",
-        "name": "ReelMe: AI Photo & Video",
-        "developer": "TPC INVEST PTE.LTD",
-        "prev_rank": 76,
-        "curr_rank": 64,
-        "delta": 12
-      },
-      {
-        "country": "US",
-        "name": "FaceApp: Perfect Face Editor",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 79,
-        "curr_rank": 67,
-        "delta": 12
+        "prev_rank": 20,
+        "curr_rank": 10,
+        "delta": 10
       }
     ],
     "AU": [
@@ -529,17 +355,25 @@
         "country": "AU",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir",
-        "prev_rank": 69,
-        "curr_rank": 28,
-        "delta": 41
+        "prev_rank": 73,
+        "curr_rank": 31,
+        "delta": 42
+      },
+      {
+        "country": "AU",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 97,
+        "curr_rank": 81,
+        "delta": 16
       },
       {
         "country": "AU",
         "name": "Airbrush: Face Photo Editor",
         "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 84,
-        "curr_rank": 64,
-        "delta": 20
+        "prev_rank": 88,
+        "curr_rank": 73,
+        "delta": 15
       },
       {
         "country": "AU",
@@ -548,90 +382,34 @@
         "prev_rank": 51,
         "curr_rank": 38,
         "delta": 13
-      },
-      {
-        "country": "AU",
-        "name": "Retake AI Face & Selfie Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 98,
-        "curr_rank": 86,
-        "delta": 12
       }
     ],
     "IN": [
       {
         "country": "IN",
-        "name": "AirPlay Cast",
-        "developer": "Taro Aso",
-        "prev_rank": 100,
-        "curr_rank": 64,
-        "delta": 36
-      },
-      {
-        "country": "IN",
         "name": "FaceAlly: AI Baby & Age Editor",
         "developer": "Chengdu Dance Elephant Technology Co., LTD.",
         "prev_rank": 54,
-        "curr_rank": 40,
-        "delta": 14
-      },
-      {
-        "country": "IN",
-        "name": "B612 AI Photo&Video Editor",
-        "developer": "SNOW Corporation",
-        "prev_rank": 62,
-        "curr_rank": 49,
-        "delta": 13
-      }
-    ],
-    "KR": [
-      {
-        "country": "KR",
-        "name": "AI 트렌드 사진 편집기",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 83,
-        "curr_rank": 48,
+        "curr_rank": 19,
         "delta": 35
       },
       {
-        "country": "KR",
-        "name": "AI Catch(AI 캐치): AI 영상 생성기",
-        "developer": "Prominent Fortune PTE. LTD",
-        "prev_rank": 30,
-        "curr_rank": 2,
-        "delta": 28
-      },
+        "country": "IN",
+        "name": "AirPlay Cast",
+        "developer": "Taro Aso",
+        "prev_rank": 100,
+        "curr_rank": 86,
+        "delta": 14
+      }
+    ],
+    "FR": [
       {
-        "country": "KR",
-        "name": "bake: AI 숏폼 만들기, 릴스·쇼츠·동영상·편집",
-        "developer": "Hunyeon Studio",
-        "prev_rank": 58,
-        "curr_rank": 34,
-        "delta": 24
-      },
-      {
-        "country": "KR",
-        "name": "힉스필드 Video AI - Genjutsu",
-        "developer": "Sandman Bedding LLC",
-        "prev_rank": 89,
+        "country": "FR",
+        "name": "Prima : idées de poses & photo",
+        "developer": "Access2 GmbH",
+        "prev_rank": 97,
         "curr_rank": 65,
-        "delta": 24
-      },
-      {
-        "country": "KR",
-        "name": "구도캠: AI 사진구도 가이드",
-        "developer": "Seunguk Lee",
-        "prev_rank": 99,
-        "curr_rank": 84,
-        "delta": 15
-      },
-      {
-        "country": "KR",
-        "name": "Higgsfield: AI 영상 생성기",
-        "developer": "Felix Lindner",
-        "prev_rank": 54,
-        "curr_rank": 41,
-        "delta": 13
+        "delta": 32
       }
     ],
     "DE": [
@@ -639,157 +417,43 @@
         "country": "DE",
         "name": "Pollo AI: KI-Video & KI-Bilder",
         "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
-        "prev_rank": 98,
-        "curr_rank": 66,
-        "delta": 32
-      },
-      {
-        "country": "DE",
-        "name": "Prima: Posen für jedes Foto",
-        "developer": "Access2 GmbH",
-        "prev_rank": 51,
-        "curr_rank": 29,
-        "delta": 22
+        "prev_rank": 94,
+        "curr_rank": 68,
+        "delta": 26
       },
       {
         "country": "DE",
         "name": "Photoroom: KI-Foto & Video",
         "developer": "Photoroom",
-        "prev_rank": 67,
-        "curr_rank": 52,
-        "delta": 15
-      },
-      {
-        "country": "DE",
-        "name": "Mosaik+ Unschärfe Foto",
-        "developer": "Shiho Sadamizu",
-        "prev_rank": 65,
+        "prev_rank": 68,
         "curr_rank": 51,
-        "delta": 14
+        "delta": 17
       },
       {
         "country": "DE",
-        "name": "FaceApp: Gesichtsbearbeitung",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 60,
-        "curr_rank": 47,
+        "name": "Prima: Posen für jedes Foto",
+        "developer": "Access2 GmbH",
+        "prev_rank": 50,
+        "curr_rank": 37,
         "delta": 13
       },
       {
         "country": "DE",
-        "name": "Facetune: KI Foto Video Editor",
-        "developer": "Lightricks Ltd.",
-        "prev_rank": 52,
-        "curr_rank": 41,
-        "delta": 11
-      },
-      {
-        "country": "DE",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
-        "prev_rank": 27,
-        "curr_rank": 17,
-        "delta": 10
-      },
-      {
-        "country": "DE",
-        "name": "Airbrush - Fotobearbeitung",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 86,
-        "curr_rank": 76,
-        "delta": 10
-      }
-    ],
-    "ID": [
-      {
-        "country": "ID",
         "name": "Priz AI: Video & Photo Editor",
         "developer": "Guangzhou Jianpushi Technology Co., Ltd",
-        "prev_rank": 78,
-        "curr_rank": 47,
-        "delta": 31
-      },
-      {
-        "country": "ID",
-        "name": "Liit - Photo & Video Editor",
-        "developer": "DAZZ PTE. LTD.",
-        "prev_rank": 90,
-        "curr_rank": 62,
-        "delta": 28
-      },
-      {
-        "country": "ID",
-        "name": "VSCO: Photo Editor",
-        "developer": "Visual Supply Company",
-        "prev_rank": 74,
-        "curr_rank": 52,
-        "delta": 22
-      },
-      {
-        "country": "ID",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
-        "prev_rank": 99,
-        "curr_rank": 83,
-        "delta": 16
-      },
-      {
-        "country": "ID",
-        "name": "SNOW - AI Profile",
-        "developer": "SNOW Corporation",
-        "prev_rank": 63,
-        "curr_rank": 51,
-        "delta": 12
-      },
-      {
-        "country": "ID",
-        "name": "Kiva: AI Product Video & Ads",
-        "developer": "Artemis NovoCore Limited",
-        "prev_rank": 65,
-        "curr_rank": 54,
-        "delta": 11
-      },
-      {
-        "country": "ID",
-        "name": "SnapEdit: Photo Editor AI",
-        "developer": "SilverAI Joint Stock Company",
-        "prev_rank": 85,
-        "curr_rank": 75,
+        "prev_rank": 98,
+        "curr_rank": 88,
         "delta": 10
       }
     ],
-    "GB": [
+    "JP": [
       {
-        "country": "GB",
-        "name": "BeautyCam-Digicam&Photo Editor",
-        "developer": "Meitu Technology Co., Ltd.",
-        "prev_rank": 90,
-        "curr_rank": 66,
-        "delta": 24
-      },
-      {
-        "country": "GB",
-        "name": "Aura Frames",
-        "developer": "Aura Home, Inc.",
-        "prev_rank": 54,
-        "curr_rank": 32,
-        "delta": 22
-      },
-      {
-        "country": "GB",
-        "name": "FaceApp: Perfect Face Editor",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 71,
-        "curr_rank": 59,
-        "delta": 12
-      },
-      {
-        "country": "GB",
-        "name": "Facetune: Video & Photo Editor",
-        "developer": "Lightricks Ltd.",
-        "prev_rank": 35,
-        "curr_rank": 25,
-        "delta": 10
+        "country": "JP",
+        "name": "AIトレンド写真編集＆作成",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
+        "prev_rank": 68,
+        "curr_rank": 42,
+        "delta": 26
       }
     ],
     "BR": [
@@ -797,109 +461,93 @@
         "country": "BR",
         "name": "Retake AI: Editor de Fotos",
         "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 68,
-        "curr_rank": 47,
-        "delta": 21
+        "prev_rank": 74,
+        "curr_rank": 51,
+        "delta": 23
+      },
+      {
+        "country": "BR",
+        "name": "Criador de Video IA - Vimo AI",
+        "developer": "Mobile Ocean",
+        "prev_rank": 66,
+        "curr_rank": 54,
+        "delta": 12
+      },
+      {
+        "country": "BR",
+        "name": "Vids AI - Cria Reels e Stories",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 85,
+        "curr_rank": 74,
+        "delta": 11
+      },
+      {
+        "country": "BR",
+        "name": "FaceApp: Editor facial ideal",
+        "developer": "FaceApp Technology Limited",
+        "prev_rank": 58,
+        "curr_rank": 48,
+        "delta": 10
       },
       {
         "country": "BR",
         "name": "Instories: AI Fotos & Videos",
         "developer": "Ylee Studio LTD",
-        "prev_rank": 75,
-        "curr_rank": 54,
-        "delta": 21
-      },
+        "prev_rank": 79,
+        "curr_rank": 69,
+        "delta": 10
+      }
+    ],
+    "ID": [
       {
-        "country": "BR",
-        "name": "Editor de Fotos AI Trend",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 51,
-        "curr_rank": 33,
+        "country": "ID",
+        "name": "VSCO: Photo Editor",
+        "developer": "Visual Supply Company",
+        "prev_rank": 74,
+        "curr_rank": 56,
         "delta": 18
       },
       {
-        "country": "BR",
-        "name": "Remini - Realçador de Fotos IA",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 66,
-        "curr_rank": 52,
+        "country": "ID",
+        "name": "Kiva: AI Product Video & Ads",
+        "developer": "Artemis NovoCore Limited",
+        "prev_rank": 65,
+        "curr_rank": 51,
         "delta": 14
       },
       {
-        "country": "BR",
-        "name": "Posely: Foto e Vídeo de Carro",
-        "developer": "Broverse",
-        "prev_rank": 44,
-        "curr_rank": 34,
-        "delta": 10
-      }
-    ],
-    "FR": [
-      {
-        "country": "FR",
-        "name": "Remini - Améliorer Photos",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 85,
-        "curr_rank": 66,
-        "delta": 19
+        "country": "ID",
+        "name": "Liit - Photo & Video Editor",
+        "developer": "DAZZ PTE. LTD.",
+        "prev_rank": 89,
+        "curr_rank": 77,
+        "delta": 12
       },
       {
-        "country": "FR",
-        "name": "FaceApp: Editor facial idéal",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 54,
-        "curr_rank": 43,
+        "country": "ID",
+        "name": "Priz AI: Video & Photo Editor",
+        "developer": "Guangzhou Jianpushi Technology Co., Ltd",
+        "prev_rank": 78,
+        "curr_rank": 67,
         "delta": 11
-      },
-      {
-        "country": "FR",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 92,
-        "curr_rank": 82,
-        "delta": 10
       }
     ],
-    "JP": [
+    "GB": [
       {
-        "country": "JP",
-        "name": "SNOW スノー - AIプロフィール",
-        "developer": "SNOW Corporation",
-        "prev_rank": 32,
-        "curr_rank": 19,
-        "delta": 13
+        "country": "GB",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom",
+        "prev_rank": 69,
+        "curr_rank": 54,
+        "delta": 15
       },
       {
-        "country": "JP",
-        "name": "EPIK エピック - AI写真＆動画編集",
-        "developer": "SNOW Corporation",
-        "prev_rank": 63,
-        "curr_rank": 50,
-        "delta": 13
-      },
-      {
-        "country": "JP",
-        "name": "AIトレンド写真編集＆作成",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
-        "prev_rank": 66,
-        "curr_rank": 53,
-        "delta": 13
-      },
-      {
-        "country": "JP",
-        "name": "Filmora：AI動画作成・動画編集",
-        "developer": "Shenzhen Wondershare Software Co., Ltd",
-        "prev_rank": 82,
+        "country": "GB",
+        "name": "Meitu: AI Photo & Video Editor",
+        "developer": "Meitu Technology Co., Ltd.",
+        "prev_rank": 81,
         "curr_rank": 69,
-        "delta": 13
-      },
-      {
-        "country": "JP",
-        "name": "Remini - 高画質化するAI写真アプリ",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 100,
-        "curr_rank": 87,
-        "delta": 13
+        "delta": 12
       }
     ]
   },
@@ -907,27 +555,22 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Empose: Aesthetic Poses leads with +58 jump in US"
+      "text": "AI 트렌드 사진 편집기 leads with +57 jump in KR"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "US has 10 rising apps - highest activity today"
-    },
-    {
-      "type": "app-note",
-      "icon": "📱",
-      "text": "Airbrush apps trending with 2 variants rising"
+      "text": "US has 6 rising apps - highest activity today"
     },
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "Empose: Aesthetic Poses rising in 4 markets: US, AU, ID, DE"
+      "text": "Empose: Aesthetic Poses rising in 2 markets: US, AU"
     }
   ],
   "meta": {
-    "prev_date": "2026-12-09",
-    "curr_date": "2026-12-14",
+    "prev_date": "2026-12-10",
+    "curr_date": "2026-12-15",
     "days": 5
   }
 }
