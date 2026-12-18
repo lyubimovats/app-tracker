@@ -5,23 +5,47 @@
       "name": "아이미(Aimi) - 아이의 소중한 모든 순간",
       "developer": "lazydevz Inc.",
       "prev_rank": 98,
-      "curr_rank": 36,
+      "curr_rank": 26,
+      "delta": 72
+    },
+    {
+      "country": "KR",
+      "name": "구도캠: AI 사진구도 가이드",
+      "developer": "Seunguk Lee",
+      "prev_rank": 84,
+      "curr_rank": 22,
       "delta": 62
+    },
+    {
+      "country": "FR",
+      "name": "FaceAlly: AI Baby & Age Editor",
+      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+      "prev_rank": 95,
+      "curr_rank": 66,
+      "delta": 29
     },
     {
       "country": "ID",
       "name": "Higgsfield: AI Video Maker",
       "developer": "Felix Lindner",
       "prev_rank": 97,
-      "curr_rank": 74,
-      "delta": 23
+      "curr_rank": 71,
+      "delta": 26
     },
     {
       "country": "DE",
       "name": "Priz AI: Video & Photo Editor",
       "developer": "Guangzhou Jianpushi Technology Co., Ltd",
       "prev_rank": 99,
-      "curr_rank": 77,
+      "curr_rank": 75,
+      "delta": 24
+    },
+    {
+      "country": "GB",
+      "name": "Blur Photo Editor & Mosaic",
+      "developer": "GIGABUBBLE INC.",
+      "prev_rank": 93,
+      "curr_rank": 71,
       "delta": 22
     },
     {
@@ -29,48 +53,8 @@
       "name": "Posely: Foto e Vídeo de Carro",
       "developer": "Broverse",
       "prev_rank": 34,
-      "curr_rank": 15,
-      "delta": 19
-    },
-    {
-      "country": "FR",
-      "name": "FaceAlly: AI Baby & Age Editor",
-      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-      "prev_rank": 95,
-      "curr_rank": 77,
-      "delta": 18
-    },
-    {
-      "country": "KR",
-      "name": "구도캠: AI 사진구도 가이드",
-      "developer": "Seunguk Lee",
-      "prev_rank": 84,
-      "curr_rank": 66,
-      "delta": 18
-    },
-    {
-      "country": "GB",
-      "name": "Snapseed: Photo Editor, Camera",
-      "developer": "Google",
-      "prev_rank": 30,
-      "curr_rank": 13,
-      "delta": 17
-    },
-    {
-      "country": "GB",
-      "name": "PromoCut: AI Video Editor",
-      "developer": "PromoCut LLC",
-      "prev_rank": 60,
-      "curr_rank": 43,
-      "delta": 17
-    },
-    {
-      "country": "AU",
-      "name": "ReelMe: AI Photo & Video",
-      "developer": "TPC INVEST PTE.LTD",
-      "prev_rank": 70,
-      "curr_rank": 53,
-      "delta": 17
+      "curr_rank": 14,
+      "delta": 20
     },
     {
       "country": "US",
@@ -82,27 +66,35 @@
     },
     {
       "country": "GB",
-      "name": "Blur Photo Editor & Mosaic",
-      "developer": "GIGABUBBLE INC.",
-      "prev_rank": 93,
-      "curr_rank": 78,
+      "name": "Snapseed: Photo Editor, Camera",
+      "developer": "Google",
+      "prev_rank": 30,
+      "curr_rank": 15,
       "delta": 15
     },
     {
-      "country": "DE",
-      "name": "AI Catch: KI Video Generator",
-      "developer": "Prominent Fortune PTE. LTD",
-      "prev_rank": 75,
-      "curr_rank": 60,
+      "country": "AU",
+      "name": "ReelMe: AI Photo & Video",
+      "developer": "TPC INVEST PTE.LTD",
+      "prev_rank": 70,
+      "curr_rank": 55,
       "delta": 15
     },
     {
-      "country": "BR",
-      "name": "BIGVU Teleprompter Captions AI",
-      "developer": "BIGVU INC",
-      "prev_rank": 80,
-      "curr_rank": 66,
+      "country": "GB",
+      "name": "ReelMe: AI Photo & Video",
+      "developer": "TPC INVEST PTE.LTD",
+      "prev_rank": 47,
+      "curr_rank": 33,
       "delta": 14
+    },
+    {
+      "country": "GB",
+      "name": "PromoCut: AI Video Editor",
+      "developer": "PromoCut LLC",
+      "prev_rank": 60,
+      "curr_rank": 47,
+      "delta": 13
     },
     {
       "country": "BR",
@@ -121,27 +113,43 @@
       "delta": 12
     },
     {
-      "country": "US",
-      "name": "ReelMe: AI Photo & Video",
-      "developer": "TPC INVEST PTE.LTD",
-      "prev_rank": 70,
-      "curr_rank": 59,
+      "country": "DE",
+      "name": "AI Catch: KI Video Generator",
+      "developer": "Prominent Fortune PTE. LTD",
+      "prev_rank": 75,
+      "curr_rank": 64,
       "delta": 11
     },
     {
-      "country": "GB",
-      "name": "ReelMe: AI Photo & Video",
-      "developer": "TPC INVEST PTE.LTD",
-      "prev_rank": 47,
-      "curr_rank": 36,
+      "country": "BR",
+      "name": "BIGVU Teleprompter Captions AI",
+      "developer": "BIGVU INC",
+      "prev_rank": 80,
+      "curr_rank": 69,
+      "delta": 11
+    },
+    {
+      "country": "ID",
+      "name": "Genki - AI Video & Live Photo",
+      "developer": "嘉嘉 刘",
+      "prev_rank": 44,
+      "curr_rank": 33,
+      "delta": 11
+    },
+    {
+      "country": "ID",
+      "name": "Tezza: Aesthetic Photo Editor",
+      "developer": "Tezza App LLC",
+      "prev_rank": 88,
+      "curr_rank": 77,
       "delta": 11
     },
     {
       "country": "US",
-      "name": "Retake AI Face & Selfie Editor",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 83,
-      "curr_rank": 73,
+      "name": "Remini - AI Photo Enhancer",
+      "developer": "BENDING SPOONS OPERATIONS SPA",
+      "prev_rank": 84,
+      "curr_rank": 74,
       "delta": 10
     },
     {
@@ -153,11 +161,11 @@
       "delta": 10
     },
     {
-      "country": "ID",
-      "name": "Genki - AI Video & Live Photo",
-      "developer": "嘉嘉 刘",
-      "prev_rank": 44,
-      "curr_rank": 34,
+      "country": "BR",
+      "name": "Pollo AI: Vídeo e Imagem IA",
+      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+      "prev_rank": 71,
+      "curr_rank": 61,
       "delta": 10
     }
   ],
@@ -168,16 +176,26 @@
         "name": "아이미(Aimi) - 아이의 소중한 모든 순간",
         "developer": "lazydevz Inc.",
         "prev_rank": 98,
-        "curr_rank": 36,
-        "delta": 62
+        "curr_rank": 26,
+        "delta": 72
       },
       {
         "country": "KR",
         "name": "구도캠: AI 사진구도 가이드",
         "developer": "Seunguk Lee",
         "prev_rank": 84,
+        "curr_rank": 22,
+        "delta": 62
+      }
+    ],
+    "FR": [
+      {
+        "country": "FR",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+        "prev_rank": 95,
         "curr_rank": 66,
-        "delta": 18
+        "delta": 29
       }
     ],
     "ID": [
@@ -186,16 +204,24 @@
         "name": "Higgsfield: AI Video Maker",
         "developer": "Felix Lindner",
         "prev_rank": 97,
-        "curr_rank": 74,
-        "delta": 23
+        "curr_rank": 71,
+        "delta": 26
       },
       {
         "country": "ID",
         "name": "Genki - AI Video & Live Photo",
         "developer": "嘉嘉 刘",
         "prev_rank": 44,
-        "curr_rank": 34,
-        "delta": 10
+        "curr_rank": 33,
+        "delta": 11
+      },
+      {
+        "country": "ID",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC",
+        "prev_rank": 88,
+        "curr_rank": 77,
+        "delta": 11
       }
     ],
     "DE": [
@@ -204,16 +230,50 @@
         "name": "Priz AI: Video & Photo Editor",
         "developer": "Guangzhou Jianpushi Technology Co., Ltd",
         "prev_rank": 99,
-        "curr_rank": 77,
-        "delta": 22
+        "curr_rank": 75,
+        "delta": 24
       },
       {
         "country": "DE",
         "name": "AI Catch: KI Video Generator",
         "developer": "Prominent Fortune PTE. LTD",
         "prev_rank": 75,
-        "curr_rank": 60,
+        "curr_rank": 64,
+        "delta": 11
+      }
+    ],
+    "GB": [
+      {
+        "country": "GB",
+        "name": "Blur Photo Editor & Mosaic",
+        "developer": "GIGABUBBLE INC.",
+        "prev_rank": 93,
+        "curr_rank": 71,
+        "delta": 22
+      },
+      {
+        "country": "GB",
+        "name": "Snapseed: Photo Editor, Camera",
+        "developer": "Google",
+        "prev_rank": 30,
+        "curr_rank": 15,
         "delta": 15
+      },
+      {
+        "country": "GB",
+        "name": "ReelMe: AI Photo & Video",
+        "developer": "TPC INVEST PTE.LTD",
+        "prev_rank": 47,
+        "curr_rank": 33,
+        "delta": 14
+      },
+      {
+        "country": "GB",
+        "name": "PromoCut: AI Video Editor",
+        "developer": "PromoCut LLC",
+        "prev_rank": 60,
+        "curr_rank": 47,
+        "delta": 13
       }
     ],
     "BR": [
@@ -222,16 +282,8 @@
         "name": "Posely: Foto e Vídeo de Carro",
         "developer": "Broverse",
         "prev_rank": 34,
-        "curr_rank": 15,
-        "delta": 19
-      },
-      {
-        "country": "BR",
-        "name": "BIGVU Teleprompter Captions AI",
-        "developer": "BIGVU INC",
-        "prev_rank": 80,
-        "curr_rank": 66,
-        "delta": 14
+        "curr_rank": 14,
+        "delta": 20
       },
       {
         "country": "BR",
@@ -243,73 +295,27 @@
       },
       {
         "country": "BR",
+        "name": "BIGVU Teleprompter Captions AI",
+        "developer": "BIGVU INC",
+        "prev_rank": 80,
+        "curr_rank": 69,
+        "delta": 11
+      },
+      {
+        "country": "BR",
         "name": "Editor de Fotos AI Trend",
         "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM",
         "prev_rank": 40,
         "curr_rank": 30,
         "delta": 10
-      }
-    ],
-    "FR": [
-      {
-        "country": "FR",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 95,
-        "curr_rank": 77,
-        "delta": 18
-      }
-    ],
-    "GB": [
-      {
-        "country": "GB",
-        "name": "Snapseed: Photo Editor, Camera",
-        "developer": "Google",
-        "prev_rank": 30,
-        "curr_rank": 13,
-        "delta": 17
       },
       {
-        "country": "GB",
-        "name": "PromoCut: AI Video Editor",
-        "developer": "PromoCut LLC",
-        "prev_rank": 60,
-        "curr_rank": 43,
-        "delta": 17
-      },
-      {
-        "country": "GB",
-        "name": "Blur Photo Editor & Mosaic",
-        "developer": "GIGABUBBLE INC.",
-        "prev_rank": 93,
-        "curr_rank": 78,
-        "delta": 15
-      },
-      {
-        "country": "GB",
-        "name": "ReelMe: AI Photo & Video",
-        "developer": "TPC INVEST PTE.LTD",
-        "prev_rank": 47,
-        "curr_rank": 36,
-        "delta": 11
-      }
-    ],
-    "AU": [
-      {
-        "country": "AU",
-        "name": "ReelMe: AI Photo & Video",
-        "developer": "TPC INVEST PTE.LTD",
-        "prev_rank": 70,
-        "curr_rank": 53,
-        "delta": 17
-      },
-      {
-        "country": "AU",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 44,
-        "curr_rank": 32,
-        "delta": 12
+        "country": "BR",
+        "name": "Pollo AI: Vídeo e Imagem IA",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+        "prev_rank": 71,
+        "curr_rank": 61,
+        "delta": 10
       }
     ],
     "US": [
@@ -323,19 +329,29 @@
       },
       {
         "country": "US",
+        "name": "Remini - AI Photo Enhancer",
+        "developer": "BENDING SPOONS OPERATIONS SPA",
+        "prev_rank": 84,
+        "curr_rank": 74,
+        "delta": 10
+      }
+    ],
+    "AU": [
+      {
+        "country": "AU",
         "name": "ReelMe: AI Photo & Video",
         "developer": "TPC INVEST PTE.LTD",
         "prev_rank": 70,
-        "curr_rank": 59,
-        "delta": 11
+        "curr_rank": 55,
+        "delta": 15
       },
       {
-        "country": "US",
-        "name": "Retake AI Face & Selfie Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 83,
-        "curr_rank": 73,
-        "delta": 10
+        "country": "AU",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
+        "prev_rank": 44,
+        "curr_rank": 32,
+        "delta": 12
       }
     ]
   },
@@ -343,12 +359,12 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "아이미(Aimi) - 아이의 소중한 모든 순간 leads with +62 jump in KR"
+      "text": "아이미(Aimi) - 아이의 소중한 모든 순간 leads with +72 jump in KR"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "BR has 4 rising apps - highest activity today"
+      "text": "BR has 5 rising apps - highest activity today"
     },
     {
       "type": "app-note",
@@ -358,7 +374,7 @@
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "ReelMe: AI Photo & Video rising in 3 markets: AU, US, GB"
+      "text": "FaceAlly: AI Baby & Age Editor rising in 2 markets: FR, AU"
     }
   ],
   "meta": {
