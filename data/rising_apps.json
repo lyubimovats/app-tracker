@@ -5,47 +5,47 @@
       "name": "데일리필름 - DailyFilm 필름카메라",
       "developer": "HYUN PARK",
       "prev_rank": 81,
-      "curr_rank": 44,
-      "delta": 37
-    },
-    {
-      "country": "DE",
-      "name": "Passfoto - PhotoAiD",
-      "developer": "Photo Aid",
-      "prev_rank": 87,
-      "curr_rank": 63,
-      "delta": 24
-    },
-    {
-      "country": "AU",
-      "name": "DanceHit: AI Dance Generator",
-      "developer": "SCALEUP YAZILIM HIZMETLERI",
-      "prev_rank": 99,
-      "curr_rank": 76,
-      "delta": 23
+      "curr_rank": 47,
+      "delta": 34
     },
     {
       "country": "GB",
       "name": "AI Photo Video Editor, Enhance",
       "developer": "COOL SUMMER LIMITED",
       "prev_rank": 89,
-      "curr_rank": 69,
-      "delta": 20
+      "curr_rank": 63,
+      "delta": 26
     },
     {
       "country": "DE",
-      "name": "Retake AI: Foto & Gesicht",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 89,
-      "curr_rank": 70,
-      "delta": 19
+      "name": "Passfoto - PhotoAiD",
+      "developer": "Photo Aid",
+      "prev_rank": 87,
+      "curr_rank": 66,
+      "delta": 21
     },
     {
       "country": "GB",
       "name": "Zoombo: AI Image&Video Editor",
       "developer": "CoNext Limited",
       "prev_rank": 69,
-      "curr_rank": 51,
+      "curr_rank": 50,
+      "delta": 19
+    },
+    {
+      "country": "AU",
+      "name": "DanceHit: AI Dance Generator",
+      "developer": "SCALEUP YAZILIM HIZMETLERI",
+      "prev_rank": 99,
+      "curr_rank": 80,
+      "delta": 19
+    },
+    {
+      "country": "JP",
+      "name": "PixAI - Anime Art Generator",
+      "developer": "Dzhulija Belezhkova",
+      "prev_rank": 65,
+      "curr_rank": 47,
       "delta": 18
     },
     {
@@ -57,107 +57,91 @@
       "delta": 18
     },
     {
-      "country": "GB",
-      "name": "Retake AI: Face & Photo Editor",
-      "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 43,
-      "curr_rank": 27,
-      "delta": 16
-    },
-    {
-      "country": "JP",
-      "name": "PixAI - Anime Art Generator",
-      "developer": "Dzhulija Belezhkova",
-      "prev_rank": 65,
-      "curr_rank": 49,
-      "delta": 16
-    },
-    {
-      "country": "GB",
-      "name": "Instories: AI Photo & Video",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 78,
-      "curr_rank": 63,
-      "delta": 15
-    },
-    {
       "country": "US",
       "name": "AI Photo Video Editor, Enhance",
       "developer": "COOL SUMMER LIMITED",
       "prev_rank": 93,
-      "curr_rank": 80,
-      "delta": 13
+      "curr_rank": 78,
+      "delta": 15
     },
     {
-      "country": "ID",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 61,
-      "curr_rank": 48,
-      "delta": 13
-    },
-    {
-      "country": "BR",
-      "name": "Clicked: Câmara de Poses e IA",
-      "developer": "Clicked",
-      "prev_rank": 86,
-      "curr_rank": 74,
-      "delta": 12
-    },
-    {
-      "country": "BR",
-      "name": "Empose: Aesthetic Poses",
-      "developer": "Hakan Bayindir",
-      "prev_rank": 98,
-      "curr_rank": 86,
-      "delta": 12
-    },
-    {
-      "country": "ID",
-      "name": "FaceAlly: AI Baby & Age Editor",
-      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-      "prev_rank": 65,
-      "curr_rank": 53,
-      "delta": 12
-    },
-    {
-      "country": "FR",
-      "name": "Éditeur photo AI, Renforceur",
-      "developer": "COOL SUMMER LIMITED",
-      "prev_rank": 98,
-      "curr_rank": 87,
-      "delta": 11
-    },
-    {
-      "country": "AU",
-      "name": "Retake AI Face & Selfie Editor",
+      "country": "GB",
+      "name": "Retake AI: Face & Photo Editor",
       "developer": "CODEWAY TECHNOLOGIES - FZCO",
-      "prev_rank": 77,
-      "curr_rank": 66,
-      "delta": 11
+      "prev_rank": 43,
+      "curr_rank": 28,
+      "delta": 15
     },
     {
       "country": "US",
       "name": "PromoCut: AI Video Editor",
       "developer": "PromoCut LLC",
       "prev_rank": 75,
-      "curr_rank": 65,
-      "delta": 10
+      "curr_rank": 61,
+      "delta": 14
     },
     {
       "country": "DE",
+      "name": "Retake AI: Foto & Gesicht",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 89,
+      "curr_rank": 75,
+      "delta": 14
+    },
+    {
+      "country": "ID",
+      "name": "Empose: Aesthetic Poses",
+      "developer": "Hakan Bayindir",
+      "prev_rank": 61,
+      "curr_rank": 47,
+      "delta": 14
+    },
+    {
+      "country": "GB",
       "name": "Instories: AI Photo & Video",
       "developer": "Ylee Studio LTD",
-      "prev_rank": 75,
+      "prev_rank": 78,
       "curr_rank": 65,
-      "delta": 10
+      "delta": 13
+    },
+    {
+      "country": "BR",
+      "name": "BIGVU Teleprompter Captions AI",
+      "developer": "BIGVU INC",
+      "prev_rank": 85,
+      "curr_rank": 73,
+      "delta": 12
+    },
+    {
+      "country": "AU",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 77,
+      "curr_rank": 65,
+      "delta": 12
     },
     {
       "country": "FR",
-      "name": "EverMe: AI Photo Generator",
-      "developer": "ONE HEARTED NETWORK TECHNOLOGY CO.,LIMITED",
-      "prev_rank": 82,
-      "curr_rank": 72,
+      "name": "PrettyUp Photo & Video Editor",
+      "developer": "Muhammad Asher",
+      "prev_rank": 87,
+      "curr_rank": 76,
+      "delta": 11
+    },
+    {
+      "country": "FR",
+      "name": "Tezza: Aesthetic Photo Editor",
+      "developer": "Tezza App LLC",
+      "prev_rank": 96,
+      "curr_rank": 85,
+      "delta": 11
+    },
+    {
+      "country": "KR",
+      "name": "타입캐스트 - AI 음성 제작",
+      "developer": "Neosapience, Inc.",
+      "prev_rank": 77,
+      "curr_rank": 67,
       "delta": 10
     }
   ],
@@ -168,8 +152,50 @@
         "name": "데일리필름 - DailyFilm 필름카메라",
         "developer": "HYUN PARK",
         "prev_rank": 81,
-        "curr_rank": 44,
-        "delta": 37
+        "curr_rank": 47,
+        "delta": 34
+      },
+      {
+        "country": "KR",
+        "name": "타입캐스트 - AI 음성 제작",
+        "developer": "Neosapience, Inc.",
+        "prev_rank": 77,
+        "curr_rank": 67,
+        "delta": 10
+      }
+    ],
+    "GB": [
+      {
+        "country": "GB",
+        "name": "AI Photo Video Editor, Enhance",
+        "developer": "COOL SUMMER LIMITED",
+        "prev_rank": 89,
+        "curr_rank": 63,
+        "delta": 26
+      },
+      {
+        "country": "GB",
+        "name": "Zoombo: AI Image&Video Editor",
+        "developer": "CoNext Limited",
+        "prev_rank": 69,
+        "curr_rank": 50,
+        "delta": 19
+      },
+      {
+        "country": "GB",
+        "name": "Retake AI: Face & Photo Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 43,
+        "curr_rank": 28,
+        "delta": 15
+      },
+      {
+        "country": "GB",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 78,
+        "curr_rank": 65,
+        "delta": 13
       }
     ],
     "DE": [
@@ -178,24 +204,16 @@
         "name": "Passfoto - PhotoAiD",
         "developer": "Photo Aid",
         "prev_rank": 87,
-        "curr_rank": 63,
-        "delta": 24
+        "curr_rank": 66,
+        "delta": 21
       },
       {
         "country": "DE",
         "name": "Retake AI: Foto & Gesicht",
         "developer": "CODEWAY TECHNOLOGIES - FZCO",
         "prev_rank": 89,
-        "curr_rank": 70,
-        "delta": 19
-      },
-      {
-        "country": "DE",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 75,
-        "curr_rank": 65,
-        "delta": 10
+        "curr_rank": 75,
+        "delta": 14
       }
     ],
     "AU": [
@@ -204,8 +222,8 @@
         "name": "DanceHit: AI Dance Generator",
         "developer": "SCALEUP YAZILIM HIZMETLERI",
         "prev_rank": 99,
-        "curr_rank": 76,
-        "delta": 23
+        "curr_rank": 80,
+        "delta": 19
       },
       {
         "country": "AU",
@@ -220,42 +238,8 @@
         "name": "Retake AI Face & Selfie Editor",
         "developer": "CODEWAY TECHNOLOGIES - FZCO",
         "prev_rank": 77,
-        "curr_rank": 66,
-        "delta": 11
-      }
-    ],
-    "GB": [
-      {
-        "country": "GB",
-        "name": "AI Photo Video Editor, Enhance",
-        "developer": "COOL SUMMER LIMITED",
-        "prev_rank": 89,
-        "curr_rank": 69,
-        "delta": 20
-      },
-      {
-        "country": "GB",
-        "name": "Zoombo: AI Image&Video Editor",
-        "developer": "CoNext Limited",
-        "prev_rank": 69,
-        "curr_rank": 51,
-        "delta": 18
-      },
-      {
-        "country": "GB",
-        "name": "Retake AI: Face & Photo Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO",
-        "prev_rank": 43,
-        "curr_rank": 27,
-        "delta": 16
-      },
-      {
-        "country": "GB",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 78,
-        "curr_rank": 63,
-        "delta": 15
+        "curr_rank": 65,
+        "delta": 12
       }
     ],
     "JP": [
@@ -264,8 +248,8 @@
         "name": "PixAI - Anime Art Generator",
         "developer": "Dzhulija Belezhkova",
         "prev_rank": 65,
-        "curr_rank": 49,
-        "delta": 16
+        "curr_rank": 47,
+        "delta": 18
       }
     ],
     "US": [
@@ -274,16 +258,16 @@
         "name": "AI Photo Video Editor, Enhance",
         "developer": "COOL SUMMER LIMITED",
         "prev_rank": 93,
-        "curr_rank": 80,
-        "delta": 13
+        "curr_rank": 78,
+        "delta": 15
       },
       {
         "country": "US",
         "name": "PromoCut: AI Video Editor",
         "developer": "PromoCut LLC",
         "prev_rank": 75,
-        "curr_rank": 65,
-        "delta": 10
+        "curr_rank": 61,
+        "delta": 14
       }
     ],
     "ID": [
@@ -292,52 +276,36 @@
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir",
         "prev_rank": 61,
-        "curr_rank": 48,
-        "delta": 13
-      },
-      {
-        "country": "ID",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 65,
-        "curr_rank": 53,
-        "delta": 12
+        "curr_rank": 47,
+        "delta": 14
       }
     ],
     "BR": [
       {
         "country": "BR",
-        "name": "Clicked: Câmara de Poses e IA",
-        "developer": "Clicked",
-        "prev_rank": 86,
-        "curr_rank": 74,
-        "delta": 12
-      },
-      {
-        "country": "BR",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir",
-        "prev_rank": 98,
-        "curr_rank": 86,
+        "name": "BIGVU Teleprompter Captions AI",
+        "developer": "BIGVU INC",
+        "prev_rank": 85,
+        "curr_rank": 73,
         "delta": 12
       }
     ],
     "FR": [
       {
         "country": "FR",
-        "name": "Éditeur photo AI, Renforceur",
-        "developer": "COOL SUMMER LIMITED",
-        "prev_rank": 98,
-        "curr_rank": 87,
+        "name": "PrettyUp Photo & Video Editor",
+        "developer": "Muhammad Asher",
+        "prev_rank": 87,
+        "curr_rank": 76,
         "delta": 11
       },
       {
         "country": "FR",
-        "name": "EverMe: AI Photo Generator",
-        "developer": "ONE HEARTED NETWORK TECHNOLOGY CO.,LIMITED",
-        "prev_rank": 82,
-        "curr_rank": 72,
-        "delta": 10
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC",
+        "prev_rank": 96,
+        "curr_rank": 85,
+        "delta": 11
       }
     ]
   },
@@ -345,7 +313,7 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "데일리필름 - DailyFilm 필름카메라 leads with +37 jump in KR"
+      "text": "데일리필름 - DailyFilm 필름카메라 leads with +34 jump in KR"
     },
     {
       "type": "market",
