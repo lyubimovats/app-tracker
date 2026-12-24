@@ -9,6 +9,22 @@
       "delta": 42
     },
     {
+      "country": "KR",
+      "name": "B612 Camera&Photo/Video Editor",
+      "developer": "SNOW Corporation",
+      "prev_rank": 64,
+      "curr_rank": 26,
+      "delta": 38
+    },
+    {
+      "country": "DE",
+      "name": "Zoombo: AI Image&Video Editor",
+      "developer": "CoNext Limited",
+      "prev_rank": 69,
+      "curr_rank": 34,
+      "delta": 35
+    },
+    {
       "country": "GB",
       "name": "Shots: Photo & Video Generator",
       "developer": "DeePix AI",
@@ -17,19 +33,11 @@
       "delta": 33
     },
     {
-      "country": "DE",
+      "country": "FR",
       "name": "Zoombo: AI Image&Video Editor",
       "developer": "CoNext Limited",
-      "prev_rank": 69,
-      "curr_rank": 36,
-      "delta": 33
-    },
-    {
-      "country": "AU",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 36,
-      "curr_rank": 4,
+      "prev_rank": 81,
+      "curr_rank": 49,
       "delta": 32
     },
     {
@@ -37,16 +45,40 @@
       "name": "Zoombo: AI Image&Video Editor",
       "developer": "CoNext Limited",
       "prev_rank": 61,
-      "curr_rank": 34,
+      "curr_rank": 30,
+      "delta": 31
+    },
+    {
+      "country": "AU",
+      "name": "Shots: Photo & Video Generator",
+      "developer": "DeePix AI",
+      "prev_rank": 36,
+      "curr_rank": 5,
+      "delta": 31
+    },
+    {
+      "country": "BR",
+      "name": "Editor de foto AI, Aprimorador",
+      "developer": "COOL SUMMER LIMITED",
+      "prev_rank": 84,
+      "curr_rank": 57,
       "delta": 27
     },
     {
-      "country": "KR",
-      "name": "B612 Camera&Photo/Video Editor",
-      "developer": "SNOW Corporation",
-      "prev_rank": 64,
+      "country": "DE",
+      "name": "Aura Frames",
+      "developer": "Aura Home, Inc.",
+      "prev_rank": 63,
       "curr_rank": 38,
-      "delta": 26
+      "delta": 25
+    },
+    {
+      "country": "DE",
+      "name": "Mosaik+ Unschärfe Foto",
+      "developer": "Shiho Sadamizu",
+      "prev_rank": 73,
+      "curr_rank": 48,
+      "delta": 25
     },
     {
       "country": "FR",
@@ -57,59 +89,59 @@
       "delta": 25
     },
     {
-      "country": "FR",
-      "name": "Zoombo: AI Image&Video Editor",
-      "developer": "CoNext Limited",
-      "prev_rank": 81,
-      "curr_rank": 56,
-      "delta": 25
-    },
-    {
-      "country": "BR",
-      "name": "Editor de foto AI, Aprimorador",
-      "developer": "COOL SUMMER LIMITED",
-      "prev_rank": 84,
-      "curr_rank": 60,
-      "delta": 24
-    },
-    {
-      "country": "DE",
-      "name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "prev_rank": 63,
-      "curr_rank": 44,
+      "country": "KR",
+      "name": "Runway: AI 동영상·이미지 생성",
+      "developer": "runwayml",
+      "prev_rank": 67,
+      "curr_rank": 48,
       "delta": 19
-    },
-    {
-      "country": "AU",
-      "name": "Zoombo: AI Image&Video Editor",
-      "developer": "CoNext Limited",
-      "prev_rank": 82,
-      "curr_rank": 65,
-      "delta": 17
-    },
-    {
-      "country": "DE",
-      "name": "Mosaik+ Unschärfe Foto",
-      "developer": "Shiho Sadamizu",
-      "prev_rank": 73,
-      "curr_rank": 57,
-      "delta": 16
     },
     {
       "country": "US",
       "name": "ReelMe: AI Photo & Video",
       "developer": "TPC INVEST PTE.LTD",
       "prev_rank": 47,
-      "curr_rank": 32,
-      "delta": 15
+      "curr_rank": 29,
+      "delta": 18
+    },
+    {
+      "country": "KR",
+      "name": "힙스 AI - 바이럴 영상을 내꺼로",
+      "developer": "Dongwon Ahn",
+      "prev_rank": 97,
+      "curr_rank": 79,
+      "delta": 18
     },
     {
       "country": "BR",
       "name": "GoPhoto:AI Photo/Video Creator",
       "developer": "AIX Studio",
       "prev_rank": 38,
-      "curr_rank": 24,
+      "curr_rank": 22,
+      "delta": 16
+    },
+    {
+      "country": "AU",
+      "name": "Zoombo: AI Image&Video Editor",
+      "developer": "CoNext Limited",
+      "prev_rank": 82,
+      "curr_rank": 66,
+      "delta": 16
+    },
+    {
+      "country": "ID",
+      "name": "SnapEdit: Photo Editor AI",
+      "developer": "SilverAI Joint Stock Company",
+      "prev_rank": 83,
+      "curr_rank": 68,
+      "delta": 15
+    },
+    {
+      "country": "FR",
+      "name": "Éditeur photo AI, Renforceur",
+      "developer": "COOL SUMMER LIMITED",
+      "prev_rank": 64,
+      "curr_rank": 50,
       "delta": 14
     },
     {
@@ -117,32 +149,24 @@
       "name": "힉스필드 Video AI - Genjutsu",
       "developer": "Sandman Bedding LLC",
       "prev_rank": 77,
-      "curr_rank": 64,
-      "delta": 13
+      "curr_rank": 65,
+      "delta": 12
     },
     {
       "country": "GB",
       "name": "AI Video Generator - HeyGen",
       "developer": "HeyGen Technology Inc",
       "prev_rank": 65,
-      "curr_rank": 53,
-      "delta": 12
+      "curr_rank": 54,
+      "delta": 11
     },
     {
-      "country": "DE",
-      "name": "AI Catch: KI Video Generator",
-      "developer": "Prominent Fortune PTE. LTD",
-      "prev_rank": 55,
-      "curr_rank": 43,
-      "delta": 12
-    },
-    {
-      "country": "DE",
-      "name": "HeyGen: AI Video Generator",
-      "developer": "HeyGen Technology Inc",
-      "prev_rank": 60,
-      "curr_rank": 48,
-      "delta": 12
+      "country": "US",
+      "name": "Esti: Aesthetic Photo Editor",
+      "developer": "Prequel Inc.",
+      "prev_rank": 42,
+      "curr_rank": 32,
+      "delta": 10
     },
     {
       "country": "GB",
@@ -153,27 +177,27 @@
       "delta": 10
     },
     {
-      "country": "FR",
-      "name": "Éditeur photo AI, Renforceur",
-      "developer": "COOL SUMMER LIMITED",
-      "prev_rank": 64,
-      "curr_rank": 54,
+      "country": "DE",
+      "name": "AI Catch: KI Video Generator",
+      "developer": "Prominent Fortune PTE. LTD",
+      "prev_rank": 55,
+      "curr_rank": 45,
       "delta": 10
     },
     {
-      "country": "ID",
-      "name": "SnapEdit: Photo Editor AI",
-      "developer": "SilverAI Joint Stock Company",
-      "prev_rank": 83,
-      "curr_rank": 73,
+      "country": "DE",
+      "name": "HeyGen: AI Video Generator",
+      "developer": "HeyGen Technology Inc",
+      "prev_rank": 60,
+      "curr_rank": 50,
       "delta": 10
     },
     {
-      "country": "AU",
-      "name": "PicCollage: Magic Photo Editor",
-      "developer": "Cardinal Blue",
-      "prev_rank": 48,
-      "curr_rank": 38,
+      "country": "JP",
+      "name": "SNOW スノー - AIプロフィール",
+      "developer": "SNOW Corporation",
+      "prev_rank": 29,
+      "curr_rank": 19,
       "delta": 10
     }
   ],
@@ -192,8 +216,92 @@
         "name": "ReelMe: AI Photo & Video",
         "developer": "TPC INVEST PTE.LTD",
         "prev_rank": 47,
+        "curr_rank": 29,
+        "delta": 18
+      },
+      {
+        "country": "US",
+        "name": "Esti: Aesthetic Photo Editor",
+        "developer": "Prequel Inc.",
+        "prev_rank": 42,
         "curr_rank": 32,
-        "delta": 15
+        "delta": 10
+      }
+    ],
+    "KR": [
+      {
+        "country": "KR",
+        "name": "B612 Camera&Photo/Video Editor",
+        "developer": "SNOW Corporation",
+        "prev_rank": 64,
+        "curr_rank": 26,
+        "delta": 38
+      },
+      {
+        "country": "KR",
+        "name": "Runway: AI 동영상·이미지 생성",
+        "developer": "runwayml",
+        "prev_rank": 67,
+        "curr_rank": 48,
+        "delta": 19
+      },
+      {
+        "country": "KR",
+        "name": "힙스 AI - 바이럴 영상을 내꺼로",
+        "developer": "Dongwon Ahn",
+        "prev_rank": 97,
+        "curr_rank": 79,
+        "delta": 18
+      },
+      {
+        "country": "KR",
+        "name": "힉스필드 Video AI - Genjutsu",
+        "developer": "Sandman Bedding LLC",
+        "prev_rank": 77,
+        "curr_rank": 65,
+        "delta": 12
+      }
+    ],
+    "DE": [
+      {
+        "country": "DE",
+        "name": "Zoombo: AI Image&Video Editor",
+        "developer": "CoNext Limited",
+        "prev_rank": 69,
+        "curr_rank": 34,
+        "delta": 35
+      },
+      {
+        "country": "DE",
+        "name": "Aura Frames",
+        "developer": "Aura Home, Inc.",
+        "prev_rank": 63,
+        "curr_rank": 38,
+        "delta": 25
+      },
+      {
+        "country": "DE",
+        "name": "Mosaik+ Unschärfe Foto",
+        "developer": "Shiho Sadamizu",
+        "prev_rank": 73,
+        "curr_rank": 48,
+        "delta": 25
+      },
+      {
+        "country": "DE",
+        "name": "AI Catch: KI Video Generator",
+        "developer": "Prominent Fortune PTE. LTD",
+        "prev_rank": 55,
+        "curr_rank": 45,
+        "delta": 10
+      },
+      {
+        "country": "DE",
+        "name": "HeyGen: AI Video Generator",
+        "developer": "HeyGen Technology Inc",
+        "prev_rank": 60,
+        "curr_rank": 50,
+        "delta": 10
       }
     ],
     "GB": [
@@ -210,16 +318,16 @@
         "name": "Zoombo: AI Image&Video Editor",
         "developer": "CoNext Limited",
         "prev_rank": 61,
-        "curr_rank": 34,
-        "delta": 27
+        "curr_rank": 30,
+        "delta": 31
       },
       {
         "country": "GB",
         "name": "AI Video Generator - HeyGen",
         "developer": "HeyGen Technology Inc",
         "prev_rank": 65,
-        "curr_rank": 53,
-        "delta": 12
+        "curr_rank": 54,
+        "delta": 11
       },
       {
         "country": "GB",
@@ -230,93 +338,15 @@
         "delta": 10
       }
     ],
-    "DE": [
+    "FR": [
       {
-        "country": "DE",
+        "country": "FR",
         "name": "Zoombo: AI Image&Video Editor",
         "developer": "CoNext Limited",
-        "prev_rank": 69,
-        "curr_rank": 36,
-        "delta": 33
-      },
-      {
-        "country": "DE",
-        "name": "Aura Frames",
-        "developer": "Aura Home, Inc.",
-        "prev_rank": 63,
-        "curr_rank": 44,
-        "delta": 19
-      },
-      {
-        "country": "DE",
-        "name": "Mosaik+ Unschärfe Foto",
-        "developer": "Shiho Sadamizu",
-        "prev_rank": 73,
-        "curr_rank": 57,
-        "delta": 16
-      },
-      {
-        "country": "DE",
-        "name": "AI Catch: KI Video Generator",
-        "developer": "Prominent Fortune PTE. LTD",
-        "prev_rank": 55,
-        "curr_rank": 43,
-        "delta": 12
-      },
-      {
-        "country": "DE",
-        "name": "HeyGen: AI Video Generator",
-        "developer": "HeyGen Technology Inc",
-        "prev_rank": 60,
-        "curr_rank": 48,
-        "delta": 12
-      }
-    ],
-    "AU": [
-      {
-        "country": "AU",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 36,
-        "curr_rank": 4,
+        "prev_rank": 81,
+        "curr_rank": 49,
         "delta": 32
       },
-      {
-        "country": "AU",
-        "name": "Zoombo: AI Image&Video Editor",
-        "developer": "CoNext Limited",
-        "prev_rank": 82,
-        "curr_rank": 65,
-        "delta": 17
-      },
-      {
-        "country": "AU",
-        "name": "PicCollage: Magic Photo Editor",
-        "developer": "Cardinal Blue",
-        "prev_rank": 48,
-        "curr_rank": 38,
-        "delta": 10
-      }
-    ],
-    "KR": [
-      {
-        "country": "KR",
-        "name": "B612 Camera&Photo/Video Editor",
-        "developer": "SNOW Corporation",
-        "prev_rank": 64,
-        "curr_rank": 38,
-        "delta": 26
-      },
-      {
-        "country": "KR",
-        "name": "힉스필드 Video AI - Genjutsu",
-        "developer": "Sandman Bedding LLC",
-        "prev_rank": 77,
-        "curr_rank": 64,
-        "delta": 13
-      }
-    ],
-    "FR": [
       {
         "country": "FR",
         "name": "FaceAlly: AI Baby & Age Editor",
@@ -327,19 +357,29 @@
       },
       {
         "country": "FR",
-        "name": "Zoombo: AI Image&Video Editor",
-        "developer": "CoNext Limited",
-        "prev_rank": 81,
-        "curr_rank": 56,
-        "delta": 25
-      },
-      {
-        "country": "FR",
         "name": "Éditeur photo AI, Renforceur",
         "developer": "COOL SUMMER LIMITED",
         "prev_rank": 64,
-        "curr_rank": 54,
-        "delta": 10
+        "curr_rank": 50,
+        "delta": 14
+      }
+    ],
+    "AU": [
+      {
+        "country": "AU",
+        "name": "Shots: Photo & Video Generator",
+        "developer": "DeePix AI",
+        "prev_rank": 36,
+        "curr_rank": 5,
+        "delta": 31
+      },
+      {
+        "country": "AU",
+        "name": "Zoombo: AI Image&Video Editor",
+        "developer": "CoNext Limited",
+        "prev_rank": 82,
+        "curr_rank": 66,
+        "delta": 16
       }
     ],
     "BR": [
@@ -348,16 +388,16 @@
         "name": "Editor de foto AI, Aprimorador",
         "developer": "COOL SUMMER LIMITED",
         "prev_rank": 84,
-        "curr_rank": 60,
-        "delta": 24
+        "curr_rank": 57,
+        "delta": 27
       },
       {
         "country": "BR",
         "name": "GoPhoto:AI Photo/Video Creator",
         "developer": "AIX Studio",
         "prev_rank": 38,
-        "curr_rank": 24,
-        "delta": 14
+        "curr_rank": 22,
+        "delta": 16
       }
     ],
     "ID": [
@@ -366,7 +406,17 @@
         "name": "SnapEdit: Photo Editor AI",
         "developer": "SilverAI Joint Stock Company",
         "prev_rank": 83,
-        "curr_rank": 73,
+        "curr_rank": 68,
+        "delta": 15
+      }
+    ],
+    "JP": [
+      {
+        "country": "JP",
+        "name": "SNOW スノー - AIプロフィール",
+        "developer": "SNOW Corporation",
+        "prev_rank": 29,
+        "curr_rank": 19,
         "delta": 10
       }
     ]
@@ -385,7 +435,7 @@
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "Zoombo: AI Image&Video Editor rising in 4 markets: DE, GB, FR, AU"
+      "text": "Zoombo: AI Image&Video Editor rising in 4 markets: DE, FR, GB, AU"
     }
   ],
   "meta": {
