@@ -1,28 +1,36 @@
 {
   "rising": [
     {
-      "country": "KR",
-      "name": "힉스필드 Video AI - Genjutsu",
-      "developer": "Sandman Bedding LLC",
-      "prev_rank": 86,
-      "curr_rank": 56,
-      "delta": 30
-    },
-    {
       "country": "JP",
       "name": "Shots: Photo & Video Generator",
       "developer": "DeePix AI",
       "prev_rank": 77,
-      "curr_rank": 49,
-      "delta": 28
+      "curr_rank": 44,
+      "delta": 33
+    },
+    {
+      "country": "KR",
+      "name": "힉스필드 Video AI - Genjutsu",
+      "developer": "Sandman Bedding LLC",
+      "prev_rank": 86,
+      "curr_rank": 55,
+      "delta": 31
     },
     {
       "country": "IN",
       "name": "WayShot:Aesthetic Photo Editor",
       "developer": "Romangic Lab LLC",
       "prev_rank": 81,
-      "curr_rank": 65,
-      "delta": 16
+      "curr_rank": 51,
+      "delta": 30
+    },
+    {
+      "country": "KR",
+      "name": "Shots: Photo & Video Generator",
+      "developer": "DeePix AI",
+      "prev_rank": 34,
+      "curr_rank": 16,
+      "delta": 18
     },
     {
       "country": "GB",
@@ -45,15 +53,7 @@
       "name": "AI Photo Editor, Remove Object",
       "developer": "COOL SUMMER LIMITED",
       "prev_rank": 95,
-      "curr_rank": 81,
-      "delta": 14
-    },
-    {
-      "country": "US",
-      "name": "Instories: AI Photo & Video",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 74,
-      "curr_rank": 61,
+      "curr_rank": 82,
       "delta": 13
     },
     {
@@ -61,69 +61,69 @@
       "name": "Higgsfield: AI Video and Image",
       "developer": "Higgsfield, Inc.",
       "prev_rank": 43,
-      "curr_rank": 30,
-      "delta": 13
+      "curr_rank": 31,
+      "delta": 12
     },
     {
       "country": "US",
       "name": "ReelMe: AI Photo & Video",
       "developer": "TPC INVEST PTE.LTD",
       "prev_rank": 44,
-      "curr_rank": 32,
-      "delta": 12
-    },
-    {
-      "country": "KR",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 34,
-      "curr_rank": 23,
+      "curr_rank": 33,
       "delta": 11
     },
     {
-      "country": "AU",
+      "country": "US",
       "name": "Instories: AI Photo & Video",
       "developer": "Ylee Studio LTD",
-      "prev_rank": 51,
-      "curr_rank": 41,
+      "prev_rank": 74,
+      "curr_rank": 64,
+      "delta": 10
+    },
+    {
+      "country": "DE",
+      "name": "Collage Maker - LiveCollage AI",
+      "developer": "VIDEO EDITOR PTE. LTD.",
+      "prev_rank": 61,
+      "curr_rank": 51,
       "delta": 10
     }
   ],
   "by_country": {
-    "KR": [
-      {
-        "country": "KR",
-        "name": "힉스필드 Video AI - Genjutsu",
-        "developer": "Sandman Bedding LLC",
-        "prev_rank": 86,
-        "curr_rank": 56,
-        "delta": 30
-      },
-      {
-        "country": "KR",
-        "name": "Higgsfield: AI Video and Image",
-        "developer": "Higgsfield, Inc.",
-        "prev_rank": 43,
-        "curr_rank": 30,
-        "delta": 13
-      },
-      {
-        "country": "KR",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 34,
-        "curr_rank": 23,
-        "delta": 11
-      }
-    ],
     "JP": [
       {
         "country": "JP",
         "name": "Shots: Photo & Video Generator",
         "developer": "DeePix AI",
         "prev_rank": 77,
-        "curr_rank": 49,
-        "delta": 28
+        "curr_rank": 44,
+        "delta": 33
+      }
+    ],
+    "KR": [
+      {
+        "country": "KR",
+        "name": "힉스필드 Video AI - Genjutsu",
+        "developer": "Sandman Bedding LLC",
+        "prev_rank": 86,
+        "curr_rank": 55,
+        "delta": 31
+      },
+      {
+        "country": "KR",
+        "name": "Shots: Photo & Video Generator",
+        "developer": "DeePix AI",
+        "prev_rank": 34,
+        "curr_rank": 16,
+        "delta": 18
+      },
+      {
+        "country": "KR",
+        "name": "Higgsfield: AI Video and Image",
+        "developer": "Higgsfield, Inc.",
+        "prev_rank": 43,
+        "curr_rank": 31,
+        "delta": 12
       }
     ],
     "IN": [
@@ -132,16 +132,16 @@
         "name": "WayShot:Aesthetic Photo Editor",
         "developer": "Romangic Lab LLC",
         "prev_rank": 81,
-        "curr_rank": 65,
-        "delta": 16
+        "curr_rank": 51,
+        "delta": 30
       },
       {
         "country": "IN",
         "name": "AI Photo Editor, Remove Object",
         "developer": "COOL SUMMER LIMITED",
         "prev_rank": 95,
-        "curr_rank": 81,
-        "delta": 14
+        "curr_rank": 82,
+        "delta": 13
       }
     ],
     "GB": [
@@ -167,28 +167,28 @@
     "US": [
       {
         "country": "US",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 74,
-        "curr_rank": 61,
-        "delta": 13
-      },
-      {
-        "country": "US",
         "name": "ReelMe: AI Photo & Video",
         "developer": "TPC INVEST PTE.LTD",
         "prev_rank": 44,
-        "curr_rank": 32,
-        "delta": 12
-      }
-    ],
-    "AU": [
+        "curr_rank": 33,
+        "delta": 11
+      },
       {
-        "country": "AU",
+        "country": "US",
         "name": "Instories: AI Photo & Video",
         "developer": "Ylee Studio LTD",
-        "prev_rank": 51,
-        "curr_rank": 41,
+        "prev_rank": 74,
+        "curr_rank": 64,
+        "delta": 10
+      }
+    ],
+    "DE": [
+      {
+        "country": "DE",
+        "name": "Collage Maker - LiveCollage AI",
+        "developer": "VIDEO EDITOR PTE. LTD.",
+        "prev_rank": 61,
+        "curr_rank": 51,
         "delta": 10
       }
     ]
@@ -197,7 +197,7 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "힉스필드 Video AI - Genjutsu leads with +30 jump in KR"
+      "text": "Shots: Photo & Video Generator leads with +33 jump in JP"
     },
     {
       "type": "market",

@@ -58,15 +58,15 @@
       },
       {
         "rank": 10,
-        "id": "962194608",
-        "name": "Google Photos: Backup & Edit",
-        "developer": "Google"
-      },
-      {
-        "rank": 11,
         "id": "1289057196",
         "name": "SCRL: Photo Collage Maker",
         "developer": "SCRL AB"
+      },
+      {
+        "rank": 11,
+        "id": "962194608",
+        "name": "Google Photos: Backup & Edit",
+        "developer": "Google"
       },
       {
         "rank": 12,
@@ -136,9 +136,9 @@
       },
       {
         "rank": 23,
-        "id": "1431720653",
-        "name": "DJI Mimo",
-        "developer": "DJI"
+        "id": "664425773",
+        "name": "Canon PRINT",
+        "developer": "Canon Inc."
       },
       {
         "rank": 24,
@@ -148,57 +148,57 @@
       },
       {
         "rank": 25,
-        "id": "6466298983",
-        "name": "Retake AI Face & Selfie Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO"
+        "id": "1431720653",
+        "name": "DJI Mimo",
+        "developer": "DJI"
       },
       {
         "rank": 26,
-        "id": "664425773",
-        "name": "Canon PRINT",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 27,
-        "id": "878783582",
-        "name": "Lightroom Photo Editor & Video",
-        "developer": "Adobe Inc."
-      },
-      {
-        "rank": 28,
-        "id": "944097177",
-        "name": "Canon Camera Connect",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 29,
         "id": "1573791613",
         "name": "Fontmaker - Font Keyboard App",
         "developer": "Sociaaal LLC"
       },
       {
-        "rank": 30,
+        "rank": 27,
+        "id": "6466298983",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO"
+      },
+      {
+        "rank": 28,
+        "id": "878783582",
+        "name": "Lightroom Photo Editor & Video",
+        "developer": "Adobe Inc."
+      },
+      {
+        "rank": 29,
         "id": "997362197",
         "name": "InShot - Video Editor",
         "developer": "SHANTANU PTE. LTD."
       },
       {
+        "rank": 30,
+        "id": "944097177",
+        "name": "Canon Camera Connect",
+        "developer": "Canon Inc."
+      },
+      {
         "rank": 31,
+        "id": "425194759",
+        "name": "Vimeo",
+        "developer": "Vimeo.com, Inc."
+      },
+      {
+        "rank": 32,
         "id": "439438619",
         "name": "Snapseed: Photo Editor, Camera",
         "developer": "Google"
       },
       {
-        "rank": 32,
+        "rank": 33,
         "id": "6745781406",
         "name": "ReelMe: AI Photo & Video",
         "developer": "TPC INVEST PTE.LTD"
-      },
-      {
-        "rank": 33,
-        "id": "425194759",
-        "name": "Vimeo",
-        "developer": "Vimeo.com, Inc."
       },
       {
         "rank": 34,
@@ -208,63 +208,63 @@
       },
       {
         "rank": 35,
-        "id": "416048305",
-        "name": "Meitu: Photo & Video Editor",
-        "developer": "Meitu Technology Co., Ltd."
-      },
-      {
-        "rank": 36,
-        "id": "1665024375",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml"
-      },
-      {
-        "rank": 37,
-        "id": "6743162587",
-        "name": "ElevenLabs: AI Voice Generator",
-        "developer": "ElevenLabs, Inc."
-      },
-      {
-        "rank": 38,
-        "id": "1533975840",
-        "name": "Uhale",
-        "developer": "Zeasn Info Technology Co., Ltd."
-      },
-      {
-        "rank": 39,
         "id": "1477796092",
         "name": "Epson Smart Panel",
         "developer": "Seiko Epson Corporation"
       },
       {
-        "rank": 40,
-        "id": "6449580241",
-        "name": "Blackmagic Camera",
-        "developer": "Blackmagic Design Inc"
+        "rank": 36,
+        "id": "416048305",
+        "name": "Meitu: Photo & Video Editor",
+        "developer": "Meitu Technology Co., Ltd."
       },
       {
-        "rank": 41,
-        "id": "1149994032",
-        "name": "Facetune: Photo & Video Editor",
-        "developer": "Lightricks Ltd."
+        "rank": 37,
+        "id": "1665024375",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml"
       },
       {
-        "rank": 42,
+        "rank": 38,
+        "id": "6743162587",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc."
+      },
+      {
+        "rank": 39,
         "id": "6618119931",
         "name": "FaceAlly: AI Baby & Age Editor",
         "developer": "Chengdu Dance Elephant Technology Co., LTD."
       },
       {
-        "rank": 43,
-        "id": "1555650275",
-        "name": "KODAK Photo Printer",
-        "developer": "Prinics Co., Ltd"
+        "rank": 40,
+        "id": "1533975840",
+        "name": "Uhale",
+        "developer": "Zeasn Info Technology Co., Ltd."
       },
       {
-        "rank": 44,
+        "rank": 41,
+        "id": "6449580241",
+        "name": "Blackmagic Camera",
+        "developer": "Blackmagic Design Inc"
+      },
+      {
+        "rank": 42,
+        "id": "1149994032",
+        "name": "Facetune: Photo & Video Editor",
+        "developer": "Lightricks Ltd."
+      },
+      {
+        "rank": 43,
         "id": "6761751034",
         "name": "DanceHit: AI Dance Generator",
         "developer": "SCALEUP YAZILIM HIZMETLERI"
+      },
+      {
+        "rank": 44,
+        "id": "1555650275",
+        "name": "KODAK Photo Printer",
+        "developer": "Prinics Co., Ltd"
       },
       {
         "rank": 45,
@@ -286,33 +286,33 @@
       },
       {
         "rank": 48,
-        "id": "1606800134",
-        "name": "Mult.dev Map Animations",
-        "developer": "Sergey Nikitin"
-      },
-      {
-        "rank": 49,
         "id": "1638320348",
         "name": "Muse: Reels Video Editor",
         "developer": "Bigrowth"
       },
       {
+        "rank": 49,
+        "id": "1606800134",
+        "name": "Mult.dev Map Animations",
+        "developer": "Sergey Nikitin"
+      },
+      {
         "rank": 50,
+        "id": "6782184354",
+        "name": "PromoCut: AI Video Editor",
+        "developer": "PromoCut LLC"
+      },
+      {
+        "rank": 51,
         "id": "1594288016",
         "name": "Wink: Video Enhancer & Editor",
         "developer": "Meitu Technology Co., Ltd."
       },
       {
-        "rank": 51,
-        "id": "1518008441",
-        "name": "Medal - Game Clipping",
-        "developer": "Medal B.V."
-      },
-      {
         "rank": 52,
-        "id": "6782184354",
-        "name": "PromoCut: AI Video Editor",
-        "developer": "PromoCut LLC"
+        "id": "6737835950",
+        "name": "Drma: AI Short Drama Maker",
+        "developer": "Video AI Generator"
       },
       {
         "rank": 53,
@@ -322,33 +322,33 @@
       },
       {
         "rank": 54,
-        "id": "6737835950",
-        "name": "Drma: AI Short Drama Maker",
-        "developer": "Video AI Generator"
-      },
-      {
-        "rank": 55,
         "id": "6596737043",
         "name": "Evoto: Photo Editor & Retouch",
         "developer": "TRUESIGHT PTE. LTD."
       },
       {
+        "rank": 55,
+        "id": "1518008441",
+        "name": "Medal - Game Clipping",
+        "developer": "Medal B.V."
+      },
+      {
         "rank": 56,
+        "id": "517539894",
+        "name": "PhotoCircle",
+        "developer": "PhotoCircle, Inc."
+      },
+      {
+        "rank": 57,
         "id": "1491299654",
         "name": "Insta360",
         "developer": "Insta360"
       },
       {
-        "rank": 57,
+        "rank": 58,
         "id": "1343581380",
         "name": "VN: Photo & Video Editor",
         "developer": "Ubiquiti Labs, LLC"
-      },
-      {
-        "rank": 58,
-        "id": "517539894",
-        "name": "PhotoCircle",
-        "developer": "PhotoCircle, Inc."
       },
       {
         "rank": 59,
@@ -358,57 +358,57 @@
       },
       {
         "rank": 60,
-        "id": "448639966",
-        "name": "PicCollage: Magic Photo Editor",
-        "developer": "Cardinal Blue"
-      },
-      {
-        "rank": 61,
-        "id": "1454762989",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD"
-      },
-      {
-        "rank": 62,
-        "id": "588013838",
-        "name": "VSCO: Photo & Video Editor",
-        "developer": "Visual Supply Company"
-      },
-      {
-        "rank": 63,
-        "id": "1393061654",
-        "name": "Tezza: Aesthetic Photo Editor",
-        "developer": "Tezza App LLC"
-      },
-      {
-        "rank": 64,
-        "id": "6457366208",
-        "name": "Esti: Aesthetic Photo Editor",
-        "developer": "Prequel Inc."
-      },
-      {
-        "rank": 65,
         "id": "6443517019",
         "name": "Reels Maker for Instagram BEAT",
         "developer": "Onelight Apps CY Ltd"
       },
       {
-        "rank": 66,
+        "rank": 61,
         "id": "6799978162",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir"
       },
       {
-        "rank": 67,
+        "rank": 62,
         "id": "6775648274",
         "name": "CutAI - AI Video Editor",
         "developer": "CUTAI LLC"
       },
       {
+        "rank": 63,
+        "id": "448639966",
+        "name": "PicCollage: Magic Photo Editor",
+        "developer": "Cardinal Blue"
+      },
+      {
+        "rank": 64,
+        "id": "1454762989",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD"
+      },
+      {
+        "rank": 65,
+        "id": "1393061654",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC"
+      },
+      {
+        "rank": 66,
+        "id": "6457366208",
+        "name": "Esti: Aesthetic Photo Editor",
+        "developer": "Prequel Inc."
+      },
+      {
+        "rank": 67,
+        "id": "1455009060",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom"
+      },
+      {
         "rank": 68,
-        "id": "587823548",
-        "name": "1 Second Everyday: Video Diary",
-        "developer": "1 Second Everyday, P.B.C."
+        "id": "588013838",
+        "name": "VSCO: Photo & Video Editor",
+        "developer": "Visual Supply Company"
       },
       {
         "rank": 69,
@@ -418,9 +418,9 @@
       },
       {
         "rank": 70,
-        "id": "1455009060",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom"
+        "id": "587823548",
+        "name": "1 Second Everyday: Video Diary",
+        "developer": "1 Second Everyday, P.B.C."
       },
       {
         "rank": 71,
@@ -430,87 +430,87 @@
       },
       {
         "rank": 72,
-        "id": "1335828771",
-        "name": "Canon Mini Print",
-        "developer": "Canon U.S.A., Inc."
-      },
-      {
-        "rank": 73,
         "id": "1595549611",
         "name": "Templify・AI Video & Reel Maker",
         "developer": "Templify Media, Inc."
       },
       {
-        "rank": 74,
-        "id": "1634361180",
-        "name": "Vids AI - Reels Video Editor",
-        "developer": "Viral Vision Ltd."
-      },
-      {
-        "rank": 75,
-        "id": "6447604690",
-        "name": "AI Photo Video Editor, Enhance",
-        "developer": "COOL SUMMER LIMITED"
-      },
-      {
-        "rank": 76,
-        "id": "561350520",
-        "name": "GoPro Quik",
-        "developer": "GoPro, Inc."
-      },
-      {
-        "rank": 77,
+        "rank": 73,
         "id": "6443709020",
         "name": "Retro — Photos with Friends",
         "developer": "Lone Palm Labs, Inc."
       },
       {
-        "rank": 78,
-        "id": "6763578186",
-        "name": "AI Trend Photo Editor & Maker",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
-      },
-      {
-        "rank": 79,
-        "id": "6451396274",
-        "name": "VideoGPT - AI Video Generator",
-        "developer": "ElevenThirteen LLC"
-      },
-      {
-        "rank": 80,
-        "id": "6761207600",
-        "name": "Framed - Take Aesthetic Photos",
-        "developer": "Aaron Langley"
-      },
-      {
-        "rank": 81,
+        "rank": 74,
         "id": "6744095828",
         "name": "Crsel: 2026 Recap Maker",
         "developer": "Crsel Sp. z o.o."
       },
       {
-        "rank": 82,
-        "id": "1637410190",
-        "name": "MixCam - Dual Video Recorder",
-        "developer": "Anh Nguyen Ba"
+        "rank": 75,
+        "id": "1335828771",
+        "name": "Canon Mini Print",
+        "developer": "Canon U.S.A., Inc."
       },
       {
-        "rank": 83,
+        "rank": 76,
+        "id": "6447604690",
+        "name": "AI Photo Video Editor, Enhance",
+        "developer": "COOL SUMMER LIMITED"
+      },
+      {
+        "rank": 77,
+        "id": "561350520",
+        "name": "GoPro Quik",
+        "developer": "GoPro, Inc."
+      },
+      {
+        "rank": 78,
+        "id": "1634361180",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd."
+      },
+      {
+        "rank": 79,
+        "id": "6763578186",
+        "name": "AI Trend Photo Editor & Maker",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
+      },
+      {
+        "rank": 80,
         "id": "1325756279",
         "name": "Prequel: Photo & Video Editor",
         "developer": "Prequel Inc."
       },
       {
+        "rank": 81,
+        "id": "1489090807",
+        "name": "Viidure",
+        "developer": "Shenzhen Xiaozhen Technology Co.,Ltd."
+      },
+      {
+        "rank": 82,
+        "id": "1488127870",
+        "name": "Celebs - Celebrity Look Alike",
+        "developer": "Sociaaal LLC"
+      },
+      {
+        "rank": 83,
+        "id": "6451396274",
+        "name": "VideoGPT - AI Video Generator",
+        "developer": "ElevenThirteen LLC"
+      },
+      {
         "rank": 84,
-        "id": "1589210147",
-        "name": "Citrus 1 Tap Photo Enhancer AI",
-        "developer": "Wemagine.ai LLP"
+        "id": "6761207600",
+        "name": "Framed - Take Aesthetic Photos",
+        "developer": "Aaron Langley"
       },
       {
         "rank": 85,
-        "id": "1459833443",
-        "name": "Alight Motion",
-        "developer": "BENDING SPOONS OPERATIONS SPA"
+        "id": "1589210147",
+        "name": "Citrus 1 Tap Photo Enhancer AI",
+        "developer": "Wemagine.ai LLP"
       },
       {
         "rank": 86,
@@ -520,21 +520,21 @@
       },
       {
         "rank": 87,
-        "id": "1489090807",
-        "name": "Viidure",
-        "developer": "Shenzhen Xiaozhen Technology Co.,Ltd."
+        "id": "1459833443",
+        "name": "Alight Motion",
+        "developer": "BENDING SPOONS OPERATIONS SPA"
       },
       {
         "rank": 88,
-        "id": "1478853024",
-        "name": "instax mini Link",
-        "developer": "FUJIFILM Corporation"
+        "id": "1637410190",
+        "name": "MixCam - Dual Video Recorder",
+        "developer": "Anh Nguyen Ba"
       },
       {
         "rank": 89,
-        "id": "1488127870",
-        "name": "Celebs - Celebrity Look Alike",
-        "developer": "Sociaaal LLC"
+        "id": "1478853024",
+        "name": "instax mini Link",
+        "developer": "FUJIFILM Corporation"
       },
       {
         "rank": 90,
@@ -544,21 +544,21 @@
       },
       {
         "rank": 91,
-        "id": "6479585500",
-        "name": "GoPhoto:AI Photo & Video Maker",
-        "developer": "AIX Studio"
-      },
-      {
-        "rank": 92,
         "id": "1479649251",
         "name": "DJI Fly",
         "developer": "DJI"
       },
       {
+        "rank": 92,
+        "id": "6479585500",
+        "name": "GoPhoto:AI Photo & Video Maker",
+        "developer": "AIX Studio"
+      },
+      {
         "rank": 93,
-        "id": "6740024098",
-        "name": "Pollo AI: AI Video & Image",
-        "developer": "COCOSOFT TECHNOLOGY PTE. LTD."
+        "id": "6737783441",
+        "name": "(Not Boring) Camera",
+        "developer": "Not Boring Software LLC"
       },
       {
         "rank": 94,
@@ -568,27 +568,27 @@
       },
       {
         "rank": 95,
-        "id": "6767802142",
-        "name": "PixVerse Lite",
-        "developer": "AIVORA PTE. LTD."
-      },
-      {
-        "rank": 96,
         "id": "6817411411",
         "name": "Higgsfield: AI Video and Image",
         "developer": "Higgsfield, Inc."
       },
       {
+        "rank": 96,
+        "id": "6767802142",
+        "name": "PixVerse Lite",
+        "developer": "AIVORA PTE. LTD."
+      },
+      {
         "rank": 97,
-        "id": "6737783441",
-        "name": "(Not Boring) Camera",
-        "developer": "Not Boring Software LLC"
+        "id": "6740024098",
+        "name": "Pollo AI: AI Video & Image",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD."
       },
       {
         "rank": 98,
-        "id": "1664064756",
-        "name": "instax UP! -Scan instax photos",
-        "developer": "FUJIFILM Corporation"
+        "id": "6795675325",
+        "name": "Sherlock Visual",
+        "developer": "ANKUSH GUPTA"
       },
       {
         "rank": 99,
@@ -598,9 +598,9 @@
       },
       {
         "rank": 100,
-        "id": "6743709514",
-        "name": "KICK - Go Live",
-        "developer": "Kick Streaming"
+        "id": "1664064756",
+        "name": "instax UP! -Scan instax photos",
+        "developer": "FUJIFILM Corporation"
       }
     ],
     "gb": [
@@ -714,9 +714,9 @@
       },
       {
         "rank": 19,
-        "id": "6478151677",
-        "name": "TikTok Studio",
-        "developer": "TikTok Ltd."
+        "id": "664425773",
+        "name": "Canon PRINT",
+        "developer": "Canon Inc."
       },
       {
         "rank": 20,
@@ -726,9 +726,9 @@
       },
       {
         "rank": 21,
-        "id": "664425773",
-        "name": "Canon PRINT",
-        "developer": "Canon Inc."
+        "id": "6478151677",
+        "name": "TikTok Studio",
+        "developer": "TikTok Ltd."
       },
       {
         "rank": 22,
@@ -738,27 +738,27 @@
       },
       {
         "rank": 23,
-        "id": "6505137007",
-        "name": "FreePrints Photo Art",
-        "developer": "PlanetArt"
-      },
-      {
-        "rank": 24,
         "id": "6745781406",
         "name": "ReelMe: AI Photo & Video",
         "developer": "TPC INVEST PTE.LTD"
       },
       {
-        "rank": 25,
-        "id": "1078758458",
-        "name": "FreePrints Photobooks",
+        "rank": 24,
+        "id": "6505137007",
+        "name": "FreePrints Photo Art",
         "developer": "PlanetArt"
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "1422471180",
         "name": "Dazz Cam - Vintage Camera",
         "developer": "DAZZ PTE. LTD."
+      },
+      {
+        "rank": 26,
+        "id": "1078758458",
+        "name": "FreePrints Photobooks",
+        "developer": "PlanetArt"
       },
       {
         "rank": 27,
@@ -768,15 +768,15 @@
       },
       {
         "rank": 28,
-        "id": "6446202561",
-        "name": "KICK - Live Streaming",
-        "developer": "Kick Streaming"
+        "id": "944097177",
+        "name": "Canon Camera Connect",
+        "developer": "Canon Inc."
       },
       {
         "rank": 29,
-        "id": "6449580241",
-        "name": "Blackmagic Camera",
-        "developer": "Blackmagic Design Inc"
+        "id": "6446202561",
+        "name": "KICK - Live Streaming",
+        "developer": "Kick Streaming"
       },
       {
         "rank": 30,
@@ -786,9 +786,9 @@
       },
       {
         "rank": 31,
-        "id": "944097177",
-        "name": "Canon Camera Connect",
-        "developer": "Canon Inc."
+        "id": "6449580241",
+        "name": "Blackmagic Camera",
+        "developer": "Blackmagic Design Inc"
       },
       {
         "rank": 32,
@@ -798,21 +798,21 @@
       },
       {
         "rank": 33,
-        "id": "6743162587",
-        "name": "ElevenLabs: AI Voice Generator",
-        "developer": "ElevenLabs, Inc."
-      },
-      {
-        "rank": 34,
         "id": "650377962",
         "name": "VLC media player",
         "developer": "VideoLAN"
       },
       {
-        "rank": 35,
+        "rank": 34,
         "id": "1573791613",
         "name": "Fontmaker - Font Keyboard App",
         "developer": "Sociaaal LLC"
+      },
+      {
+        "rank": 35,
+        "id": "6743162587",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc."
       },
       {
         "rank": 36,
@@ -822,21 +822,21 @@
       },
       {
         "rank": 37,
-        "id": "425194759",
-        "name": "Vimeo",
-        "developer": "Vimeo.com, Inc."
-      },
-      {
-        "rank": 38,
         "id": "6443517019",
         "name": "Reel Maker for Instagram・BEAT",
         "developer": "Onelight Apps CY Ltd"
       },
       {
+        "rank": 38,
+        "id": "1580668065",
+        "name": "ism: 90s Camera & Vintage",
+        "developer": "MWM"
+      },
+      {
         "rank": 39,
-        "id": "6466298983",
-        "name": "Retake AI: Face & Photo Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO"
+        "id": "425194759",
+        "name": "Vimeo",
+        "developer": "Vimeo.com, Inc."
       },
       {
         "rank": 40,
@@ -846,9 +846,9 @@
       },
       {
         "rank": 41,
-        "id": "1580668065",
-        "name": "ism: 90s Camera & Vintage",
-        "developer": "MWM"
+        "id": "6466298983",
+        "name": "Retake AI: Face & Photo Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO"
       },
       {
         "rank": 42,
@@ -864,33 +864,33 @@
       },
       {
         "rank": 44,
-        "id": "6763578186",
-        "name": "AI Trendy Photo Editor",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
-      },
-      {
-        "rank": 45,
-        "id": "998411110",
-        "name": "Airbrush: Face Photo Editor",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
-      },
-      {
-        "rank": 46,
-        "id": "1343581380",
-        "name": "VN: Photo & Video Editor",
-        "developer": "Ubiquiti Labs, LLC"
-      },
-      {
-        "rank": 47,
         "id": "1579215073",
         "name": "Blur Background Photo Effect",
         "developer": "Shiho Sadamizu"
       },
       {
-        "rank": 48,
+        "rank": 45,
         "id": "448639966",
         "name": "PicCollage Photo Collage Maker",
         "developer": "Cardinal Blue"
+      },
+      {
+        "rank": 46,
+        "id": "998411110",
+        "name": "Airbrush: Face Photo Editor",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
+      },
+      {
+        "rank": 47,
+        "id": "6763578186",
+        "name": "AI Trendy Photo Editor",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
+      },
+      {
+        "rank": 48,
+        "id": "1343581380",
+        "name": "VN: Photo & Video Editor",
+        "developer": "Ubiquiti Labs, LLC"
       },
       {
         "rank": 49,
@@ -912,195 +912,195 @@
       },
       {
         "rank": 52,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 53,
-        "id": "1518008441",
-        "name": "Medal - Game Clipping",
-        "developer": "Medal B.V."
-      },
-      {
-        "rank": 54,
-        "id": "1454762989",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD"
-      },
-      {
-        "rank": 55,
         "id": "6744095828",
         "name": "Crsel: 2026 Recap Maker",
         "developer": "Crsel Sp. z o.o."
       },
       {
-        "rank": 56,
-        "id": "1594288016",
-        "name": "Wink: Video Enhancer & Editor",
-        "developer": "Meitu Technology Co., Ltd."
+        "rank": 53,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
       },
       {
-        "rank": 57,
-        "id": "1325756279",
-        "name": "Prequel: Photo & Video Filters",
-        "developer": "Prequel Inc."
+        "rank": 54,
+        "id": "1518008441",
+        "name": "Medal - Game Clipping",
+        "developer": "Medal B.V."
       },
       {
-        "rank": 58,
+        "rank": 55,
         "id": "1087803190",
         "name": "Hik-Connect - for End user",
         "developer": "Hangzhou Hikvision Digital Technology Co., Ltd."
       },
       {
-        "rank": 59,
-        "id": "1455009060",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom"
+        "rank": 56,
+        "id": "1325756279",
+        "name": "Prequel: Photo & Video Filters",
+        "developer": "Prequel Inc."
       },
       {
-        "rank": 60,
-        "id": "587823548",
-        "name": "1 Second Everyday: Video Diary",
-        "developer": "1 Second Everyday, P.B.C."
-      },
-      {
-        "rank": 61,
-        "id": "6618119931",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD."
-      },
-      {
-        "rank": 62,
+        "rank": 57,
         "id": "785638228",
         "name": "Layout Photo Collage - Mixgram",
         "developer": "Lyam Apps"
       },
       {
-        "rank": 63,
-        "id": "6447604690",
-        "name": "AI Photo Video Editor, Enhance",
-        "developer": "COOL SUMMER LIMITED"
+        "rank": 58,
+        "id": "1594288016",
+        "name": "Wink: Video Enhancer & Editor",
+        "developer": "Meitu Technology Co., Ltd."
       },
       {
-        "rank": 64,
+        "rank": 59,
+        "id": "1454762989",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD"
+      },
+      {
+        "rank": 60,
+        "id": "1455009060",
+        "name": "Photoroom: AI Photo & Video",
+        "developer": "Photoroom"
+      },
+      {
+        "rank": 61,
         "id": "1438779037",
         "name": "Skylight App",
         "developer": "Skylight Frame"
       },
       {
-        "rank": 65,
-        "id": "1606800134",
-        "name": "Mult.dev Map Animations",
-        "developer": "Sergey Nikitin"
+        "rank": 62,
+        "id": "6618119931",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD."
       },
       {
-        "rank": 66,
-        "id": "1665024375",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml"
-      },
-      {
-        "rank": 67,
+        "rank": 63,
         "id": "6443709020",
         "name": "Retro — Photos with Friends",
         "developer": "Lone Palm Labs, Inc."
       },
       {
-        "rank": 68,
+        "rank": 64,
+        "id": "6447604690",
+        "name": "AI Photo Video Editor, Enhance",
+        "developer": "COOL SUMMER LIMITED"
+      },
+      {
+        "rank": 65,
+        "id": "587823548",
+        "name": "1 Second Everyday: Video Diary",
+        "developer": "1 Second Everyday, P.B.C."
+      },
+      {
+        "rank": 66,
+        "id": "1606800134",
+        "name": "Mult.dev Map Animations",
+        "developer": "Sergey Nikitin"
+      },
+      {
+        "rank": 67,
         "id": "936799728",
         "name": "Popsa | Print Your Photos",
         "developer": "Popsa"
       },
       {
-        "rank": 69,
-        "id": "6778246890",
-        "name": "Travel Map Animation : MapAnim",
-        "developer": "Shenzhen Tapyin Technology Co., Ltd"
+        "rank": 68,
+        "id": "1665024375",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml"
       },
       {
-        "rank": 70,
+        "rank": 69,
         "id": "530957474",
         "name": "Collage Maker - LiveCollage",
         "developer": "VIDEO EDITOR PTE. LTD."
       },
       {
-        "rank": 71,
-        "id": "1377395757",
-        "name": "FreePrints Photo Tiles",
-        "developer": "PlanetArt"
-      },
-      {
-        "rank": 72,
+        "rank": 70,
         "id": "1491299654",
         "name": "Insta360",
         "developer": "Insta360"
       },
       {
+        "rank": 71,
+        "id": "6778246890",
+        "name": "Travel Map Animation : MapAnim",
+        "developer": "Shenzhen Tapyin Technology Co., Ltd"
+      },
+      {
+        "rank": 72,
+        "id": "666575203",
+        "name": "GRIDS: Layout for Instagram",
+        "developer": "WONDER"
+      },
+      {
         "rank": 73,
-        "id": "6851307022",
-        "name": "Ome: TVideo Replies",
-        "developer": "CADFAN PYM"
+        "id": "1377395757",
+        "name": "FreePrints Photo Tiles",
+        "developer": "PlanetArt"
       },
       {
         "rank": 74,
-        "id": "561350520",
-        "name": "GoPro Quik",
-        "developer": "GoPro, Inc."
-      },
-      {
-        "rank": 75,
         "id": "6737835950",
         "name": "Drma: AI Short Drama Maker",
         "developer": "Video AI Generator"
       },
       {
+        "rank": 75,
+        "id": "561350520",
+        "name": "GoPro Quik",
+        "developer": "GoPro, Inc."
+      },
+      {
         "rank": 76,
+        "id": "6851307022",
+        "name": "Ome: TVideo Replies",
+        "developer": "CADFAN PYM"
+      },
+      {
+        "rank": 77,
         "id": "509987785",
         "name": "Collage Maker Grid Pic Jointer",
         "developer": "Mosaic S.r.l."
       },
       {
-        "rank": 77,
-        "id": "1359161090",
-        "name": "Journi Print | Photobooks",
-        "developer": "Journi GmbH"
-      },
-      {
         "rank": 78,
-        "id": "330035194",
-        "name": "Snapfish: Prints & Photo Books",
-        "developer": "Snapfish"
-      },
-      {
-        "rank": 79,
-        "id": "964220645",
-        "name": "Blur Photo Editor & Mosaic",
-        "developer": "GIGABUBBLE INC."
-      },
-      {
-        "rank": 80,
         "id": "6836153206",
         "name": "Downloader by aftvnews & Iptv",
         "developer": "Saad Ouahbi"
       },
       {
-        "rank": 81,
-        "id": "1598997500",
-        "name": "Video Lite",
-        "developer": "Video Lite, Inc."
+        "rank": 79,
+        "id": "330035194",
+        "name": "Snapfish: Prints & Photo Books",
+        "developer": "Snapfish"
       },
       {
-        "rank": 82,
+        "rank": 80,
         "id": "1478853024",
         "name": "instax mini Link",
         "developer": "FUJIFILM Corporation"
       },
       {
+        "rank": 81,
+        "id": "1359161090",
+        "name": "Journi Print | Photobooks",
+        "developer": "Journi GmbH"
+      },
+      {
+        "rank": 82,
+        "id": "964220645",
+        "name": "Blur Photo Editor & Mosaic",
+        "developer": "GIGABUBBLE INC."
+      },
+      {
         "rank": 83,
-        "id": "666575203",
-        "name": "GRIDS: Layout for Instagram",
-        "developer": "WONDER"
+        "id": "1488127870",
+        "name": "Celebs - Celebrity Look Alike",
+        "developer": "Sociaaal LLC"
       },
       {
         "rank": 84,
@@ -1116,9 +1116,9 @@
       },
       {
         "rank": 86,
-        "id": "1488127870",
-        "name": "Celebs - Celebrity Look Alike",
-        "developer": "Sociaaal LLC"
+        "id": "1598997500",
+        "name": "Video Lite",
+        "developer": "Video Lite, Inc."
       },
       {
         "rank": 87,
@@ -1134,15 +1134,15 @@
       },
       {
         "rank": 89,
-        "id": "1589210147",
-        "name": "Citrus 1 Tap Photo Enhancer AI",
-        "developer": "Wemagine.ai LLP"
+        "id": "6444677940",
+        "name": "Layout for Instagram: Collage",
+        "developer": "Shamble, Inc."
       },
       {
         "rank": 90,
-        "id": "1180884341",
-        "name": "FaceApp: Perfect Face Editor",
-        "developer": "FaceApp Technology Limited"
+        "id": "1589210147",
+        "name": "Citrus 1 Tap Photo Enhancer AI",
+        "developer": "Wemagine.ai LLP"
       },
       {
         "rank": 91,
@@ -1152,27 +1152,27 @@
       },
       {
         "rank": 92,
-        "id": "6742757464",
-        "name": "Adobe Premiere: Video Editor",
-        "developer": "Adobe Inc."
-      },
-      {
-        "rank": 93,
         "id": "416048305",
         "name": "Meitu: AI Photo & Video Editor",
         "developer": "Meitu Technology Co., Ltd."
       },
       {
+        "rank": 93,
+        "id": "6742757464",
+        "name": "Adobe Premiere: Video Editor",
+        "developer": "Adobe Inc."
+      },
+      {
         "rank": 94,
-        "id": "1634361180",
-        "name": "Vids AI - Reels Video Editor",
-        "developer": "Viral Vision Ltd."
+        "id": "1180884341",
+        "name": "FaceApp: Perfect Face Editor",
+        "developer": "FaceApp Technology Limited"
       },
       {
         "rank": 95,
-        "id": "6444677940",
-        "name": "Layout for Instagram: Collage",
-        "developer": "Shamble, Inc."
+        "id": "1349015402",
+        "name": "SELPHY Photo Layout",
+        "developer": "Canon Inc."
       },
       {
         "rank": 96,
@@ -1194,15 +1194,15 @@
       },
       {
         "rank": 99,
-        "id": "6761900978",
-        "name": "All Video Saver & Player",
-        "developer": "Dabhade Jagannath"
+        "id": "574408353",
+        "name": "Photobox: Photo Books & Prints",
+        "developer": "Photobox"
       },
       {
         "rank": 100,
-        "id": "1349015402",
-        "name": "SELPHY Photo Layout",
-        "developer": "Canon Inc."
+        "id": "1634361180",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd."
       }
     ],
     "de": [
@@ -1256,15 +1256,15 @@
       },
       {
         "rank": 9,
-        "id": "6745820631",
-        "name": "Shots: KI Foto & Video Maker",
-        "developer": "DeePix AI"
-      },
-      {
-        "rank": 10,
         "id": "1179744119",
         "name": "Frameo",
         "developer": "Frameo A/S"
+      },
+      {
+        "rank": 10,
+        "id": "6745820631",
+        "name": "Shots: KI Foto & Video Maker",
+        "developer": "DeePix AI"
       },
       {
         "rank": 11,
@@ -1280,21 +1280,21 @@
       },
       {
         "rank": 13,
+        "id": "6745781406",
+        "name": "ReelMe: KI-Foto & Video",
+        "developer": "TPC INVEST PTE.LTD"
+      },
+      {
+        "rank": 14,
         "id": "460177396",
         "name": "Twitch: Live-Streaming",
         "developer": "Twitch Interactive, Inc."
       },
       {
-        "rank": 14,
+        "rank": 15,
         "id": "6443709020",
         "name": "Retro — Fotos mit Freunden",
         "developer": "Lone Palm Labs, Inc."
-      },
-      {
-        "rank": 15,
-        "id": "6745781406",
-        "name": "ReelMe: KI-Foto & Video",
-        "developer": "TPC INVEST PTE.LTD"
       },
       {
         "rank": 16,
@@ -1310,21 +1310,21 @@
       },
       {
         "rank": 18,
+        "id": "1477796092",
+        "name": "Epson Smart Panel",
+        "developer": "Seiko Epson Corporation"
+      },
+      {
+        "rank": 19,
         "id": "888530356",
         "name": "YouTube Studio",
         "developer": "Google"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "id": "6851307022",
         "name": "Ome: TVideo Replies",
         "developer": "CADFAN PYM"
-      },
-      {
-        "rank": 20,
-        "id": "1477796092",
-        "name": "Epson Smart Panel",
-        "developer": "Seiko Epson Corporation"
       },
       {
         "rank": 21,
@@ -1334,15 +1334,15 @@
       },
       {
         "rank": 22,
-        "id": "1173960435",
-        "name": "dm Foto",
-        "developer": "dm-drogerie markt GmbH + Co. KG"
-      },
-      {
-        "rank": 23,
         "id": "587366035",
         "name": "Picsart: KI Bilder bearbeiten",
         "developer": "PicsArt, Inc."
+      },
+      {
+        "rank": 23,
+        "id": "1173960435",
+        "name": "dm Foto",
+        "developer": "dm-drogerie markt GmbH + Co. KG"
       },
       {
         "rank": 24,
@@ -1352,33 +1352,33 @@
       },
       {
         "rank": 25,
-        "id": "650377962",
-        "name": "VLC media player",
-        "developer": "VideoLAN"
-      },
-      {
-        "rank": 26,
         "id": "6743162587",
         "name": "ElevenLabs: AI Voice Generator",
         "developer": "ElevenLabs, Inc."
       },
       {
+        "rank": 26,
+        "id": "621574163",
+        "name": "Amazon Photos: Foto und Video",
+        "developer": "AMZN Mobile LLC"
+      },
+      {
         "rank": 27,
-        "id": "6478151677",
-        "name": "TikTok Studio",
-        "developer": "TikTok Ltd."
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
       },
       {
         "rank": 28,
-        "id": "1644042837",
-        "name": "Hypic - Photo Editor & AI Art",
-        "developer": "Bytedance Pte. Ltd"
-      },
-      {
-        "rank": 29,
         "id": "439438619",
         "name": "Snapseed: Fotoeditor & Kamera",
         "developer": "Google"
+      },
+      {
+        "rank": 29,
+        "id": "6478151677",
+        "name": "TikTok Studio",
+        "developer": "TikTok Ltd."
       },
       {
         "rank": 30,
@@ -1388,15 +1388,15 @@
       },
       {
         "rank": 31,
-        "id": "621574163",
-        "name": "Amazon Photos: Foto und Video",
-        "developer": "AMZN Mobile LLC"
+        "id": "1644042837",
+        "name": "Hypic - Photo Editor & AI Art",
+        "developer": "Bytedance Pte. Ltd"
       },
       {
         "rank": 32,
-        "id": "1359161090",
-        "name": "Journi Print: Fotobuch",
-        "developer": "Journi GmbH"
+        "id": "997362197",
+        "name": "InShot - Video Editor",
+        "developer": "SHANTANU PTE. LTD."
       },
       {
         "rank": 33,
@@ -1406,21 +1406,21 @@
       },
       {
         "rank": 34,
-        "id": "997362197",
-        "name": "InShot - Video Editor",
-        "developer": "SHANTANU PTE. LTD."
+        "id": "1359161090",
+        "name": "Journi Print: Fotobuch",
+        "developer": "Journi GmbH"
       },
       {
         "rank": 35,
-        "id": "6832130909",
-        "name": "iPhotale Cam – Beyond Limits",
-        "developer": "NIKOLAOS KRYONOGLOU"
-      },
-      {
-        "rank": 36,
         "id": "964220645",
         "name": "Mosaik&Gesicht verpixeln/blur",
         "developer": "GIGABUBBLE INC."
+      },
+      {
+        "rank": 36,
+        "id": "6832130909",
+        "name": "iPhotale Cam – Beyond Limits",
+        "developer": "NIKOLAOS KRYONOGLOU"
       },
       {
         "rank": 37,
@@ -1436,111 +1436,111 @@
       },
       {
         "rank": 39,
-        "id": "1665024375",
-        "name": "Runway: KI Video Generator",
-        "developer": "runwayml"
-      },
-      {
-        "rank": 40,
         "id": "448639966",
         "name": "PicCollage: Bilder Bearbeiten",
         "developer": "Cardinal Blue"
       },
       {
-        "rank": 41,
-        "id": "1598997500",
-        "name": "Video Lite",
-        "developer": "Video Lite, Inc."
-      },
-      {
-        "rank": 42,
+        "rank": 40,
         "id": "6739276631",
         "name": "AI Catch: KI Video Generator",
         "developer": "Prominent Fortune PTE. LTD"
       },
       {
-        "rank": 43,
-        "id": "6449580241",
-        "name": "Blackmagic Camera",
-        "developer": "Blackmagic Design Inc"
-      },
-      {
-        "rank": 44,
-        "id": "6740024098",
-        "name": "Pollo AI: KI-Video & KI-Bilder",
-        "developer": "COCOSOFT TECHNOLOGY PTE. LTD."
-      },
-      {
-        "rank": 45,
-        "id": "1343581380",
-        "name": "VN: Foto- & Video-Editor",
-        "developer": "Ubiquiti Labs, LLC"
-      },
-      {
-        "rank": 46,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 47,
-        "id": "6737849385",
-        "name": "dm Passbild App",
-        "developer": "dm-drogerie markt GmbH + Co. KG"
-      },
-      {
-        "rank": 48,
-        "id": "6778246890",
-        "name": "3D Reisekarte: MapAnim",
-        "developer": "Shenzhen Tapyin Technology Co., Ltd"
-      },
-      {
-        "rank": 49,
-        "id": "1422471180",
-        "name": "Dazz - Filter Kamera App",
-        "developer": "DAZZ PTE. LTD."
-      },
-      {
-        "rank": 50,
-        "id": "941118801",
-        "name": "Rossmann Fotowelt",
-        "developer": "Dirk Rossmann GmbH - Drogerie"
-      },
-      {
-        "rank": 51,
-        "id": "1454762989",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD"
-      },
-      {
-        "rank": 52,
+        "rank": 41,
         "id": "6443517019",
         "name": "Reels für Instagram Erstellen",
         "developer": "Onelight Apps CY Ltd"
       },
       {
-        "rank": 53,
+        "rank": 42,
+        "id": "1598997500",
+        "name": "Video Lite",
+        "developer": "Video Lite, Inc."
+      },
+      {
+        "rank": 43,
+        "id": "1665024375",
+        "name": "Runway: KI Video Generator",
+        "developer": "runwayml"
+      },
+      {
+        "rank": 44,
+        "id": "1343581380",
+        "name": "VN: Foto- & Video-Editor",
+        "developer": "Ubiquiti Labs, LLC"
+      },
+      {
+        "rank": 45,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
+      },
+      {
+        "rank": 46,
+        "id": "6449580241",
+        "name": "Blackmagic Camera",
+        "developer": "Blackmagic Design Inc"
+      },
+      {
+        "rank": 47,
+        "id": "1422471180",
+        "name": "Dazz - Filter Kamera App",
+        "developer": "DAZZ PTE. LTD."
+      },
+      {
+        "rank": 48,
+        "id": "6740024098",
+        "name": "Pollo AI: KI-Video & KI-Bilder",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD."
+      },
+      {
+        "rank": 49,
         "id": "1349015402",
         "name": "SELPHY Photo Layout",
         "developer": "Canon Inc."
       },
       {
-        "rank": 54,
+        "rank": 50,
+        "id": "6737849385",
+        "name": "dm Passbild App",
+        "developer": "dm-drogerie markt GmbH + Co. KG"
+      },
+      {
+        "rank": 51,
         "id": "530957474",
         "name": "Collage Maker - LiveCollage AI",
         "developer": "VIDEO EDITOR PTE. LTD."
       },
       {
+        "rank": 52,
+        "id": "6778246890",
+        "name": "3D Reisekarte: MapAnim",
+        "developer": "Shenzhen Tapyin Technology Co., Ltd"
+      },
+      {
+        "rank": 53,
+        "id": "941118801",
+        "name": "Rossmann Fotowelt",
+        "developer": "Dirk Rossmann GmbH - Drogerie"
+      },
+      {
+        "rank": 54,
+        "id": "1454762989",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD"
+      },
+      {
         "rank": 55,
-        "id": "6751760948",
-        "name": "Atlas Photo – Photo Companion",
-        "developer": "Ensemble Technologies Incorporated"
+        "id": "6744095828",
+        "name": "Crsel: 2026 Recap Foto Collage",
+        "developer": "Crsel Sp. z o.o."
       },
       {
         "rank": 56,
-        "id": "1319898516",
-        "name": "Pixum - Fotobuch erstellen",
-        "developer": "Pixum"
+        "id": "944097177",
+        "name": "Canon Camera Connect",
+        "developer": "Canon Inc."
       },
       {
         "rank": 57,
@@ -1550,39 +1550,39 @@
       },
       {
         "rank": 58,
-        "id": "6744095828",
-        "name": "Crsel: 2026 Recap Foto Collage",
-        "developer": "Crsel Sp. z o.o."
+        "id": "6751760948",
+        "name": "Atlas Photo – Photo Companion",
+        "developer": "Ensemble Technologies Incorporated"
       },
       {
         "rank": 59,
-        "id": "944097177",
-        "name": "Canon Camera Connect",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 60,
         "id": "1589210147",
         "name": "Citrus 1 Tap Photo Enhancer AI",
         "developer": "Wemagine.ai LLP"
       },
       {
+        "rank": 60,
+        "id": "1319898516",
+        "name": "Pixum - Fotobuch erstellen",
+        "developer": "Pixum"
+      },
+      {
         "rank": 61,
-        "id": "6466298983",
-        "name": "Retake AI: Foto & Gesicht",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO"
-      },
-      {
-        "rank": 62,
-        "id": "1019382747",
-        "name": "Filmora: KI Video Bearbeiten",
-        "developer": "Shenzhen Wondershare Software Co., Ltd"
-      },
-      {
-        "rank": 63,
         "id": "1491299654",
         "name": "Insta360",
         "developer": "Insta360"
+      },
+      {
+        "rank": 62,
+        "id": "326876192",
+        "name": "Epson iPrint",
+        "developer": "Seiko Epson Corporation"
+      },
+      {
+        "rank": 63,
+        "id": "1019382747",
+        "name": "Filmora: KI Video Bearbeiten",
+        "developer": "Shenzhen Wondershare Software Co., Ltd"
       },
       {
         "rank": 64,
@@ -1598,51 +1598,51 @@
       },
       {
         "rank": 66,
-        "id": "326876192",
-        "name": "Epson iPrint",
-        "developer": "Seiko Epson Corporation"
-      },
-      {
-        "rank": 67,
         "id": "1149994032",
         "name": "Facetune: KI Foto Video Editor",
         "developer": "Lightricks Ltd."
       },
       {
+        "rank": 67,
+        "id": "6466298983",
+        "name": "Retake AI: Foto & Gesicht",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO"
+      },
+      {
         "rank": 68,
-        "id": "1455009060",
-        "name": "Photoroom: KI-Foto & Video",
-        "developer": "Photoroom"
-      },
-      {
-        "rank": 69,
-        "id": "587823548",
-        "name": "1 Second Everyday: Tagebuch",
-        "developer": "1 Second Everyday, P.B.C."
-      },
-      {
-        "rank": 70,
-        "id": "425194759",
-        "name": "Vimeo",
-        "developer": "Vimeo.com, Inc."
-      },
-      {
-        "rank": 71,
         "id": "1580668065",
         "name": "ism: Retro Kamera & Vintage",
         "developer": "MWM"
       },
       {
-        "rank": 72,
+        "rank": 69,
         "id": "1579215073",
         "name": "Mosaik+ Unschärfe Foto",
         "developer": "Shiho Sadamizu"
       },
       {
+        "rank": 70,
+        "id": "1455009060",
+        "name": "Photoroom: KI-Foto & Video",
+        "developer": "Photoroom"
+      },
+      {
+        "rank": 71,
+        "id": "425194759",
+        "name": "Vimeo",
+        "developer": "Vimeo.com, Inc."
+      },
+      {
+        "rank": 72,
+        "id": "587823548",
+        "name": "1 Second Everyday: Tagebuch",
+        "developer": "1 Second Everyday, P.B.C."
+      },
+      {
         "rank": 73,
-        "id": "1532482376",
-        "name": "Polycam 3D-Scans & Grundrisse",
-        "developer": "Polycam Inc."
+        "id": "6829730842",
+        "name": "Attimo: Pro Camera",
+        "developer": "Rosario Mendicino"
       },
       {
         "rank": 74,
@@ -1652,27 +1652,27 @@
       },
       {
         "rank": 75,
-        "id": "6829730842",
-        "name": "Attimo: Pro Camera",
-        "developer": "Rosario Mendicino"
-      },
-      {
-        "rank": 76,
         "id": "1518008441",
         "name": "Medal - Game Clipping",
         "developer": "Medal B.V."
       },
       {
-        "rank": 77,
-        "id": "1595549611",
-        "name": "Templify・Ki Video Erstellen",
-        "developer": "Templify Media, Inc."
-      },
-      {
-        "rank": 78,
+        "rank": 76,
         "id": "561350520",
         "name": "GoPro Quik",
         "developer": "GoPro, Inc."
+      },
+      {
+        "rank": 77,
+        "id": "1532482376",
+        "name": "Polycam 3D-Scans & Grundrisse",
+        "developer": "Polycam Inc."
+      },
+      {
+        "rank": 78,
+        "id": "1595549611",
+        "name": "Templify・Ki Video Erstellen",
+        "developer": "Templify Media, Inc."
       },
       {
         "rank": 79,
@@ -1688,93 +1688,93 @@
       },
       {
         "rank": 81,
-        "id": "1634361180",
-        "name": "Vids AI - Reels Video Editor",
-        "developer": "Viral Vision Ltd."
-      },
-      {
-        "rank": 82,
         "id": "6711356409",
         "name": "HeyGen: AI Video Generator",
         "developer": "HeyGen Technology Inc"
       },
       {
-        "rank": 83,
+        "rank": 82,
         "id": "6742757464",
         "name": "Video-Editor Adobe Premiere",
         "developer": "Adobe Inc."
       },
       {
-        "rank": 84,
-        "id": "1500544448",
-        "name": "Passfoto - PhotoAiD",
-        "developer": "Photo Aid"
-      },
-      {
-        "rank": 85,
-        "id": "6756606000",
-        "name": "Miu Ai - KI Bild Generator",
-        "developer": "REZNOLD SYSTEMS LIMITED"
-      },
-      {
-        "rank": 86,
-        "id": "6477182657",
-        "name": "Leica LUX - Manual Pro Camera",
-        "developer": "Leica Camera AG"
-      },
-      {
-        "rank": 87,
-        "id": "1606800134",
-        "name": "Mult.dev Map Animations",
-        "developer": "Sergey Nikitin"
-      },
-      {
-        "rank": 88,
+        "rank": 83,
         "id": "6799978162",
         "name": "Empose: Aesthetic Poses",
         "developer": "Hakan Bayindir"
       },
       {
-        "rank": 89,
-        "id": "990062908",
-        "name": "Aura Frames",
-        "developer": "Aura Home, Inc."
+        "rank": 84,
+        "id": "1634361180",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd."
       },
       {
-        "rank": 90,
-        "id": "1555650275",
-        "name": "KODAK Photo Printer",
-        "developer": "Prinics Co., Ltd"
+        "rank": 85,
+        "id": "1500544448",
+        "name": "Passfoto - PhotoAiD",
+        "developer": "Photo Aid"
       },
       {
-        "rank": 91,
+        "rank": 86,
+        "id": "1606800134",
+        "name": "Mult.dev Map Animations",
+        "developer": "Sergey Nikitin"
+      },
+      {
+        "rank": 87,
         "id": "6785147120",
         "name": "Nola: Foto Collage erstellen",
         "developer": "Bigrowth Ltd."
       },
       {
-        "rank": 92,
+        "rank": 88,
         "id": "1664064756",
         "name": "instax UP! -Scan instax photos",
         "developer": "FUJIFILM Corporation"
       },
       {
-        "rank": 93,
-        "id": "1541433223",
-        "name": "Scaniverse - 3D Scanner",
-        "developer": "Niantic Spatial, Inc."
+        "rank": 89,
+        "id": "1555650275",
+        "name": "KODAK Photo Printer",
+        "developer": "Prinics Co., Ltd"
       },
       {
-        "rank": 94,
+        "rank": 90,
         "id": "6618119931",
         "name": "FaceAlly: AI Baby & Age Editor",
         "developer": "Chengdu Dance Elephant Technology Co., LTD."
       },
       {
-        "rank": 95,
+        "rank": 91,
+        "id": "6756606000",
+        "name": "Miu Ai - KI Bild Generator",
+        "developer": "REZNOLD SYSTEMS LIMITED"
+      },
+      {
+        "rank": 92,
+        "id": "990062908",
+        "name": "Aura Frames",
+        "developer": "Aura Home, Inc."
+      },
+      {
+        "rank": 93,
         "id": "416048305",
         "name": "Meitu: Photo & Video Editor",
         "developer": "Meitu Technology Co., Ltd."
+      },
+      {
+        "rank": 94,
+        "id": "6477182657",
+        "name": "Leica LUX - Manual Pro Camera",
+        "developer": "Leica Camera AG"
+      },
+      {
+        "rank": 95,
+        "id": "6479585500",
+        "name": "GoPhoto: KI Foto & Video Maker",
+        "developer": "AIX Studio"
       },
       {
         "rank": 96,
@@ -1784,9 +1784,9 @@
       },
       {
         "rank": 97,
-        "id": "998411110",
-        "name": "Airbrush - Fotobearbeitung",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
+        "id": "1541433223",
+        "name": "Scaniverse - 3D Scanner",
+        "developer": "Niantic Spatial, Inc."
       },
       {
         "rank": 98,
@@ -1796,15 +1796,15 @@
       },
       {
         "rank": 99,
-        "id": "6779983641",
-        "name": "Photogenik: Pose & Photo Coach",
-        "developer": "Photogenik Inc."
+        "id": "998411110",
+        "name": "Airbrush - Fotobearbeitung",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
       },
       {
         "rank": 100,
-        "id": "1484764501",
-        "name": "Synology Photos",
-        "developer": "Synology Inc."
+        "id": "886947564",
+        "name": "EZVIZ",
+        "developer": "EZVIZ Inc."
       }
     ],
     "fr": [
@@ -1822,21 +1822,21 @@
       },
       {
         "rank": 3,
+        "id": "6443709020",
+        "name": "Retro — Photos entre amis",
+        "developer": "Lone Palm Labs, Inc."
+      },
+      {
+        "rank": 4,
         "id": "389801252",
         "name": "Instagram",
         "developer": "Instagram, Inc."
       },
       {
-        "rank": 4,
+        "rank": 5,
         "id": "447188370",
         "name": "Snapchat : chats entre ami·e·s",
         "developer": "Snap, Inc."
-      },
-      {
-        "rank": 5,
-        "id": "6443709020",
-        "name": "Retro — Photos entre amis",
-        "developer": "Lone Palm Labs, Inc."
       },
       {
         "rank": 6,
@@ -1846,33 +1846,33 @@
       },
       {
         "rank": 7,
-        "id": "962194608",
-        "name": "Google Photos",
-        "developer": "Google"
-      },
-      {
-        "rank": 8,
         "id": "897446215",
         "name": "Canva: Montage Photo Vidéo, IA",
         "developer": "Canva"
       },
       {
-        "rank": 9,
-        "id": "6749303003",
-        "name": "WayShot:Aesthetic Photo Editor",
-        "developer": "Romangic Lab LLC"
+        "rank": 8,
+        "id": "962194608",
+        "name": "Google Photos",
+        "developer": "Google"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "id": "1289057196",
         "name": "SCRL: Photo Collage Maker",
         "developer": "SCRL AB"
       },
       {
-        "rank": 11,
+        "rank": 10,
         "id": "1579215073",
         "name": "Flou Photo & Mosaïque Effect",
         "developer": "Shiho Sadamizu"
+      },
+      {
+        "rank": 11,
+        "id": "6749303003",
+        "name": "WayShot:Aesthetic Photo Editor",
+        "developer": "Romangic Lab LLC"
       },
       {
         "rank": 12,
@@ -1942,15 +1942,15 @@
       },
       {
         "rank": 23,
-        "id": "1598997500",
-        "name": "Video Lite",
-        "developer": "Video Lite, Inc."
-      },
-      {
-        "rank": 24,
         "id": "6763578186",
         "name": "Éditeur Photo IA Tendance",
         "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
+      },
+      {
+        "rank": 24,
+        "id": "1598997500",
+        "name": "Video Lite",
+        "developer": "Video Lite, Inc."
       },
       {
         "rank": 25,
@@ -1960,27 +1960,27 @@
       },
       {
         "rank": 26,
-        "id": "6446202561",
-        "name": "Kick - Streaming en direct",
-        "developer": "Kick Streaming"
-      },
-      {
-        "rank": 27,
-        "id": "6449580241",
-        "name": "Blackmagic Camera",
-        "developer": "Blackmagic Design Inc"
-      },
-      {
-        "rank": 28,
         "id": "886947564",
         "name": "EZVIZ",
         "developer": "EZVIZ Inc."
       },
       {
-        "rank": 29,
+        "rank": 27,
         "id": "6851307022",
         "name": "Ome: TVideo Replies",
         "developer": "CADFAN PYM"
+      },
+      {
+        "rank": 28,
+        "id": "1349015402",
+        "name": "SELPHY Photo Layout",
+        "developer": "Canon Inc."
+      },
+      {
+        "rank": 29,
+        "id": "6449580241",
+        "name": "Blackmagic Camera",
+        "developer": "Blackmagic Design Inc"
       },
       {
         "rank": 30,
@@ -1990,9 +1990,9 @@
       },
       {
         "rank": 31,
-        "id": "1349015402",
-        "name": "SELPHY Photo Layout",
-        "developer": "Canon Inc."
+        "id": "6446202561",
+        "name": "Kick - Streaming en direct",
+        "developer": "Kick Streaming"
       },
       {
         "rank": 32,
@@ -2002,15 +2002,15 @@
       },
       {
         "rank": 33,
-        "id": "1359161090",
-        "name": "Journi Print",
-        "developer": "Journi GmbH"
-      },
-      {
-        "rank": 34,
         "id": "878783582",
         "name": "Lightroom : photo & vidéo",
         "developer": "Adobe Inc."
+      },
+      {
+        "rank": 34,
+        "id": "1359161090",
+        "name": "Journi Print",
+        "developer": "Journi GmbH"
       },
       {
         "rank": 35,
@@ -2032,63 +2032,63 @@
       },
       {
         "rank": 38,
-        "id": "6751760948",
-        "name": "Atlas Photo – Photo Companion",
-        "developer": "Ensemble Technologies Incorporated"
-      },
-      {
-        "rank": 39,
-        "id": "1149994032",
-        "name": "Facetune: Éditeur Photo/Vidéo",
-        "developer": "Lightricks Ltd."
-      },
-      {
-        "rank": 40,
-        "id": "6740024098",
-        "name": "Pollo AI : Vidéo et image IA",
-        "developer": "COCOSOFT TECHNOLOGY PTE. LTD."
-      },
-      {
-        "rank": 41,
-        "id": "1638320348",
-        "name": "Muse : Montage Reels & Videos",
-        "developer": "Bigrowth"
-      },
-      {
-        "rank": 42,
         "id": "583713833",
         "name": "CEWE - Livre Photo et plus",
         "developer": "CEWE Stiftung & Co. KGaA"
       },
       {
-        "rank": 43,
-        "id": "621574163",
-        "name": "Amazon Photos: Photo et vidéo",
-        "developer": "AMZN Mobile LLC"
+        "rank": 39,
+        "id": "6618119931",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD."
       },
       {
-        "rank": 44,
+        "rank": 40,
+        "id": "6751760948",
+        "name": "Atlas Photo – Photo Companion",
+        "developer": "Ensemble Technologies Incorporated"
+      },
+      {
+        "rank": 41,
         "id": "6745781406",
         "name": "ReelMe: Photo et vidéo IA",
         "developer": "TPC INVEST PTE.LTD"
       },
       {
+        "rank": 42,
+        "id": "1149994032",
+        "name": "Facetune: Éditeur Photo/Vidéo",
+        "developer": "Lightricks Ltd."
+      },
+      {
+        "rank": 43,
+        "id": "1638320348",
+        "name": "Muse : Montage Reels & Videos",
+        "developer": "Bigrowth"
+      },
+      {
+        "rank": 44,
+        "id": "621574163",
+        "name": "Amazon Photos: Photo et vidéo",
+        "developer": "AMZN Mobile LLC"
+      },
+      {
         "rank": 45,
-        "id": "1113023953",
-        "name": "FreePrints Photobooks FR",
-        "developer": "PlanetArt"
+        "id": "6740024098",
+        "name": "Pollo AI : Vidéo et image IA",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD."
       },
       {
         "rank": 46,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 47,
         "id": "326876192",
         "name": "Epson iPrint",
         "developer": "Seiko Epson Corporation"
+      },
+      {
+        "rank": 47,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
       },
       {
         "rank": 48,
@@ -2098,21 +2098,21 @@
       },
       {
         "rank": 49,
-        "id": "6618119931",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD."
-      },
-      {
-        "rank": 50,
-        "id": "6457366208",
-        "name": "Esti: Filtre de photos vintage",
-        "developer": "Prequel Inc."
-      },
-      {
-        "rank": 51,
         "id": "6761207600",
         "name": "Framed : composition photo",
         "developer": "Aaron Langley"
+      },
+      {
+        "rank": 50,
+        "id": "1113023953",
+        "name": "FreePrints Photobooks FR",
+        "developer": "PlanetArt"
+      },
+      {
+        "rank": 51,
+        "id": "6457366208",
+        "name": "Esti: Filtre de photos vintage",
+        "developer": "Prequel Inc."
       },
       {
         "rank": 52,
@@ -2122,15 +2122,15 @@
       },
       {
         "rank": 53,
-        "id": "308816822",
-        "name": "Orange TV • France",
-        "developer": "Orange"
-      },
-      {
-        "rank": 54,
         "id": "997362197",
         "name": "InShot - Montage video & photo",
         "developer": "SHANTANU PTE. LTD."
+      },
+      {
+        "rank": 54,
+        "id": "308816822",
+        "name": "Orange TV • France",
+        "developer": "Orange"
       },
       {
         "rank": 55,
@@ -2146,51 +2146,51 @@
       },
       {
         "rank": 57,
-        "id": "981118165",
-        "name": "Earthvane: Live Camera Maps",
-        "developer": "Carelyne Guibes"
-      },
-      {
-        "rank": 58,
-        "id": "1343581380",
-        "name": "VN: Éditeur Photo & Vidéo",
-        "developer": "Ubiquiti Labs, LLC"
-      },
-      {
-        "rank": 59,
-        "id": "1491299654",
-        "name": "Insta360",
-        "developer": "Insta360"
-      },
-      {
-        "rank": 60,
-        "id": "1573791613",
-        "name": "Fontmaker - Font Keyboard App",
-        "developer": "Sociaaal LLC"
-      },
-      {
-        "rank": 61,
-        "id": "1164173811",
-        "name": "Fnac Photo",
-        "developer": "Fnac"
-      },
-      {
-        "rank": 62,
-        "id": "1580668065",
-        "name": "ism: Appareil Photo & Filtre",
-        "developer": "MWM"
-      },
-      {
-        "rank": 63,
         "id": "6810981492",
         "name": "EverMe: AI Photo Generator",
         "developer": "ONE HEARTED NETWORK TECHNOLOGY CO.,LIMITED"
       },
       {
-        "rank": 64,
-        "id": "6450713784",
-        "name": "Picnic : Nettoyage iPhone",
+        "rank": 58,
+        "id": "1164173811",
+        "name": "Fnac Photo",
+        "developer": "Fnac"
+      },
+      {
+        "rank": 59,
+        "id": "1573791613",
+        "name": "Fontmaker - Font Keyboard App",
+        "developer": "Sociaaal LLC"
+      },
+      {
+        "rank": 60,
+        "id": "981118165",
+        "name": "Earthvane: Live Camera Maps",
+        "developer": "Carelyne Guibes"
+      },
+      {
+        "rank": 61,
+        "id": "1491299654",
+        "name": "Insta360",
+        "developer": "Insta360"
+      },
+      {
+        "rank": 62,
+        "id": "1343581380",
+        "name": "VN: Éditeur Photo & Vidéo",
+        "developer": "Ubiquiti Labs, LLC"
+      },
+      {
+        "rank": 63,
+        "id": "1580668065",
+        "name": "ism: Appareil Photo & Filtre",
         "developer": "MWM"
+      },
+      {
+        "rank": 64,
+        "id": "1422471180",
+        "name": "Dazz Cam - Vintage camera & 3D",
+        "developer": "DAZZ PTE. LTD."
       },
       {
         "rank": 65,
@@ -2200,21 +2200,21 @@
       },
       {
         "rank": 66,
-        "id": "1422471180",
-        "name": "Dazz Cam - Vintage camera & 3D",
-        "developer": "DAZZ PTE. LTD."
+        "id": "6450713784",
+        "name": "Picnic : Nettoyage iPhone",
+        "developer": "MWM"
       },
       {
         "rank": 67,
-        "id": "1454762989",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD"
-      },
-      {
-        "rank": 68,
         "id": "6505137007",
         "name": "FreePrints Photo Art",
         "developer": "PlanetArt"
+      },
+      {
+        "rank": 68,
+        "id": "1454762989",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD"
       },
       {
         "rank": 69,
@@ -2224,45 +2224,45 @@
       },
       {
         "rank": 70,
-        "id": "6466298983",
-        "name": "Retake IA: Éditeur de photos",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO"
-      },
-      {
-        "rank": 71,
-        "id": "1594288016",
-        "name": "Wink: Video Enhancer & Editor",
-        "developer": "Meitu Technology Co., Ltd."
-      },
-      {
-        "rank": 72,
-        "id": "936799728",
-        "name": "Popsa | Imprimez vos photos",
-        "developer": "Popsa"
-      },
-      {
-        "rank": 73,
         "id": "944097177",
         "name": "Canon Camera Connect",
         "developer": "Canon Inc."
       },
       {
-        "rank": 74,
+        "rank": 71,
         "id": "990062908",
         "name": "Aura Frames",
         "developer": "Aura Home, Inc."
       },
       {
-        "rank": 75,
+        "rank": 72,
+        "id": "1664064756",
+        "name": "instax UP! -Scannez vos instax",
+        "developer": "FUJIFILM Corporation"
+      },
+      {
+        "rank": 73,
         "id": "561350520",
         "name": "GoPro Quik",
         "developer": "GoPro, Inc."
       },
       {
+        "rank": 74,
+        "id": "6466298983",
+        "name": "Retake IA: Éditeur de photos",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO"
+      },
+      {
+        "rank": 75,
+        "id": "1594288016",
+        "name": "Wink: Video Enhancer & Editor",
+        "developer": "Meitu Technology Co., Ltd."
+      },
+      {
         "rank": 76,
-        "id": "1664064756",
-        "name": "instax UP! -Scannez vos instax",
-        "developer": "FUJIFILM Corporation"
+        "id": "936799728",
+        "name": "Popsa | Imprimez vos photos",
+        "developer": "Popsa"
       },
       {
         "rank": 77,
@@ -2272,39 +2272,39 @@
       },
       {
         "rank": 78,
-        "id": "6739003582",
-        "name": "Blow Up AI: Deviens Viral",
-        "developer": "Mountains Studio LLC"
+        "id": "6479585500",
+        "name": "GoPhoto : Créa Photo Vidéo IA",
+        "developer": "AIX Studio"
       },
       {
         "rank": 79,
-        "id": "6762319708",
-        "name": "Anijam: Créateur de vidéos IA",
-        "developer": "SEEKOO HK LIMITED"
-      },
-      {
-        "rank": 80,
-        "id": "6478544229",
-        "name": "Générateur Vidéo IA – Vimo V3",
-        "developer": "Mobile Ocean"
-      },
-      {
-        "rank": 81,
-        "id": "1377395757",
-        "name": "FreePrints Photo-Cadres",
-        "developer": "PlanetArt"
-      },
-      {
-        "rank": 82,
         "id": "6447604690",
         "name": "Éditeur photo AI, Renforceur",
         "developer": "COOL SUMMER LIMITED"
       },
       {
+        "rank": 80,
+        "id": "6762319708",
+        "name": "Anijam: Créateur de vidéos IA",
+        "developer": "SEEKOO HK LIMITED"
+      },
+      {
+        "rank": 81,
+        "id": "6739003582",
+        "name": "Blow Up AI: Deviens Viral",
+        "developer": "Mountains Studio LLC"
+      },
+      {
+        "rank": 82,
+        "id": "1377395757",
+        "name": "FreePrints Photo-Cadres",
+        "developer": "PlanetArt"
+      },
+      {
         "rank": 83,
-        "id": "6479585500",
-        "name": "GoPhoto : Créa Photo Vidéo IA",
-        "developer": "AIX Studio"
+        "id": "1536928611",
+        "name": "KRUU",
+        "developer": "KRUU GmbH"
       },
       {
         "rank": 84,
@@ -2314,45 +2314,45 @@
       },
       {
         "rank": 85,
-        "id": "1536928611",
-        "name": "KRUU",
-        "developer": "KRUU GmbH"
+        "id": "6478544229",
+        "name": "Générateur Vidéo IA – Vimo V3",
+        "developer": "Mobile Ocean"
       },
       {
         "rank": 86,
-        "id": "6742421627",
-        "name": "Easy Lens by Snap Inc.",
-        "developer": "Snap, Inc."
-      },
-      {
-        "rank": 87,
         "id": "1527550865",
         "name": "Smartphone iD - Photo identité",
         "developer": "Smartphone iD"
       },
       {
+        "rank": 87,
+        "id": "6742421627",
+        "name": "Easy Lens by Snap Inc.",
+        "developer": "Snap, Inc."
+      },
+      {
         "rank": 88,
+        "id": "6836153206",
+        "name": "Downloader by aftvnews & Iptv",
+        "developer": "Saad Ouahbi"
+      },
+      {
+        "rank": 89,
         "id": "574408353",
         "name": "Photobox: Livres Photo, Toiles",
         "developer": "Photobox"
       },
       {
-        "rank": 89,
+        "rank": 90,
         "id": "6711356409",
         "name": "HeyGen: AI Video Generator",
         "developer": "HeyGen Technology Inc"
       },
       {
-        "rank": 90,
-        "id": "1325756279",
-        "name": "Prequel: Filtre Photo et Vidéo",
-        "developer": "Prequel Inc."
-      },
-      {
         "rank": 91,
-        "id": "6836153206",
-        "name": "Downloader by aftvnews & Iptv",
-        "developer": "Saad Ouahbi"
+        "id": "6744095828",
+        "name": "Crsel: 2026 Recap & Collage",
+        "developer": "Crsel Sp. z o.o."
       },
       {
         "rank": 92,
@@ -2362,45 +2362,45 @@
       },
       {
         "rank": 93,
-        "id": "1634361180",
-        "name": "Vids - Editeur Reels & Stories",
-        "developer": "Viral Vision Ltd."
+        "id": "1325756279",
+        "name": "Prequel: Filtre Photo et Vidéo",
+        "developer": "Prequel Inc."
       },
       {
         "rank": 94,
-        "id": "974748812",
-        "name": "GIPHY: The GIF Search Engine",
-        "developer": "Giphy, Inc."
-      },
-      {
-        "rank": 95,
-        "id": "1087803190",
-        "name": "Hik-Connect - for End user",
-        "developer": "Hangzhou Hikvision Digital Technology Co., Ltd."
-      },
-      {
-        "rank": 96,
-        "id": "6742757464",
-        "name": "Adobe Premiere – Éditeur vidéo",
-        "developer": "Adobe Inc."
-      },
-      {
-        "rank": 97,
         "id": "1532482376",
         "name": "Polycam : scans 3D et plans",
         "developer": "Polycam Inc."
       },
       {
+        "rank": 95,
+        "id": "6742757464",
+        "name": "Adobe Premiere – Éditeur vidéo",
+        "developer": "Adobe Inc."
+      },
+      {
+        "rank": 96,
+        "id": "1087803190",
+        "name": "Hik-Connect - for End user",
+        "developer": "Hangzhou Hikvision Digital Technology Co., Ltd."
+      },
+      {
+        "rank": 97,
+        "id": "1630699647",
+        "name": "AirPlay Cast",
+        "developer": "Taro Aso"
+      },
+      {
         "rank": 98,
-        "id": "538795756",
-        "name": "PhotoSi - Impression Photo",
-        "developer": "PhotoSì"
+        "id": "1230394683",
+        "name": "Photo Retouch-Retouche Visage",
+        "developer": "Shenzhen Tushi Technology Co.,Ltd"
       },
       {
         "rank": 99,
-        "id": "6756606000",
-        "name": "Miu Ai - Photo Video Generator",
-        "developer": "REZNOLD SYSTEMS LIMITED"
+        "id": "974748812",
+        "name": "GIPHY: The GIF Search Engine",
+        "developer": "Giphy, Inc."
       }
     ],
     "br": [
@@ -2484,27 +2484,27 @@
       },
       {
         "rank": 14,
+        "id": "6618119931",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD."
+      },
+      {
+        "rank": 15,
         "id": "587366035",
         "name": "Picsart: Editor de Fotos IA",
         "developer": "PicsArt, Inc."
       },
       {
-        "rank": 15,
+        "rank": 16,
         "id": "6754215685",
         "name": "Posely: Foto e Vídeo de Carro",
         "developer": "Broverse"
       },
       {
-        "rank": 16,
+        "rank": 17,
         "id": "6479585500",
         "name": "GoPhoto:AI Photo/Video Creator",
         "developer": "AIX Studio"
-      },
-      {
-        "rank": 17,
-        "id": "6618119931",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD."
       },
       {
         "rank": 18,
@@ -2514,9 +2514,9 @@
       },
       {
         "rank": 19,
-        "id": "588013838",
-        "name": "VSCO: Editor de Fotos e Vídeos",
-        "developer": "Visual Supply Company"
+        "id": "1577705074",
+        "name": "EPIK - Editor IA Fotos Vídeos",
+        "developer": "SNOW Corporation"
       },
       {
         "rank": 20,
@@ -2526,9 +2526,9 @@
       },
       {
         "rank": 21,
-        "id": "1577705074",
-        "name": "EPIK - Editor IA Fotos Vídeos",
-        "developer": "SNOW Corporation"
+        "id": "588013838",
+        "name": "VSCO: Editor de Fotos e Vídeos",
+        "developer": "Visual Supply Company"
       },
       {
         "rank": 22,
@@ -2562,9 +2562,9 @@
       },
       {
         "rank": 27,
-        "id": "6478151677",
-        "name": "TikTok Studio",
-        "developer": "TikTok Ltd."
+        "id": "6446202561",
+        "name": "Kick - Streaming ao Vivo",
+        "developer": "Kick Streaming"
       },
       {
         "rank": 28,
@@ -2574,9 +2574,9 @@
       },
       {
         "rank": 29,
-        "id": "6446202561",
-        "name": "Kick - Streaming ao Vivo",
-        "developer": "Kick Streaming"
+        "id": "6478151677",
+        "name": "TikTok Studio",
+        "developer": "TikTok Ltd."
       },
       {
         "rank": 30,
@@ -2586,9 +2586,9 @@
       },
       {
         "rank": 31,
-        "id": "6851307022",
-        "name": "Ome: TVideo Replies",
-        "developer": "CADFAN PYM"
+        "id": "6744095828",
+        "name": "Crsel: Retrospectiva 2026",
+        "developer": "Crsel Sp. z o.o."
       },
       {
         "rank": 32,
@@ -2604,15 +2604,15 @@
       },
       {
         "rank": 34,
-        "id": "1325756279",
-        "name": "Prequel: Filtros para Fotos",
-        "developer": "Prequel Inc."
+        "id": "6851307022",
+        "name": "Ome: TVideo Replies",
+        "developer": "CADFAN PYM"
       },
       {
         "rank": 35,
-        "id": "6744095828",
-        "name": "Crsel: Retrospectiva 2026",
-        "developer": "Crsel Sp. z o.o."
+        "id": "1325756279",
+        "name": "Prequel: Filtros para Fotos",
+        "developer": "Prequel Inc."
       },
       {
         "rank": 36,
@@ -2634,27 +2634,27 @@
       },
       {
         "rank": 39,
-        "id": "460177396",
-        "name": "Twitch: Transmissão ao vivo",
-        "developer": "Twitch Interactive, Inc."
-      },
-      {
-        "rank": 40,
         "id": "439438619",
         "name": "Snapseed: editor de fotos",
         "developer": "Google"
       },
       {
-        "rank": 41,
+        "rank": 40,
         "id": "6739276631",
         "name": "AI Catch: IA Vídeo Gerador",
         "developer": "Prominent Fortune PTE. LTD"
       },
       {
-        "rank": 42,
+        "rank": 41,
         "id": "1455009060",
         "name": "Photoroom: Foto & Vídeo IA",
         "developer": "Photoroom"
+      },
+      {
+        "rank": 42,
+        "id": "460177396",
+        "name": "Twitch: Transmissão ao vivo",
+        "developer": "Twitch Interactive, Inc."
       },
       {
         "rank": 43,
@@ -2676,9 +2676,9 @@
       },
       {
         "rank": 46,
-        "id": "6596737043",
-        "name": "Evoto: Editor de Fotos IA",
-        "developer": "TRUESIGHT PTE. LTD."
+        "id": "6754467388",
+        "name": "Cocopix: Edições estéticas",
+        "developer": "The Growing Co. Labs Inc."
       },
       {
         "rank": 47,
@@ -2688,21 +2688,21 @@
       },
       {
         "rank": 48,
-        "id": "6754467388",
-        "name": "Cocopix: Edições estéticas",
-        "developer": "The Growing Co. Labs Inc."
+        "id": "6596737043",
+        "name": "Evoto: Editor de Fotos IA",
+        "developer": "TRUESIGHT PTE. LTD."
       },
       {
         "rank": 49,
-        "id": "6743162587",
-        "name": "ElevenLabs: AI Voice Generator",
-        "developer": "ElevenLabs, Inc."
-      },
-      {
-        "rank": 50,
         "id": "6478544229",
         "name": "Criador de Video IA - Vimo AI",
         "developer": "Mobile Ocean"
+      },
+      {
+        "rank": 50,
+        "id": "6743162587",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc."
       },
       {
         "rank": 51,
@@ -2724,15 +2724,15 @@
       },
       {
         "rank": 54,
-        "id": "1124958568",
-        "name": "BIGVU Teleprompter Captions AI",
-        "developer": "BIGVU INC"
-      },
-      {
-        "rank": 55,
         "id": "6449580241",
         "name": "Blackmagic Camera",
         "developer": "Blackmagic Design Inc"
+      },
+      {
+        "rank": 55,
+        "id": "6786117030",
+        "name": "SuperZoom: Camera HD Clear",
+        "developer": "REFIS"
       },
       {
         "rank": 56,
@@ -2748,9 +2748,9 @@
       },
       {
         "rank": 58,
-        "id": "6786117030",
-        "name": "SuperZoom: Camera HD Clear",
-        "developer": "REFIS"
+        "id": "1124958568",
+        "name": "BIGVU Teleprompter Captions AI",
+        "developer": "BIGVU INC"
       },
       {
         "rank": 59,
@@ -2766,27 +2766,27 @@
       },
       {
         "rank": 61,
-        "id": "6775352847",
-        "name": "RunCut: Run & Ride Video Maker",
-        "developer": "LoiLabs Co., Ltd."
-      },
-      {
-        "rank": 62,
         "id": "840110184",
         "name": "Timestamp Camera Basic",
         "developer": "玉彬 陈"
       },
       {
-        "rank": 63,
+        "rank": 62,
         "id": "1636313936",
         "name": "17V28: Carrossel & Scrapbook",
         "developer": "17V28 LTD"
       },
       {
+        "rank": 63,
+        "id": "6775352847",
+        "name": "RunCut: Run & Ride Video Maker",
+        "developer": "LoiLabs Co., Ltd."
+      },
+      {
         "rank": 64,
-        "id": "543577420",
-        "name": "PhotoGrid: Editar Foto e Video",
-        "developer": "JUPITER PALACE PTE. LTD."
+        "id": "1289471945",
+        "name": "Lens Buddy - Câmera com Timer",
+        "developer": "Lens Buddy Selfie Timer Photo Video Filter Camera LLC"
       },
       {
         "rank": 65,
@@ -2802,9 +2802,9 @@
       },
       {
         "rank": 67,
-        "id": "6767802142",
-        "name": "PixVerse Lite",
-        "developer": "AIVORA PTE. LTD."
+        "id": "543577420",
+        "name": "PhotoGrid: Editar Foto e Video",
+        "developer": "JUPITER PALACE PTE. LTD."
       },
       {
         "rank": 68,
@@ -2814,27 +2814,27 @@
       },
       {
         "rank": 69,
+        "id": "6767802142",
+        "name": "PixVerse Lite",
+        "developer": "AIVORA PTE. LTD."
+      },
+      {
+        "rank": 70,
+        "id": "6799978162",
+        "name": "Empose: Aesthetic Poses",
+        "developer": "Hakan Bayindir"
+      },
+      {
+        "rank": 71,
         "id": "1454762989",
         "name": "Instories: AI Fotos & Videos",
         "developer": "Ylee Studio LTD"
       },
       {
-        "rank": 70,
-        "id": "1289471945",
-        "name": "Lens Buddy - Câmera com Timer",
-        "developer": "Lens Buddy Selfie Timer Photo Video Filter Camera LLC"
-      },
-      {
-        "rank": 71,
+        "rank": 72,
         "id": "6756606000",
         "name": "Miu Ai - Gerador de foto IA",
         "developer": "REZNOLD SYSTEMS LIMITED"
-      },
-      {
-        "rank": 72,
-        "id": "1470373330",
-        "name": "Remini - Realçador de Fotos IA",
-        "developer": "BENDING SPOONS OPERATIONS SPA"
       },
       {
         "rank": 73,
@@ -2844,21 +2844,21 @@
       },
       {
         "rank": 74,
+        "id": "1470373330",
+        "name": "Remini - Realçador de Fotos IA",
+        "developer": "BENDING SPOONS OPERATIONS SPA"
+      },
+      {
+        "rank": 75,
         "id": "1541407007",
         "name": "Captions: Vídeos curtos com IA",
         "developer": "Captions, LLC (US)"
       },
       {
-        "rank": 75,
+        "rank": 76,
         "id": "6711356409",
         "name": "HeyGen: Gerador Vídeo IA",
         "developer": "HeyGen Technology Inc"
-      },
-      {
-        "rank": 76,
-        "id": "1660982028",
-        "name": "MaxPlayer: Reprodutor IPTV",
-        "developer": "E Galactic"
       },
       {
         "rank": 77,
@@ -2874,45 +2874,45 @@
       },
       {
         "rank": 79,
+        "id": "1660982028",
+        "name": "MaxPlayer: Reprodutor IPTV",
+        "developer": "E Galactic"
+      },
+      {
+        "rank": 80,
         "id": "6761751034",
         "name": "DanceHit: gerador de dança IA",
         "developer": "SCALEUP YAZILIM HIZMETLERI"
       },
       {
-        "rank": 80,
-        "id": "621574163",
-        "name": "Amazon Photos: Photo & Video",
-        "developer": "AMZN Mobile LLC"
-      },
-      {
         "rank": 81,
-        "id": "650377962",
-        "name": "VLC media player",
-        "developer": "VideoLAN"
-      },
-      {
-        "rank": 82,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 83,
-        "id": "6469552837",
-        "name": "Final Cut Camera",
-        "developer": "Apple"
-      },
-      {
-        "rank": 84,
         "id": "6747452095",
         "name": "flag7x: g7x style camera",
         "developer": "Ranjha, Inc."
       },
       {
+        "rank": 82,
+        "id": "6680182683",
+        "name": "Timestamp Camera: Time & GPS",
+        "developer": "Practical Apps from Sweden AB"
+      },
+      {
+        "rank": 83,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
+      },
+      {
+        "rank": 84,
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
+      },
+      {
         "rank": 85,
-        "id": "6846970933",
-        "name": "Negafold",
-        "developer": "Graham Blake Farnsworth"
+        "id": "621574163",
+        "name": "Amazon Photos: Photo & Video",
+        "developer": "AMZN Mobile LLC"
       },
       {
         "rank": 86,
@@ -2922,15 +2922,15 @@
       },
       {
         "rank": 87,
-        "id": "587823548",
-        "name": "1 Second Everyday:Diario video",
-        "developer": "1 Second Everyday, P.B.C."
+        "id": "6812649997",
+        "name": "Director AI: Filmes com IA HD",
+        "developer": "Mehmet Turkmen"
       },
       {
         "rank": 88,
-        "id": "6680182683",
-        "name": "Timestamp Camera: Time & GPS",
-        "developer": "Practical Apps from Sweden AB"
+        "id": "6504723198",
+        "name": "Timestamp Camera: Time Stamp",
+        "developer": "周萍 黄"
       },
       {
         "rank": 89,
@@ -2940,63 +2940,63 @@
       },
       {
         "rank": 90,
-        "id": "1616113199",
-        "name": "ProCCD - Digital Film Camera",
-        "developer": "亚玲 查"
-      },
-      {
-        "rank": 91,
-        "id": "6504723198",
-        "name": "Timestamp Camera: Time Stamp",
-        "developer": "周萍 黄"
-      },
-      {
-        "rank": 92,
-        "id": "6812649997",
-        "name": "Director AI: Filmes com IA HD",
-        "developer": "Mehmet Turkmen"
-      },
-      {
-        "rank": 93,
         "id": "1087803190",
         "name": "Hik-Connect - for End user",
         "developer": "Hangzhou Hikvision Digital Technology Co., Ltd."
       },
       {
-        "rank": 94,
-        "id": "6742757464",
-        "name": "Adobe Premiere: editar vídeo",
-        "developer": "Adobe Inc."
+        "rank": 91,
+        "id": "1616113199",
+        "name": "ProCCD - Digital Film Camera",
+        "developer": "亚玲 查"
       },
       {
-        "rank": 95,
+        "rank": 92,
+        "id": "6469552837",
+        "name": "Final Cut Camera",
+        "developer": "Apple"
+      },
+      {
+        "rank": 93,
+        "id": "6846970933",
+        "name": "Negafold",
+        "developer": "Graham Blake Farnsworth"
+      },
+      {
+        "rank": 94,
         "id": "1343581380",
         "name": "VN: Editor de Foto e Vídeo",
         "developer": "Ubiquiti Labs, LLC"
       },
       {
+        "rank": 95,
+        "id": "6742757464",
+        "name": "Adobe Premiere: editar vídeo",
+        "developer": "Adobe Inc."
+      },
+      {
         "rank": 96,
-        "id": "1547215938",
-        "name": "Liit - Editor de Foto e Vídeo",
-        "developer": "DAZZ PTE. LTD."
+        "id": "1393061654",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC"
       },
       {
         "rank": 97,
+        "id": "587823548",
+        "name": "1 Second Everyday:Diario video",
+        "developer": "1 Second Everyday, P.B.C."
+      },
+      {
+        "rank": 98,
         "id": "6749463038",
         "name": "Ferrey – Film Camera",
         "developer": "Arthur Souza Ferreira"
       },
       {
-        "rank": 98,
-        "id": "1400866497",
-        "name": "Web Video Cast | Browser to TV",
-        "developer": "InstantBits Inc"
-      },
-      {
         "rank": 99,
-        "id": "1393061654",
-        "name": "Tezza: Aesthetic Photo Editor",
-        "developer": "Tezza App LLC"
+        "id": "1573791613",
+        "name": "Fontmaker - Font Keyboard App",
+        "developer": "Sociaaal LLC"
       },
       {
         "rank": 100,
@@ -3026,15 +3026,15 @@
       },
       {
         "rank": 4,
-        "id": "389801252",
-        "name": "Instagram",
-        "developer": "Instagram, Inc."
-      },
-      {
-        "rank": 5,
         "id": "897446215",
         "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン",
         "developer": "Canva"
+      },
+      {
+        "rank": 5,
+        "id": "389801252",
+        "name": "Instagram",
+        "developer": "Instagram, Inc."
       },
       {
         "rank": 6,
@@ -3056,26 +3056,26 @@
       },
       {
         "rank": 9,
-        "id": "622434129",
-        "name": "BeautyPlus-写真加工、証明写真、自撮りカメラ",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
-      },
-      {
-        "rank": 10,
         "id": "6738967378",
         "name": "Edits: ビデオ編集者",
         "developer": "Instagram, Inc."
       },
       {
+        "rank": 10,
+        "id": "622434129",
+        "name": "BeautyPlus-写真加工、証明写真、自撮りカメラ",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
+      },
+      {
         "rank": 11,
-        "id": "416048305",
-        "name": "Meitu - 写真加工とAI加工カメラ",
+        "id": "1594288016",
+        "name": "Wink：高画質な動画編集・加工アプリ",
         "developer": "Meitu Technology Co., Ltd."
       },
       {
         "rank": 12,
-        "id": "1594288016",
-        "name": "Wink：高画質な動画編集・加工アプリ",
+        "id": "416048305",
+        "name": "Meitu - 写真加工とAI加工カメラ",
         "developer": "Meitu Technology Co., Ltd."
       },
       {
@@ -3140,105 +3140,105 @@
       },
       {
         "rank": 23,
-        "id": "666639180",
-        "name": "Ki-Re-i Photo(証明写真＆写真プリント-ピプリ)",
-        "developer": "DNP Photo Imaging Japan Co., Ltd."
-      },
-      {
-        "rank": 24,
-        "id": "1027707929",
-        "name": "年賀状 2027 つむぐ年賀ではがきデザインを作成・自宅印刷",
-        "developer": "Saltworks.inc."
-      },
-      {
-        "rank": 25,
-        "id": "516561342",
-        "name": "LINE Camera – 写真編集＆フィルター",
-        "developer": "SNOW Corporation"
-      },
-      {
-        "rank": 26,
         "id": "6443709020",
         "name": "Retro — 友達と写真を共有",
         "developer": "Lone Palm Labs, Inc."
       },
       {
-        "rank": 27,
-        "id": "926035241",
-        "name": "背景透明化",
-        "developer": "handyCloset Inc."
+        "rank": 24,
+        "id": "666639180",
+        "name": "Ki-Re-i Photo(証明写真＆写真プリント-ピプリ)",
+        "developer": "DNP Photo Imaging Japan Co., Ltd."
       },
       {
-        "rank": 28,
+        "rank": 25,
+        "id": "1027707929",
+        "name": "年賀状 2027 つむぐ年賀ではがきデザインを作成・自宅印刷",
+        "developer": "Saltworks.inc."
+      },
+      {
+        "rank": 26,
+        "id": "516561342",
+        "name": "LINE Camera – 写真編集＆フィルター",
+        "developer": "SNOW Corporation"
+      },
+      {
+        "rank": 27,
         "id": "1289057196",
         "name": "コラージュや写真の加工はSCRL：写真加工・編集アプリ",
         "developer": "SCRL AB"
       },
       {
-        "rank": 29,
-        "id": "1431720653",
-        "name": "DJI Mimo",
-        "developer": "DJI"
+        "rank": 28,
+        "id": "926035241",
+        "name": "背景透明化",
+        "developer": "handyCloset Inc."
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "1422471180",
         "name": "Dazz - フィルムカメラ",
         "developer": "DAZZ PTE. LTD."
       },
       {
-        "rank": 31,
-        "id": "6673894245",
-        "name": "フォトブック・写真アルバムの【しまうまブック】アルバム作成",
-        "developer": "SHIMAUMA PRINT, Inc."
-      },
-      {
-        "rank": 32,
+        "rank": 30,
         "id": "448639966",
         "name": "PicCollage 写真加工、画像編集、コラージュアプリ",
         "developer": "Cardinal Blue"
       },
       {
-        "rank": 33,
+        "rank": 31,
         "id": "460177396",
         "name": "Twitch: ライブ配信",
         "developer": "Twitch Interactive, Inc."
       },
       {
-        "rank": 34,
-        "id": "326876192",
-        "name": "Epson iPrint",
-        "developer": "Seiko Epson Corporation"
+        "rank": 32,
+        "id": "1431720653",
+        "name": "DJI Mimo",
+        "developer": "DJI"
       },
       {
-        "rank": 35,
+        "rank": 33,
+        "id": "6673894245",
+        "name": "フォトブック・写真アルバムの【しまうまブック】アルバム作成",
+        "developer": "SHIMAUMA PRINT, Inc."
+      },
+      {
+        "rank": 34,
         "id": "587366035",
         "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ",
         "developer": "PicsArt, Inc."
       },
       {
+        "rank": 35,
+        "id": "326876192",
+        "name": "Epson iPrint",
+        "developer": "Seiko Epson Corporation"
+      },
+      {
         "rank": 36,
-        "id": "848660412",
-        "name": "FUJIFILMおみせプリント（わいぷり）",
-        "developer": "FUJIFILM Corporation"
+        "id": "1545021381",
+        "name": "Phinsh - 写真コラージュメーカー",
+        "developer": "Homam Spartali"
       },
       {
         "rank": 37,
-        "id": "425194759",
-        "name": "Vimeo 広告なしの動画プレーヤー",
-        "developer": "Vimeo.com, Inc."
-      },
-      {
-        "rank": 38,
         "id": "447188370",
         "name": "Snapchat：写真で会話",
         "developer": "Snap, Inc."
       },
       {
+        "rank": 38,
+        "id": "848660412",
+        "name": "FUJIFILMおみせプリント（わいぷり）",
+        "developer": "FUJIFILM Corporation"
+      },
+      {
         "rank": 39,
-        "id": "1165525994",
-        "name": "フォトスキャン by Google フォト",
-        "developer": "Google"
+        "id": "425194759",
+        "name": "Vimeo 広告なしの動画プレーヤー",
+        "developer": "Vimeo.com, Inc."
       },
       {
         "rank": 40,
@@ -3248,105 +3248,105 @@
       },
       {
         "rank": 41,
+        "id": "1165525994",
+        "name": "フォトスキャン by Google フォト",
+        "developer": "Google"
+      },
+      {
+        "rank": 42,
         "id": "878783582",
         "name": "Lightroom写真・動画編集ツール",
         "developer": "Adobe Inc."
       },
       {
-        "rank": 42,
-        "id": "1545021381",
-        "name": "Phinsh - 写真コラージュメーカー",
-        "developer": "Homam Spartali"
-      },
-      {
         "rank": 43,
-        "id": "1466767847",
-        "name": "moovin studio",
-        "developer": "KITAMURA Co.,LTD."
-      },
-      {
-        "rank": 44,
-        "id": "6746353945",
-        "name": "Fotee Cam",
-        "developer": "Liangjie Information Technology (Chengmai) Co., Ltd."
-      },
-      {
-        "rank": 45,
-        "id": "944097177",
-        "name": "Canon Camera Connect",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 46,
         "id": "952050883",
         "name": "VLLO - AI動画編集アプリ",
         "developer": "vimosoft"
       },
       {
-        "rank": 47,
-        "id": "650377962",
-        "name": "VLC media player",
-        "developer": "VideoLAN"
-      },
-      {
-        "rank": 48,
-        "id": "1491299654",
-        "name": "Insta360",
-        "developer": "Insta360"
-      },
-      {
-        "rank": 49,
+        "rank": 44,
         "id": "6745820631",
         "name": "Shots: Photo & Video Generator",
         "developer": "DeePix AI"
       },
       {
-        "rank": 50,
-        "id": "912177018",
-        "name": "StageCameraHD - 高画質マナー カメラ",
-        "developer": "sky-nexus Inc."
+        "rank": 45,
+        "id": "6746353945",
+        "name": "Fotee Cam",
+        "developer": "Liangjie Information Technology (Chengmai) Co., Ltd."
       },
       {
-        "rank": 51,
+        "rank": 46,
         "id": "6823576318",
         "name": "Scenly",
         "developer": "Onno Kromhout"
       },
       {
-        "rank": 52,
-        "id": "1491707486",
-        "name": "プリクラON",
-        "developer": "SEGA CORPORATION"
+        "rank": 47,
+        "id": "1466767847",
+        "name": "moovin studio",
+        "developer": "KITAMURA Co.,LTD."
       },
       {
-        "rank": 53,
+        "rank": 48,
+        "id": "944097177",
+        "name": "Canon Camera Connect",
+        "developer": "Canon Inc."
+      },
+      {
+        "rank": 49,
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
+      },
+      {
+        "rank": 50,
         "id": "1561459727",
         "name": "写真 コラージュ - フォトフレーム 枠加工",
         "developer": "Daisuke Suzuki"
       },
       {
-        "rank": 54,
+        "rank": 51,
+        "id": "912177018",
+        "name": "StageCameraHD - 高画質マナー カメラ",
+        "developer": "sky-nexus Inc."
+      },
+      {
+        "rank": 52,
+        "id": "1491299654",
+        "name": "Insta360",
+        "developer": "Insta360"
+      },
+      {
+        "rank": 53,
         "id": "1577705074",
         "name": "EPIK エピック - AI写真＆動画編集",
         "developer": "SNOW Corporation"
       },
       {
-        "rank": 55,
-        "id": "919409463",
-        "name": "履歴書カメラ",
-        "developer": "Indeed Inc."
+        "rank": 54,
+        "id": "1491707486",
+        "name": "プリクラON",
+        "developer": "SEGA CORPORATION"
       },
       {
-        "rank": 56,
+        "rank": 55,
         "id": "439438619",
         "name": "Snapseed: 写真編集アプリ・カメラ・レトロ加工",
         "developer": "Google"
       },
       {
+        "rank": 56,
+        "id": "919409463",
+        "name": "履歴書カメラ",
+        "developer": "Indeed Inc."
+      },
+      {
         "rank": 57,
-        "id": "6804954657",
-        "name": "MoveShot - DanceFancam Editing",
-        "developer": "Xiamen HongTianChuangShi Technology Co., Ltd."
+        "id": "6478151677",
+        "name": "TikTok Studio",
+        "developer": "TikTok Ltd."
       },
       {
         "rank": 58,
@@ -3356,27 +3356,27 @@
       },
       {
         "rank": 59,
-        "id": "6478151677",
-        "name": "TikTok Studio",
-        "developer": "TikTok Ltd."
+        "id": "6804954657",
+        "name": "MoveShot - DanceFancam Editing",
+        "developer": "Xiamen HongTianChuangShi Technology Co., Ltd."
       },
       {
         "rank": 60,
+        "id": "1185459031",
+        "name": "動画モザイク　ぼかし加工 & モザイク加工",
+        "developer": "GIGABUBBLE INC."
+      },
+      {
+        "rank": 61,
         "id": "1455009060",
         "name": "Photoroom（フォトルーム）：AI写真＆動画",
         "developer": "Photoroom"
       },
       {
-        "rank": 61,
+        "rank": 62,
         "id": "1577495806",
         "name": "トルミル",
         "developer": "ULTIMATE,Inc"
-      },
-      {
-        "rank": 62,
-        "id": "1185459031",
-        "name": "動画モザイク　ぼかし加工 & モザイク加工",
-        "developer": "GIGABUBBLE INC."
       },
       {
         "rank": 63,
@@ -3398,45 +3398,45 @@
       },
       {
         "rank": 66,
-        "id": "1616622856",
-        "name": "Sony | Creators' App",
-        "developer": "Sony Corporation"
-      },
-      {
-        "rank": 67,
-        "id": "1531076582",
-        "name": "写真プリント・現像・印刷はお任せ！ - しまうまプリント",
-        "developer": "SHIMAUMA PRINT, Inc."
-      },
-      {
-        "rank": 68,
         "id": "1343581380",
         "name": "VN: 写真・画像・動画編集&加工アプリ",
         "developer": "Ubiquiti Labs, LLC"
       },
       {
-        "rank": 69,
-        "id": "1671843069",
-        "name": "BeautyUp ビューティカメラ・ナチュラルメイク加工",
-        "developer": "EXITEK LTD"
-      },
-      {
-        "rank": 70,
-        "id": "1102311118",
-        "name": "アルバス｜毎月8枚無料のましかく写真プリント・家族アルバム",
-        "developer": "ROLLCAKE Inc."
-      },
-      {
-        "rank": 71,
+        "rank": 67,
         "id": "6778246890",
         "name": "3D旅行地図アニメーション: MapAnim",
         "developer": "Shenzhen Tapyin Technology Co., Ltd"
       },
       {
-        "rank": 72,
+        "rank": 68,
         "id": "6820042638",
         "name": "ビデオ通話 カシューでお気に入りを見せ合い！",
         "developer": "masami nakaya"
+      },
+      {
+        "rank": 69,
+        "id": "1531076582",
+        "name": "写真プリント・現像・印刷はお任せ！ - しまうまプリント",
+        "developer": "SHIMAUMA PRINT, Inc."
+      },
+      {
+        "rank": 70,
+        "id": "1671843069",
+        "name": "BeautyUp ビューティカメラ・ナチュラルメイク加工",
+        "developer": "EXITEK LTD"
+      },
+      {
+        "rank": 71,
+        "id": "1616622856",
+        "name": "Sony | Creators' App",
+        "developer": "Sony Corporation"
+      },
+      {
+        "rank": 72,
+        "id": "1102311118",
+        "name": "アルバス｜毎月8枚無料のましかく写真プリント・家族アルバム",
+        "developer": "ROLLCAKE Inc."
       },
       {
         "rank": 73,
@@ -3452,27 +3452,27 @@
       },
       {
         "rank": 75,
-        "id": "1479829933",
-        "name": "年賀状作成2027-カメラのキタムラ ポストカード印刷アプリ",
-        "developer": "KITAMURA Co.,LTD."
-      },
-      {
-        "rank": 76,
         "id": "6742757464",
         "name": "Adobe Premiere - 動画編集",
         "developer": "Adobe Inc."
       },
       {
-        "rank": 77,
+        "rank": 76,
         "id": "863844475",
         "name": "YouCamメイク-髪型シミュレーション、ビューティーカメラ",
         "developer": "PERFECT MOBILE CORP."
       },
       {
-        "rank": 78,
+        "rank": 77,
         "id": "1437880869",
         "name": "SODA（ソーダ）-AIビューティー&診断カメラ",
         "developer": "SNOW Corporation"
+      },
+      {
+        "rank": 78,
+        "id": "1479829933",
+        "name": "年賀状作成2027-カメラのキタムラ ポストカード印刷アプリ",
+        "developer": "KITAMURA Co.,LTD."
       },
       {
         "rank": 79,
@@ -3488,9 +3488,9 @@
       },
       {
         "rank": 81,
-        "id": "912314964",
-        "name": "PhotoFast ONE",
-        "developer": "PhotoFast Global Inc."
+        "id": "1019382747",
+        "name": "Filmora：AI動画生成・動画編集",
+        "developer": "Shenzhen Wondershare Software Co., Ltd"
       },
       {
         "rank": 82,
@@ -3500,93 +3500,93 @@
       },
       {
         "rank": 83,
-        "id": "1019382747",
-        "name": "Filmora：AI動画生成・動画編集",
-        "developer": "Shenzhen Wondershare Software Co., Ltd"
-      },
-      {
-        "rank": 84,
-        "id": "1664064756",
-        "name": "instax UP! -富士フイルム公式チェキスキャン",
-        "developer": "FUJIFILM Corporation"
-      },
-      {
-        "rank": 85,
         "id": "1580668065",
         "name": "ism: Y2K・平成レトロなCCDカメラ",
         "developer": "MWM"
       },
       {
-        "rank": 86,
-        "id": "1335828771",
-        "name": "Canon Mini Print",
-        "developer": "Canon U.S.A., Inc."
+        "rank": 84,
+        "id": "912314964",
+        "name": "PhotoFast ONE",
+        "developer": "PhotoFast Global Inc."
       },
       {
-        "rank": 87,
+        "rank": 85,
+        "id": "1664064756",
+        "name": "instax UP! -富士フイルム公式チェキスキャン",
+        "developer": "FUJIFILM Corporation"
+      },
+      {
+        "rank": 86,
         "id": "768469908",
         "name": "ユーカム（YouCam Perfect）：写真加工＆画像編集",
         "developer": "PERFECT MOBILE CORP."
       },
       {
-        "rank": 88,
+        "rank": 87,
         "id": "6751760948",
         "name": "Atlas Photo – Photo Companion",
         "developer": "Ensemble Technologies Incorporated"
       },
       {
+        "rank": 88,
+        "id": "1335828771",
+        "name": "Canon Mini Print",
+        "developer": "Canon U.S.A., Inc."
+      },
+      {
         "rank": 89,
-        "id": "1445991661",
-        "name": "blurams",
-        "developer": "Hangzhou Vision Insight Technology Co.,Ltd."
-      },
-      {
-        "rank": 90,
-        "id": "425147617",
-        "name": "Play!Photo (プレイフォト)",
-        "developer": "DNP Photo Imaging Japan Co., Ltd."
-      },
-      {
-        "rank": 91,
         "id": "6449580241",
         "name": "Blackmagic Camera",
         "developer": "Blackmagic Design Inc"
       },
       {
-        "rank": 92,
-        "id": "804673932",
-        "name": "店プリ - パレットプラザ お店プリント",
-        "developer": "PLAZA CREATE CO.,LTD."
-      },
-      {
-        "rank": 93,
-        "id": "1459833443",
-        "name": "Alight Motion",
-        "developer": "BENDING SPOONS OPERATIONS SPA"
-      },
-      {
-        "rank": 94,
-        "id": "1570093460",
-        "name": "OldRoll - レトロフィルムカメラ",
-        "developer": "梓杰 张"
-      },
-      {
-        "rank": 95,
+        "rank": 90,
         "id": "6596737043",
         "name": "Evoto - AI写真編集・ポートレート加工",
         "developer": "TRUESIGHT PTE. LTD."
       },
       {
-        "rank": 96,
+        "rank": 91,
+        "id": "1445991661",
+        "name": "blurams",
+        "developer": "Hangzhou Vision Insight Technology Co.,Ltd."
+      },
+      {
+        "rank": 92,
         "id": "438429273",
         "name": "Phonto 写真文字入れ",
         "developer": "youthhr"
       },
       {
+        "rank": 93,
+        "id": "1570093460",
+        "name": "OldRoll - レトロフィルムカメラ",
+        "developer": "梓杰 张"
+      },
+      {
+        "rank": 94,
+        "id": "1459833443",
+        "name": "Alight Motion",
+        "developer": "BENDING SPOONS OPERATIONS SPA"
+      },
+      {
+        "rank": 95,
+        "id": "1488430631",
+        "name": "VITA - 超簡単！動画編集",
+        "developer": "SNOW Corporation"
+      },
+      {
+        "rank": 96,
+        "id": "6761677727",
+        "name": "WalkColor",
+        "developer": "上海不得不说科技有限公司"
+      },
+      {
         "rank": 97,
-        "id": "6763503159",
-        "name": "GigaFile FLY",
-        "developer": "GIGA FILE, K.K."
+        "id": "425147617",
+        "name": "Play!Photo (プレイフォト)",
+        "developer": "DNP Photo Imaging Japan Co., Ltd."
       },
       {
         "rank": 98,
@@ -3596,15 +3596,15 @@
       },
       {
         "rank": 99,
-        "id": "1488430631",
-        "name": "VITA - 超簡単！動画編集",
-        "developer": "SNOW Corporation"
+        "id": "6763503159",
+        "name": "GigaFile FLY",
+        "developer": "GIGA FILE, K.K."
       },
       {
         "rank": 100,
-        "id": "6761677727",
-        "name": "WalkColor",
-        "developer": "上海不得不说科技有限公司"
+        "id": "6762319708",
+        "name": "Anijam：AI動画メーカー",
+        "developer": "SEEKOO HK LIMITED"
       }
     ],
     "kr": [
@@ -3640,15 +3640,15 @@
       },
       {
         "rank": 6,
-        "id": "6837200709",
-        "name": "LICI 리치: 프레임 듀얼 카메라",
-        "developer": "Soohyuk Jeoung"
-      },
-      {
-        "rank": 7,
         "id": "6783366739",
         "name": "내가 당신을 사랑할 때 보이는 순간들: 빈티지 카메라앱",
         "developer": "ironpig Inc."
+      },
+      {
+        "rank": 7,
+        "id": "6837200709",
+        "name": "LICI 리치: 프레임 듀얼 카메라",
+        "developer": "Soohyuk Jeoung"
       },
       {
         "rank": 8,
@@ -3670,15 +3670,15 @@
       },
       {
         "rank": 11,
-        "id": "622434129",
-        "name": "BeautyPlus 뷰티플러스 - AI 포토 에디터",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
-      },
-      {
-        "rank": 12,
         "id": "6834720775",
         "name": "크로플 - 영상 편집",
         "developer": "ohttne"
+      },
+      {
+        "rank": 12,
+        "id": "622434129",
+        "name": "BeautyPlus 뷰티플러스 - AI 포토 에디터",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
       },
       {
         "rank": 13,
@@ -3700,39 +3700,39 @@
       },
       {
         "rank": 16,
-        "id": "952050883",
-        "name": "VLLO 블로 - AI 영상 편집기",
-        "developer": "vimosoft"
+        "id": "6745820631",
+        "name": "Shots: Photo & Video Generator",
+        "developer": "DeePix AI"
       },
       {
         "rank": 17,
-        "id": "897446215",
-        "name": "Canva(캔바): 디자인, 사진편집, 동영상 편집",
-        "developer": "Canva"
-      },
-      {
-        "rank": 18,
         "id": "888530356",
         "name": "YouTube Studio",
         "developer": "Google"
       },
       {
+        "rank": 18,
+        "id": "952050883",
+        "name": "VLLO 블로 - AI 영상 편집기",
+        "developer": "vimosoft"
+      },
+      {
         "rank": 19,
+        "id": "897446215",
+        "name": "Canva(캔바): 디자인, 사진편집, 동영상 편집",
+        "developer": "Canva"
+      },
+      {
+        "rank": 20,
         "id": "962194608",
         "name": "Google 포토",
         "developer": "Google"
       },
       {
-        "rank": 20,
+        "rank": 21,
         "id": "544007664",
         "name": "YouTube",
         "developer": "Google"
-      },
-      {
-        "rank": 21,
-        "id": "592331499",
-        "name": "BeautyCam - 고화질 카메라 & 사진 편집",
-        "developer": "Meitu Technology Co., Ltd."
       },
       {
         "rank": 22,
@@ -3742,9 +3742,9 @@
       },
       {
         "rank": 23,
-        "id": "6745820631",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI"
+        "id": "592331499",
+        "name": "BeautyCam - 고화질 카메라 & 사진 편집",
+        "developer": "Meitu Technology Co., Ltd."
       },
       {
         "rank": 24,
@@ -3766,33 +3766,33 @@
       },
       {
         "rank": 27,
-        "id": "1431720653",
-        "name": "DJI Mimo",
-        "developer": "DJI"
+        "id": "6765649669",
+        "name": "N x N: 당신이 사랑한 순간들",
+        "developer": "Pepper Factory"
       },
       {
         "rank": 28,
-        "id": "6809392871",
-        "name": "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "developer": "Dongwoo Ha"
-      },
-      {
-        "rank": 29,
         "id": "904895538",
         "name": "하트포토메이커 - 하트사진 콜라주",
         "developer": "KANAME OHARA"
       },
       {
+        "rank": 29,
+        "id": "1431720653",
+        "name": "DJI Mimo",
+        "developer": "DJI"
+      },
+      {
         "rank": 30,
-        "id": "6817411411",
-        "name": "Higgsfield: AI Video and Image",
-        "developer": "Higgsfield, Inc."
+        "id": "6809392871",
+        "name": "For Reel 포릴 - 알아서 만드는 Vlog 영상",
+        "developer": "Dongwoo Ha"
       },
       {
         "rank": 31,
-        "id": "6765649669",
-        "name": "N x N: 당신이 사랑한 순간들",
-        "developer": "Pepper Factory"
+        "id": "6817411411",
+        "name": "Higgsfield: AI Video and Image",
+        "developer": "Higgsfield, Inc."
       },
       {
         "rank": 32,
@@ -3826,45 +3826,45 @@
       },
       {
         "rank": 37,
-        "id": "1509183009",
-        "name": "쑥쑥찰칵 - 아기 사진 공유, 사진 정리 육아앱",
-        "developer": "JEJEMEME Inc."
-      },
-      {
-        "rank": 38,
         "id": "1422471180",
         "name": "Dazz - 필름카메라 & 사진 편집",
         "developer": "DAZZ PTE. LTD."
       },
       {
-        "rank": 39,
+        "rank": 38,
         "id": "1644042837",
         "name": "Hypic - 고화질 카메라 & 자연스러운 AI 보정",
         "developer": "Bytedance Pte. Ltd"
       },
       {
-        "rank": 40,
+        "rank": 39,
         "id": "6469552837",
         "name": "Final Cut Camera",
         "developer": "Apple"
       },
       {
-        "rank": 41,
-        "id": "1115974495",
-        "name": "타임스탬프 - 인증샷 카메라, 하루로그",
-        "developer": "Artify Inc."
+        "rank": 40,
+        "id": "1509183009",
+        "name": "쑥쑥찰칵 - 아기 사진 공유, 사진 정리 육아앱",
+        "developer": "JEJEMEME Inc."
       },
       {
-        "rank": 42,
+        "rank": 41,
         "id": "6804954657",
         "name": "MoveShot - DanceFancam Editing",
         "developer": "Xiamen HongTianChuangShi Technology Co., Ltd."
       },
       {
+        "rank": 42,
+        "id": "6744095828",
+        "name": "Crsel: 2026 Recap, 콜라주 & 캐러셀",
+        "developer": "Crsel Sp. z o.o."
+      },
+      {
         "rank": 43,
-        "id": "664425773",
-        "name": "Canon PRINT",
-        "developer": "Canon Inc."
+        "id": "1115974495",
+        "name": "타임스탬프 - 인증샷 카메라, 하루로그",
+        "developer": "Artify Inc."
       },
       {
         "rank": 44,
@@ -3874,33 +3874,33 @@
       },
       {
         "rank": 45,
+        "id": "6756606000",
+        "name": "Miu Ai: Photo Video Generator",
+        "developer": "REZNOLD SYSTEMS LIMITED"
+      },
+      {
+        "rank": 46,
+        "id": "664425773",
+        "name": "Canon PRINT",
+        "developer": "Canon Inc."
+      },
+      {
+        "rank": 47,
         "id": "6749844980",
         "name": "Picchi",
         "developer": "Meitu Technology Co., Ltd."
       },
       {
-        "rank": 46,
+        "rank": 48,
         "id": "6739505769",
         "name": "Shardee 샤디 | mini vlog camera",
         "developer": "DIARO"
       },
       {
-        "rank": 47,
+        "rank": 49,
         "id": "409940537",
         "name": "찍스 – 대한민국 1등 사진인화",
         "developer": "Digital Photo Corp."
-      },
-      {
-        "rank": 48,
-        "id": "6744095828",
-        "name": "Crsel: 2026 Recap, 콜라주 & 캐러셀",
-        "developer": "Crsel Sp. z o.o."
-      },
-      {
-        "rank": 49,
-        "id": "6756606000",
-        "name": "Miu Ai: Photo Video Generator",
-        "developer": "REZNOLD SYSTEMS LIMITED"
       },
       {
         "rank": 50,
@@ -3934,45 +3934,45 @@
       },
       {
         "rank": 55,
-        "id": "1349015402",
-        "name": "SELPHY Photo Layout",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 56,
         "id": "6809805315",
         "name": "힉스필드 Video AI - Genjutsu",
         "developer": "Sandman Bedding LLC"
       },
       {
-        "rank": 57,
-        "id": "650377962",
-        "name": "VLC media player",
-        "developer": "VideoLAN"
-      },
-      {
-        "rank": 58,
+        "rank": 56,
         "id": "6851307022",
         "name": "Ome: TVideo Replies",
         "developer": "CADFAN PYM"
       },
       {
-        "rank": 59,
+        "rank": 57,
         "id": "587366035",
         "name": "Picsart 픽스아트 AI 사진 & 동영상 편집",
         "developer": "PicsArt, Inc."
       },
       {
-        "rank": 60,
-        "id": "692816867",
-        "name": "스냅스 - SNAPS",
-        "developer": "SNAPS"
-      },
-      {
-        "rank": 61,
+        "rank": 58,
         "id": "1060016122",
         "name": "퍼블로그 사진인화 포토북 굿즈제작 스티커 포토카드",
         "developer": "(주)아비즈"
+      },
+      {
+        "rank": 59,
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
+      },
+      {
+        "rank": 60,
+        "id": "1349015402",
+        "name": "SELPHY Photo Layout",
+        "developer": "Canon Inc."
+      },
+      {
+        "rank": 61,
+        "id": "692816867",
+        "name": "스냅스 - SNAPS",
+        "developer": "SNAPS"
       },
       {
         "rank": 62,
@@ -3982,21 +3982,21 @@
       },
       {
         "rank": 63,
-        "id": "6760838876",
-        "name": "올디 Oldi - Phone Camera",
-        "developer": "Sean Cho"
-      },
-      {
-        "rank": 64,
         "id": "6773551771",
         "name": "카메라 SE",
         "developer": "sangwoo song"
       },
       {
+        "rank": 64,
+        "id": "6760838876",
+        "name": "올디 Oldi - Phone Camera",
+        "developer": "Sean Cho"
+      },
+      {
         "rank": 65,
-        "id": "1555650275",
-        "name": "KODAK Photo Printer",
-        "developer": "Prinics Co., Ltd"
+        "id": "6791018828",
+        "name": "8FEED",
+        "developer": "XTLab"
       },
       {
         "rank": 66,
@@ -4006,15 +4006,15 @@
       },
       {
         "rank": 67,
-        "id": "1483868574",
-        "name": "증명사진 애플리케이션",
-        "developer": "siranet GK"
+        "id": "1289057196",
+        "name": "SCRL: 사진 콜라주 템플릿 & 스티커 어플",
+        "developer": "SCRL AB"
       },
       {
         "rank": 68,
-        "id": "1494276528",
-        "name": "Bebememo - 아기의 스마트 사진 앨범",
-        "developer": "Bebememo, Inc."
+        "id": "1555650275",
+        "name": "KODAK Photo Printer",
+        "developer": "Prinics Co., Ltd"
       },
       {
         "rank": 69,
@@ -4024,45 +4024,45 @@
       },
       {
         "rank": 70,
+        "id": "1494276528",
+        "name": "Bebememo - 아기의 스마트 사진 앨범",
+        "developer": "Bebememo, Inc."
+      },
+      {
+        "rank": 71,
+        "id": "1483868574",
+        "name": "증명사진 애플리케이션",
+        "developer": "siranet GK"
+      },
+      {
+        "rank": 72,
         "id": "439438619",
         "name": "Snapseed: 사진 편집기 & 카메라·감성 보정",
         "developer": "Google"
       },
       {
-        "rank": 71,
-        "id": "6791018828",
-        "name": "8FEED",
-        "developer": "XTLab"
-      },
-      {
-        "rank": 72,
-        "id": "1289057196",
-        "name": "SCRL: 사진 콜라주 템플릿 & 스티커 어플",
-        "developer": "SCRL AB"
-      },
-      {
         "rank": 73,
+        "id": "6753267167",
+        "name": "Nanaba AI 나나바 - AI 이미지 & 보정",
+        "developer": "Dongwon Ahn"
+      },
+      {
+        "rank": 74,
         "id": "1325756279",
         "name": "Prequelㆍ아바타 필터, 동영상편집 & 사진",
         "developer": "Prequel Inc."
       },
       {
-        "rank": 74,
-        "id": "6743162587",
-        "name": "ElevenLabs: AI Voice Generator",
-        "developer": "ElevenLabs, Inc."
-      },
-      {
         "rank": 75,
-        "id": "1551528149",
-        "name": "픽미 - 여권사진 운전면허증사진 증명사진어플",
-        "developer": "PICME"
+        "id": "1606800134",
+        "name": "Mult.dev Map Animations",
+        "developer": "Sergey Nikitin"
       },
       {
         "rank": 76,
-        "id": "1491299654",
-        "name": "Insta360",
-        "developer": "Insta360"
+        "id": "6743162587",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc."
       },
       {
         "rank": 77,
@@ -4072,9 +4072,9 @@
       },
       {
         "rank": 78,
-        "id": "6621190089",
-        "name": "타입캐스트 - AI 음성 제작",
-        "developer": "Neosapience, Inc."
+        "id": "1491299654",
+        "name": "Insta360",
+        "developer": "Insta360"
       },
       {
         "rank": 79,
@@ -4084,81 +4084,81 @@
       },
       {
         "rank": 80,
-        "id": "6477182657",
-        "name": "Leica LUX - 프로 수동 카메라",
-        "developer": "Leica Camera AG"
-      },
-      {
-        "rank": 81,
-        "id": "1606800134",
-        "name": "Mult.dev Map Animations",
-        "developer": "Sergey Nikitin"
-      },
-      {
-        "rank": 82,
-        "id": "1483410865",
-        "name": "VDIT 브이딧, AI 릴스, 쇼츠 영상 편집",
-        "developer": "ImgBase, Inc."
-      },
-      {
-        "rank": 83,
-        "id": "6756337410",
-        "name": "nana AI (나나 AI)",
-        "developer": "Tae jun Kim"
-      },
-      {
-        "rank": 84,
-        "id": "1573791613",
-        "name": "Fontmaker - Font Keyboard App",
-        "developer": "Sociaaal LLC"
-      },
-      {
-        "rank": 85,
-        "id": "6446071834",
-        "name": "타임마크: 신뢰의 타임스탬프 카메라（Timemark）",
-        "developer": "OCEAN GALAXY PTE. LTD."
-      },
-      {
-        "rank": 86,
-        "id": "1465035530",
-        "name": "[셀프증명] 여권사진,운전면허증사진,증명사진 만들기",
-        "developer": "Digital Photo Corp."
-      },
-      {
-        "rank": 87,
-        "id": "1343581380",
-        "name": "VN: 사진 및 동영상 편집기",
-        "developer": "Ubiquiti Labs, LLC"
-      },
-      {
-        "rank": 88,
-        "id": "6596737043",
-        "name": "Evoto 이보토 - 사진 편집 & AI 보정",
-        "developer": "TRUESIGHT PTE. LTD."
-      },
-      {
-        "rank": 89,
         "id": "6740760807",
         "name": "Kapi Cam - Y2K & CCD Camera",
         "developer": "TETRAS.AI HONGKONG CO., LIMITED"
       },
       {
-        "rank": 90,
+        "rank": 81,
+        "id": "6621190089",
+        "name": "타입캐스트 - AI 음성 제작",
+        "developer": "Neosapience, Inc."
+      },
+      {
+        "rank": 82,
+        "id": "1551528149",
+        "name": "픽미 - 여권사진 운전면허증사진 증명사진어플",
+        "developer": "PICME"
+      },
+      {
+        "rank": 83,
+        "id": "6477182657",
+        "name": "Leica LUX - 프로 수동 카메라",
+        "developer": "Leica Camera AG"
+      },
+      {
+        "rank": 84,
+        "id": "6756337410",
+        "name": "nana AI (나나 AI)",
+        "developer": "Tae jun Kim"
+      },
+      {
+        "rank": 85,
+        "id": "1483410865",
+        "name": "VDIT 브이딧, AI 릴스, 쇼츠 영상 편집",
+        "developer": "ImgBase, Inc."
+      },
+      {
+        "rank": 86,
+        "id": "1573791613",
+        "name": "Fontmaker - Font Keyboard App",
+        "developer": "Sociaaal LLC"
+      },
+      {
+        "rank": 87,
         "id": "1665024375",
         "name": "Runway: AI 동영상·이미지 생성",
         "developer": "runwayml"
       },
       {
-        "rank": 91,
+        "rank": 88,
+        "id": "1343581380",
+        "name": "VN: 사진 및 동영상 편집기",
+        "developer": "Ubiquiti Labs, LLC"
+      },
+      {
+        "rank": 89,
         "id": "1185459031",
         "name": "비디오 모자이크",
         "developer": "GIGABUBBLE INC."
       },
       {
+        "rank": 90,
+        "id": "1465035530",
+        "name": "[셀프증명] 여권사진,운전면허증사진,증명사진 만들기",
+        "developer": "Digital Photo Corp."
+      },
+      {
+        "rank": 91,
+        "id": "6596737043",
+        "name": "Evoto 이보토 - 사진 편집 & AI 보정",
+        "developer": "TRUESIGHT PTE. LTD."
+      },
+      {
         "rank": 92,
-        "id": "6478151677",
-        "name": "TikTok Studio",
-        "developer": "TikTok Ltd."
+        "id": "6446071834",
+        "name": "타임마크: 신뢰의 타임스탬프 카메라（Timemark）",
+        "developer": "OCEAN GALAXY PTE. LTD."
       },
       {
         "rank": 93,
@@ -4168,15 +4168,15 @@
       },
       {
         "rank": 94,
-        "id": "997362197",
-        "name": "InShot - Vlog 동영상 편집 어플",
-        "developer": "SHANTANU PTE. LTD."
+        "id": "6478151677",
+        "name": "TikTok Studio",
+        "developer": "TikTok Ltd."
       },
       {
         "rank": 95,
-        "id": "1455009060",
-        "name": "Photoroom(포토룸): AI 사진 & 동영상",
-        "developer": "Photoroom"
+        "id": "997362197",
+        "name": "InShot - Vlog 동영상 편집 어플",
+        "developer": "SHANTANU PTE. LTD."
       },
       {
         "rank": 96,
@@ -4186,9 +4186,9 @@
       },
       {
         "rank": 97,
-        "id": "6810174761",
-        "name": "타임스탬프 - 인증샷 카메라(시간 사진)",
-        "developer": "Quillstone Limited"
+        "id": "1455009060",
+        "name": "Photoroom(포토룸): AI 사진 & 동영상",
+        "developer": "Photoroom"
       },
       {
         "rank": 98,
@@ -4198,15 +4198,15 @@
       },
       {
         "rank": 99,
-        "id": "6753267167",
-        "name": "Nanaba AI 나나바 - AI 이미지 & 보정",
-        "developer": "Dongwon Ahn"
+        "id": "6810174761",
+        "name": "타임스탬프 - 인증샷 카메라(시간 사진)",
+        "developer": "Quillstone Limited"
       },
       {
         "rank": 100,
-        "id": "1398796436",
-        "name": "Ulike유라이크",
-        "developer": "Bytedance Pte. Ltd"
+        "id": "1580668065",
+        "name": "ism: Y2K 레트로 디카-CCD카메라",
+        "developer": "MWM"
       }
     ],
     "in": [
@@ -4218,21 +4218,21 @@
       },
       {
         "rank": 2,
-        "id": "389801252",
-        "name": "Instagram",
-        "developer": "Instagram, Inc."
-      },
-      {
-        "rank": 3,
         "id": "447188370",
         "name": "Snapchat: Chat with friends",
         "developer": "Snap, Inc."
       },
       {
+        "rank": 3,
+        "id": "389801252",
+        "name": "Instagram",
+        "developer": "Instagram, Inc."
+      },
+      {
         "rank": 4,
-        "id": "544007664",
-        "name": "YouTube",
-        "developer": "Google"
+        "id": "1343581380",
+        "name": "VN: Photo & Video Editor",
+        "developer": "Ubiquiti Labs, LLC"
       },
       {
         "rank": 5,
@@ -4242,9 +4242,9 @@
       },
       {
         "rank": 6,
-        "id": "1343581380",
-        "name": "VN: Photo & Video Editor",
-        "developer": "Ubiquiti Labs, LLC"
+        "id": "544007664",
+        "name": "YouTube",
+        "developer": "Google"
       },
       {
         "rank": 7,
@@ -4254,15 +4254,15 @@
       },
       {
         "rank": 8,
-        "id": "1503116917",
-        "name": "GPS Map Camera - Geotag Photo",
-        "developer": "SUSAMP INFOTECH"
-      },
-      {
-        "rank": 9,
         "id": "897446215",
         "name": "Canva: AI Video & Photo Editor",
         "developer": "Canva"
+      },
+      {
+        "rank": 9,
+        "id": "1503116917",
+        "name": "GPS Map Camera - Geotag Photo",
+        "developer": "SUSAMP INFOTECH"
       },
       {
         "rank": 10,
@@ -4278,15 +4278,15 @@
       },
       {
         "rank": 12,
-        "id": "650377962",
-        "name": "VLC media player",
-        "developer": "VideoLAN"
-      },
-      {
-        "rank": 13,
         "id": "6744095828",
         "name": "Crsel: 2026 Recap Maker",
         "developer": "Crsel Sp. z o.o."
+      },
+      {
+        "rank": 13,
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
       },
       {
         "rank": 14,
@@ -4350,45 +4350,45 @@
       },
       {
         "rank": 24,
-        "id": "1087803190",
-        "name": "Hik-Connect - for End user",
-        "developer": "Hangzhou Hikvision Digital Technology Co., Ltd."
-      },
-      {
-        "rank": 25,
         "id": "6743162587",
         "name": "ElevenLabs: AI Voice Generator",
         "developer": "ElevenLabs, Inc."
       },
       {
-        "rank": 26,
-        "id": "6745781406",
-        "name": "ReelMe: AI Photo & Video",
-        "developer": "TPC INVEST PTE.LTD"
-      },
-      {
-        "rank": 27,
-        "id": "6449580241",
-        "name": "Blackmagic Camera",
-        "developer": "Blackmagic Design Inc"
-      },
-      {
-        "rank": 28,
+        "rank": 25,
         "id": "439438619",
         "name": "Snapseed: Photo Editor, Camera",
         "developer": "Google"
       },
       {
-        "rank": 29,
-        "id": "6778246890",
-        "name": "Travel Map Animation : MapAnim",
-        "developer": "Shenzhen Tapyin Technology Co., Ltd"
+        "rank": 26,
+        "id": "1087803190",
+        "name": "Hik-Connect - for End user",
+        "developer": "Hangzhou Hikvision Digital Technology Co., Ltd."
       },
       {
-        "rank": 30,
+        "rank": 27,
+        "id": "6745781406",
+        "name": "ReelMe: AI Photo & Video",
+        "developer": "TPC INVEST PTE.LTD"
+      },
+      {
+        "rank": 28,
+        "id": "6449580241",
+        "name": "Blackmagic Camera",
+        "developer": "Blackmagic Design Inc"
+      },
+      {
+        "rank": 29,
         "id": "878783582",
         "name": "Lightroom Photo Editor & Video",
         "developer": "Adobe Inc."
+      },
+      {
+        "rank": 30,
+        "id": "6778246890",
+        "name": "Travel Map Animation : MapAnim",
+        "developer": "Shenzhen Tapyin Technology Co., Ltd"
       },
       {
         "rank": 31,
@@ -4434,9 +4434,9 @@
       },
       {
         "rank": 38,
-        "id": "6754926726",
-        "name": "OKEN Scanner - PDF Scanner",
-        "developer": "Premjibhai Makawana"
+        "id": "530957474",
+        "name": "Collage Maker - LiveCollage",
+        "developer": "VIDEO EDITOR PTE. LTD."
       },
       {
         "rank": 39,
@@ -4446,33 +4446,33 @@
       },
       {
         "rank": 40,
-        "id": "530957474",
-        "name": "Collage Maker - LiveCollage",
-        "developer": "VIDEO EDITOR PTE. LTD."
+        "id": "6754926726",
+        "name": "OKEN Scanner - PDF Scanner",
+        "developer": "Premjibhai Makawana"
       },
       {
         "rank": 41,
-        "id": "1019382747",
-        "name": "Filmora: AI Video Editor&Maker",
-        "developer": "Shenzhen Wondershare Software Co., Ltd"
-      },
-      {
-        "rank": 42,
-        "id": "6761900978",
-        "name": "All Video Saver & Player",
-        "developer": "Dabhade Jagannath"
-      },
-      {
-        "rank": 43,
         "id": "6831303968",
         "name": "Magic Share",
         "developer": "MOHALLA TECH PRIVATE LIMITED"
       },
       {
-        "rank": 44,
+        "rank": 42,
         "id": "6840095349",
         "name": "VidBreaker",
         "developer": "Sopraa Apps"
+      },
+      {
+        "rank": 43,
+        "id": "6761900978",
+        "name": "All Video Saver & Player",
+        "developer": "Dabhade Jagannath"
+      },
+      {
+        "rank": 44,
+        "id": "1019382747",
+        "name": "Filmora: AI Video Editor&Maker",
+        "developer": "Shenzhen Wondershare Software Co., Ltd"
       },
       {
         "rank": 45,
@@ -4482,15 +4482,15 @@
       },
       {
         "rank": 46,
-        "id": "664425773",
-        "name": "Canon PRINT",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 47,
         "id": "6824511324",
         "name": "VidMaker - Video Downloader",
         "developer": "TECH LOGIC HOST"
+      },
+      {
+        "rank": 47,
+        "id": "6469552837",
+        "name": "Final Cut Camera",
+        "developer": "Apple"
       },
       {
         "rank": 48,
@@ -4506,21 +4506,21 @@
       },
       {
         "rank": 50,
-        "id": "1388988209",
-        "name": "V380 Pro",
-        "developer": "Guangzhou Hongshi Information Technology Co., Ltd"
+        "id": "664425773",
+        "name": "Canon PRINT",
+        "developer": "Canon Inc."
       },
       {
         "rank": 51,
-        "id": "6469552837",
-        "name": "Final Cut Camera",
-        "developer": "Apple"
+        "id": "6749303003",
+        "name": "WayShot:Aesthetic Photo Editor",
+        "developer": "Romangic Lab LLC"
       },
       {
         "rank": 52,
-        "id": "1580668065",
-        "name": "ism: 90s Camera & Vintage",
-        "developer": "MWM"
+        "id": "1388988209",
+        "name": "V380 Pro",
+        "developer": "Guangzhou Hongshi Information Technology Co., Ltd"
       },
       {
         "rank": 53,
@@ -4530,9 +4530,9 @@
       },
       {
         "rank": 54,
-        "id": "1491299654",
-        "name": "Insta360",
-        "developer": "Insta360"
+        "id": "1580668065",
+        "name": "ism: 90s Camera & Vintage",
+        "developer": "MWM"
       },
       {
         "rank": 55,
@@ -4542,51 +4542,51 @@
       },
       {
         "rank": 56,
+        "id": "1491299654",
+        "name": "Insta360",
+        "developer": "Insta360"
+      },
+      {
+        "rank": 57,
+        "id": "6443709020",
+        "name": "Retro — Photos with Friends",
+        "developer": "Lone Palm Labs, Inc."
+      },
+      {
+        "rank": 58,
         "id": "904209370",
         "name": "B612 AI Photo&Video Editor",
         "developer": "SNOW Corporation"
       },
       {
-        "rank": 57,
-        "id": "6803406429",
-        "name": "Timestamp Camera - GPS, Date",
-        "developer": "Yikens Technology HK Limited"
-      },
-      {
-        "rank": 58,
+        "rank": 59,
         "id": "6451396274",
         "name": "VideoGPT - AI Video Generator",
         "developer": "ElevenThirteen LLC"
       },
       {
-        "rank": 59,
-        "id": "1476504378",
-        "name": "TravelBoast: My Journey Routes",
-        "developer": "ALEXSANDR KUZNETSOV"
-      },
-      {
         "rank": 60,
-        "id": "1634922491",
-        "name": "GPS Map Camera - Timestamp",
-        "developer": "Jatin Maniya"
-      },
-      {
-        "rank": 61,
         "id": "1538120666",
         "name": "Video Player - All in One",
         "developer": "Devkrushna Infotech Private Limited"
       },
       {
-        "rank": 62,
-        "id": "6784186488",
-        "name": "YT Create",
-        "developer": "Brijesh Bodariya"
-      },
-      {
-        "rank": 63,
+        "rank": 61,
         "id": "1450758150",
         "name": "Status Save",
         "developer": "AppCodism Technologies"
+      },
+      {
+        "rank": 62,
+        "id": "1476504378",
+        "name": "TravelBoast: My Journey Routes",
+        "developer": "ALEXSANDR KUZNETSOV"
+      },
+      {
+        "rank": 63,
+        "id": "6784186488",
+        "name": "YT Create",
+        "developer": "Brijesh Bodariya"
       },
       {
         "rank": 64,
@@ -4596,15 +4596,15 @@
       },
       {
         "rank": 65,
-        "id": "6749303003",
-        "name": "WayShot:Aesthetic Photo Editor",
-        "developer": "Romangic Lab LLC"
+        "id": "6803406429",
+        "name": "Timestamp Camera - GPS, Date",
+        "developer": "Yikens Technology HK Limited"
       },
       {
         "rank": 66,
-        "id": "6476969086",
-        "name": "Winkit - AI Video Enhancer",
-        "developer": "Starii Tech Pty Ltd"
+        "id": "6740760807",
+        "name": "Kapi Cam - Y2K & CCD Camera",
+        "developer": "TETRAS.AI HONGKONG CO., LIMITED"
       },
       {
         "rank": 67,
@@ -4614,129 +4614,129 @@
       },
       {
         "rank": 68,
-        "id": "6740760807",
-        "name": "Kapi Cam - Y2K & CCD Camera",
-        "developer": "TETRAS.AI HONGKONG CO., LIMITED"
+        "id": "6476969086",
+        "name": "Winkit - AI Video Enhancer",
+        "developer": "Starii Tech Pty Ltd"
       },
       {
         "rank": 69,
-        "id": "6462844561",
-        "name": "TravelAnimator: Journey Route",
-        "developer": "Lascade"
+        "id": "1634922491",
+        "name": "GPS Map Camera - Timestamp",
+        "developer": "Jatin Maniya"
       },
       {
         "rank": 70,
-        "id": "6758041184",
-        "name": "Dance AI - Video Generator",
-        "developer": "DeePix AI"
-      },
-      {
-        "rank": 71,
         "id": "6443517019",
         "name": "Reel Maker for Instagram・BEAT",
         "developer": "Onelight Apps CY Ltd"
       },
       {
+        "rank": 71,
+        "id": "6462844561",
+        "name": "TravelAnimator: Journey Route",
+        "developer": "Lascade"
+      },
+      {
         "rank": 72,
-        "id": "1477796092",
-        "name": "Epson Smart Panel",
-        "developer": "Seiko Epson Corporation"
-      },
-      {
-        "rank": 73,
-        "id": "6748702405",
-        "name": "Analogue – Film Camera",
-        "developer": "Cristian Teichner"
-      },
-      {
-        "rank": 74,
-        "id": "1552676381",
-        "name": "Prama Online",
-        "developer": "PRAMA INDIA PRIVATE LIMITED"
-      },
-      {
-        "rank": 75,
-        "id": "886947564",
-        "name": "EZVIZ",
-        "developer": "EZVIZ Inc."
-      },
-      {
-        "rank": 76,
-        "id": "6443709020",
-        "name": "Retro — Photos with Friends",
-        "developer": "Lone Palm Labs, Inc."
-      },
-      {
-        "rank": 77,
-        "id": "944097177",
-        "name": "Canon Camera Connect",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 78,
         "id": "6471394316",
         "name": "invideo: AI Video Editor",
         "developer": "Invideo Inc"
       },
       {
-        "rank": 79,
-        "id": "561350520",
-        "name": "GoPro Quik",
-        "developer": "GoPro, Inc."
+        "rank": 73,
+        "id": "886947564",
+        "name": "EZVIZ",
+        "developer": "EZVIZ Inc."
       },
       {
-        "rank": 80,
+        "rank": 74,
+        "id": "944097177",
+        "name": "Canon Camera Connect",
+        "developer": "Canon Inc."
+      },
+      {
+        "rank": 75,
         "id": "1609369954",
         "name": "KineMaster - AI Video Editor",
         "developer": "KineMaster Corporation"
       },
       {
-        "rank": 81,
-        "id": "6499191999",
-        "name": "AI Photo Editor, Remove Object",
-        "developer": "COOL SUMMER LIMITED"
+        "rank": 76,
+        "id": "1552676381",
+        "name": "Prama Online",
+        "developer": "PRAMA INDIA PRIVATE LIMITED"
       },
       {
-        "rank": 82,
-        "id": "326876192",
-        "name": "Epson iPrint",
+        "rank": 77,
+        "id": "6748702405",
+        "name": "Analogue – Film Camera",
+        "developer": "Cristian Teichner"
+      },
+      {
+        "rank": 78,
+        "id": "1477796092",
+        "name": "Epson Smart Panel",
         "developer": "Seiko Epson Corporation"
       },
       {
-        "rank": 83,
+        "rank": 79,
+        "id": "6758041184",
+        "name": "Dance AI - Video Generator",
+        "developer": "DeePix AI"
+      },
+      {
+        "rank": 80,
         "id": "1560999033",
         "name": "Zencastr",
         "developer": "Zencastr, Inc."
       },
       {
-        "rank": 84,
+        "rank": 81,
         "id": "6741019146",
         "name": "DiskDigger Photo Recovery.",
         "developer": "Goyani Bharatbhai"
       },
       {
+        "rank": 82,
+        "id": "6499191999",
+        "name": "AI Photo Editor, Remove Object",
+        "developer": "COOL SUMMER LIMITED"
+      },
+      {
+        "rank": 83,
+        "id": "1489145709",
+        "name": "Screen Recorder - V Recorder",
+        "developer": "VIDEOSHOW PTE. LTD."
+      },
+      {
+        "rank": 84,
+        "id": "561350520",
+        "name": "GoPro Quik",
+        "developer": "GoPro, Inc."
+      },
+      {
         "rank": 85,
-        "id": "6767143917",
-        "name": "Map GPS Camera : Geo Tagging",
-        "developer": "We Apps"
+        "id": "1630699647",
+        "name": "AirPlay Cast",
+        "developer": "Taro Aso"
       },
       {
         "rank": 86,
-        "id": "6790787452",
-        "name": "Scriptter",
-        "developer": "ALESSANDRO DA SILVA ALMEIDA"
-      },
-      {
-        "rank": 87,
         "id": "1570093460",
         "name": "OldRoll - Vintage Film Camera",
         "developer": "梓杰 张"
       },
       {
+        "rank": 87,
+        "id": "1018368216",
+        "name": "Cantina: AI Video & Characters",
+        "developer": "Cantina, Inc"
+      },
+      {
         "rank": 88,
-        "id": "1489145709",
-        "name": "Screen Recorder - V Recorder",
-        "developer": "VIDEOSHOW PTE. LTD."
+        "id": "326876192",
+        "name": "Epson iPrint",
+        "developer": "Seiko Epson Corporation"
       },
       {
         "rank": 89,
@@ -4746,45 +4746,45 @@
       },
       {
         "rank": 90,
-        "id": "1018368216",
-        "name": "Cantina: AI Video & Characters",
-        "developer": "Cantina, Inc"
+        "id": "6790787452",
+        "name": "Scriptter",
+        "developer": "ALESSANDRO DA SILVA ALMEIDA"
       },
       {
         "rank": 91,
-        "id": "1630699647",
-        "name": "AirPlay Cast",
-        "developer": "Taro Aso"
-      },
-      {
-        "rank": 92,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 93,
-        "id": "1181726139",
-        "name": "TrueCloud",
-        "developer": "Sagar Kabra"
-      },
-      {
-        "rank": 94,
         "id": "1325756279",
         "name": "Prequel: Photo & Video Filters",
         "developer": "Prequel Inc."
       },
       {
-        "rank": 95,
-        "id": "6800703325",
-        "name": "One More Please",
-        "developer": "SIP & SHIP STUDIO PTY LTD"
+        "rank": 92,
+        "id": "1393061654",
+        "name": "Tezza: Aesthetic Photo Editor",
+        "developer": "Tezza App LLC"
       },
       {
-        "rank": 96,
+        "rank": 93,
+        "id": "1460724055",
+        "name": "Carousel Collage: Layout Maker",
+        "developer": "Onelight Apps CY Ltd"
+      },
+      {
+        "rank": 94,
+        "id": "1459833443",
+        "name": "Alight Motion",
+        "developer": "BENDING SPOONS OPERATIONS SPA"
+      },
+      {
+        "rank": 95,
         "id": "6470311178",
         "name": "Video Saver : Video Downloader",
         "developer": "Himanshu Rupareliya"
+      },
+      {
+        "rank": 96,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
       },
       {
         "rank": 97,
@@ -4794,15 +4794,15 @@
       },
       {
         "rank": 98,
-        "id": "1459833443",
-        "name": "Alight Motion",
-        "developer": "BENDING SPOONS OPERATIONS SPA"
+        "id": "6767143917",
+        "name": "Map GPS Camera : Geo Tagging",
+        "developer": "We Apps"
       },
       {
         "rank": 99,
-        "id": "1460724055",
-        "name": "Carousel Collage: Layout Maker",
-        "developer": "Onelight Apps CY Ltd"
+        "id": "6800703325",
+        "name": "One More Please",
+        "developer": "SIP & SHIP STUDIO PTY LTD"
       }
     ],
     "id": [
@@ -4922,21 +4922,21 @@
       },
       {
         "rank": 20,
-        "id": "1503116917",
-        "name": "GPS Map Camera - Geotag Photo",
-        "developer": "SUSAMP INFOTECH"
-      },
-      {
-        "rank": 21,
         "id": "6745820631",
         "name": "Shots: Photo & Video Generator",
         "developer": "DeePix AI"
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "439438619",
         "name": "Snapseed: Photo Editor, Camera",
         "developer": "Google"
+      },
+      {
+        "rank": 22,
+        "id": "1503116917",
+        "name": "GPS Map Camera - Geotag Photo",
+        "developer": "SUSAMP INFOTECH"
       },
       {
         "rank": 23,
@@ -4958,27 +4958,27 @@
       },
       {
         "rank": 26,
+        "id": "6851307022",
+        "name": "Ome: TVideo Replies",
+        "developer": "CADFAN PYM"
+      },
+      {
+        "rank": 27,
         "id": "1592944220",
         "name": "FOTOYU",
         "developer": "PT. Super Giga Generasi"
       },
       {
-        "rank": 27,
+        "rank": 28,
         "id": "6775352847",
         "name": "RunCut: Run & Ride Video Maker",
         "developer": "LoiLabs Co., Ltd."
       },
       {
-        "rank": 28,
+        "rank": 29,
         "id": "6740468633",
         "name": "Timestamp Camera - Time & GPS",
         "developer": "Shaanxi Ruidebao Technology Co.,Ltd"
-      },
-      {
-        "rank": 29,
-        "id": "6851307022",
-        "name": "Ome: TVideo Replies",
-        "developer": "CADFAN PYM"
       },
       {
         "rank": 30,
@@ -5000,33 +5000,33 @@
       },
       {
         "rank": 33,
-        "id": "6739276631",
-        "name": "AI Catch: AI Video Generator",
-        "developer": "Prominent Fortune PTE. LTD"
-      },
-      {
-        "rank": 34,
-        "id": "6618119931",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD."
-      },
-      {
-        "rank": 35,
         "id": "888530356",
         "name": "YouTube Studio",
         "developer": "Google"
       },
       {
-        "rank": 36,
-        "id": "6803406429",
-        "name": "Timestamp Camera - GPS, Date",
-        "developer": "Yikens Technology HK Limited"
+        "rank": 34,
+        "id": "6739276631",
+        "name": "AI Catch: AI Video Generator",
+        "developer": "Prominent Fortune PTE. LTD"
       },
       {
-        "rank": 37,
+        "rank": 35,
         "id": "6744095828",
         "name": "Crsel: 2026 Recap Maker",
         "developer": "Crsel Sp. z o.o."
+      },
+      {
+        "rank": 36,
+        "id": "6618119931",
+        "name": "FaceAlly: AI Baby & Age Editor",
+        "developer": "Chengdu Dance Elephant Technology Co., LTD."
+      },
+      {
+        "rank": 37,
+        "id": "6803406429",
+        "name": "Timestamp Camera - GPS, Date",
+        "developer": "Yikens Technology HK Limited"
       },
       {
         "rank": 38,
@@ -5072,15 +5072,15 @@
       },
       {
         "rank": 45,
-        "id": "6449580241",
-        "name": "Blackmagic Camera",
-        "developer": "Blackmagic Design Inc"
-      },
-      {
-        "rank": 46,
         "id": "622434129",
         "name": "BeautyPlus-Selfie Photo Editor",
         "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
+      },
+      {
+        "rank": 46,
+        "id": "6449580241",
+        "name": "Blackmagic Camera",
+        "developer": "Blackmagic Design Inc"
       },
       {
         "rank": 47,
@@ -5126,15 +5126,15 @@
       },
       {
         "rank": 54,
-        "id": "6469987214",
-        "name": "Timestamp - GPS Map Camera",
-        "developer": "ZipoApps"
-      },
-      {
-        "rank": 55,
         "id": "1343581380",
         "name": "VN: Photo & Video Editor",
         "developer": "Ubiquiti Labs, LLC"
+      },
+      {
+        "rank": 55,
+        "id": "1476504378",
+        "name": "TravelBoast: My Journey Routes",
+        "developer": "ALEXSANDR KUZNETSOV"
       },
       {
         "rank": 56,
@@ -5150,9 +5150,9 @@
       },
       {
         "rank": 58,
-        "id": "1476504378",
-        "name": "TravelBoast: My Journey Routes",
-        "developer": "ALEXSANDR KUZNETSOV"
+        "id": "6469987214",
+        "name": "Timestamp - GPS Map Camera",
+        "developer": "ZipoApps"
       },
       {
         "rank": 59,
@@ -5162,9 +5162,9 @@
       },
       {
         "rank": 60,
-        "id": "6832453062",
-        "name": "AVANT CAMERA",
-        "developer": "Hayata Sato"
+        "id": "6446202561",
+        "name": "KICK - Live Streaming",
+        "developer": "Kick Streaming"
       },
       {
         "rank": 61,
@@ -5174,9 +5174,9 @@
       },
       {
         "rank": 62,
-        "id": "6761752130",
-        "name": "Kiva: AI Product Video & Ads",
-        "developer": "Artemis NovoCore Limited"
+        "id": "6832453062",
+        "name": "AVANT CAMERA",
+        "developer": "Hayata Sato"
       },
       {
         "rank": 63,
@@ -5186,21 +5186,21 @@
       },
       {
         "rank": 64,
-        "id": "1615744942",
-        "name": "Fomz - Vintage Analog Camera",
-        "developer": "Guangzhou Mengdong Information Technology Co., Ltd."
+        "id": "6761752130",
+        "name": "Kiva: AI Product Video & Ads",
+        "developer": "Artemis NovoCore Limited"
       },
       {
         "rank": 65,
-        "id": "6446202561",
-        "name": "KICK - Live Streaming",
-        "developer": "Kick Streaming"
-      },
-      {
-        "rank": 66,
         "id": "6757263162",
         "name": "PixelLab: Text Photo Editor",
         "developer": "App Holdings"
+      },
+      {
+        "rank": 66,
+        "id": "1615744942",
+        "name": "Fomz - Vintage Analog Camera",
+        "developer": "Guangzhou Mengdong Information Technology Co., Ltd."
       },
       {
         "rank": 67,
@@ -5216,15 +5216,15 @@
       },
       {
         "rank": 69,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 70,
         "id": "1460724055",
         "name": "Carousel Collage: Layout Maker",
         "developer": "Onelight Apps CY Ltd"
+      },
+      {
+        "rank": 70,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
       },
       {
         "rank": 71,
@@ -5234,39 +5234,39 @@
       },
       {
         "rank": 72,
-        "id": "1584095090",
-        "name": "2Camera Dual Camera Recorder",
-        "developer": "6X Studio LLC"
-      },
-      {
-        "rank": 73,
-        "id": "1671843069",
-        "name": "BeautyUp－Photo Face Slimmer",
-        "developer": "EXITEK LTD"
-      },
-      {
-        "rank": 74,
         "id": "588013838",
         "name": "VSCO: Photo Editor",
         "developer": "Visual Supply Company"
       },
       {
-        "rank": 75,
+        "rank": 73,
         "id": "1022267439",
         "name": "SNOW - AI Profile",
         "developer": "SNOW Corporation"
       },
       {
+        "rank": 74,
+        "id": "1671843069",
+        "name": "BeautyUp－Photo Face Slimmer",
+        "developer": "EXITEK LTD"
+      },
+      {
+        "rank": 75,
+        "id": "1584095090",
+        "name": "2Camera Dual Camera Recorder",
+        "developer": "6X Studio LLC"
+      },
+      {
         "rank": 76,
-        "id": "1625705080",
-        "name": "Collage Maker - Photo Editor",
-        "developer": "Shamble, Inc."
+        "id": "1251790681",
+        "name": "Likee - Video, Live, Chat",
+        "developer": "LIKEME PTE. LTD."
       },
       {
         "rank": 77,
-        "id": "6444719503",
-        "name": "PureStatus: ByeBye Blur Status",
-        "developer": "DamTech Designs"
+        "id": "1625705080",
+        "name": "Collage Maker - Photo Editor",
+        "developer": "Shamble, Inc."
       },
       {
         "rank": 78,
@@ -5276,27 +5276,27 @@
       },
       {
         "rank": 79,
-        "id": "913214324",
-        "name": "Shutterstock Contributor",
-        "developer": "Shutterstock Inc."
+        "id": "6444719503",
+        "name": "PureStatus: ByeBye Blur Status",
+        "developer": "DamTech Designs"
       },
       {
         "rank": 80,
-        "id": "1251790681",
-        "name": "Likee - Video, Live, Chat",
-        "developer": "LIKEME PTE. LTD."
-      },
-      {
-        "rank": 81,
         "id": "1547215938",
         "name": "Liit - Photo & Video Editor",
         "developer": "DAZZ PTE. LTD."
       },
       {
+        "rank": 81,
+        "id": "913214324",
+        "name": "Shutterstock Contributor",
+        "developer": "Shutterstock Inc."
+      },
+      {
         "rank": 82,
-        "id": "1638320348",
-        "name": "Muse: Reels Video Editor",
-        "developer": "Bigrowth"
+        "id": "6778246890",
+        "name": "Travel Map Animation : MapAnim",
+        "developer": "Shenzhen Tapyin Technology Co., Ltd"
       },
       {
         "rank": 83,
@@ -5306,21 +5306,21 @@
       },
       {
         "rank": 84,
+        "id": "1638320348",
+        "name": "Muse: Reels Video Editor",
+        "developer": "Bigrowth"
+      },
+      {
+        "rank": 85,
         "id": "1455009060",
         "name": "Photoroom: AI Photo & Video",
         "developer": "Photoroom"
       },
       {
-        "rank": 85,
+        "rank": 86,
         "id": "1230394683",
         "name": "Photo Retouch-Object Removal",
         "developer": "Shenzhen Tushi Technology Co.,Ltd"
-      },
-      {
-        "rank": 86,
-        "id": "6778246890",
-        "name": "Travel Map Animation : MapAnim",
-        "developer": "Shenzhen Tapyin Technology Co., Ltd"
       },
       {
         "rank": 87,
@@ -5330,51 +5330,51 @@
       },
       {
         "rank": 88,
-        "id": "6781184071",
-        "name": "ONEX – Video Library Player",
-        "developer": "HANXIANG YU"
-      },
-      {
-        "rank": 89,
-        "id": "6444693400",
-        "name": "cam720",
-        "developer": "Shenzhen Zhihuizai IOT Co., Ltd"
-      },
-      {
-        "rank": 90,
-        "id": "6836912010",
-        "name": "Prima: Pose Ideas & Camera",
-        "developer": "Access2 GmbH"
-      },
-      {
-        "rank": 91,
-        "id": "666575203",
-        "name": "GRIDS: Layout for Instagram",
-        "developer": "WONDER"
-      },
-      {
-        "rank": 92,
-        "id": "6814821237",
-        "name": "NeoFilm - Vintage Film Camera",
-        "developer": "Ahmad Sufyan Tsauri"
-      },
-      {
-        "rank": 93,
-        "id": "793063045",
-        "name": "FUJIFILM Camera Remote",
-        "developer": "FUJIFILM Corporation"
-      },
-      {
-        "rank": 94,
         "id": "1393061654",
         "name": "Tezza: Aesthetic Photo Editor",
         "developer": "Tezza App LLC"
       },
       {
-        "rank": 95,
+        "rank": 89,
+        "id": "6781184071",
+        "name": "ONEX – Video Library Player",
+        "developer": "HANXIANG YU"
+      },
+      {
+        "rank": 90,
+        "id": "1611282499",
+        "name": "SnapEdit: Photo Editor AI",
+        "developer": "SilverAI Joint Stock Company"
+      },
+      {
+        "rank": 91,
         "id": "1448103572",
         "name": "Presets for Lightroom - FLTR",
         "developer": "Onelight Apps CY Ltd"
+      },
+      {
+        "rank": 92,
+        "id": "666575203",
+        "name": "GRIDS: Layout for Instagram",
+        "developer": "WONDER"
+      },
+      {
+        "rank": 93,
+        "id": "6836912010",
+        "name": "Prima: Pose Ideas & Camera",
+        "developer": "Access2 GmbH"
+      },
+      {
+        "rank": 94,
+        "id": "793063045",
+        "name": "FUJIFILM Camera Remote",
+        "developer": "FUJIFILM Corporation"
+      },
+      {
+        "rank": 95,
+        "id": "6444693400",
+        "name": "cam720",
+        "developer": "Shenzhen Zhihuizai IOT Co., Ltd"
       },
       {
         "rank": 96,
@@ -5384,15 +5384,15 @@
       },
       {
         "rank": 97,
-        "id": "1634922491",
-        "name": "GPS Map Camera - Timestamp",
-        "developer": "Jatin Maniya"
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
       },
       {
         "rank": 98,
-        "id": "1611282499",
-        "name": "SnapEdit: Photo Editor AI",
-        "developer": "SilverAI Joint Stock Company"
+        "id": "489191124",
+        "name": "Sony | Imaging Edge Mobile",
+        "developer": "Sony Corporation"
       },
       {
         "rank": 99,
@@ -5402,9 +5402,9 @@
       },
       {
         "rank": 100,
-        "id": "489191124",
-        "name": "Sony | Imaging Edge Mobile",
-        "developer": "Sony Corporation"
+        "id": "6814821237",
+        "name": "NeoFilm - Vintage Film Camera",
+        "developer": "Ahmad Sufyan Tsauri"
       }
     ],
     "au": [
@@ -5458,15 +5458,15 @@
       },
       {
         "rank": 9,
-        "id": "6749303003",
-        "name": "WayShot:Aesthetic Photo Editor",
-        "developer": "Romangic Lab LLC"
-      },
-      {
-        "rank": 10,
         "id": "6745820631",
         "name": "Shots: Photo & Video Generator",
         "developer": "DeePix AI"
+      },
+      {
+        "rank": 10,
+        "id": "6749303003",
+        "name": "WayShot:Aesthetic Photo Editor",
+        "developer": "Romangic Lab LLC"
       },
       {
         "rank": 11,
@@ -5506,15 +5506,15 @@
       },
       {
         "rank": 17,
-        "id": "1479649251",
-        "name": "DJI Fly",
-        "developer": "DJI"
-      },
-      {
-        "rank": 18,
         "id": "587366035",
         "name": "Picsart AI Photo Editor, Video",
         "developer": "PicsArt, Inc."
+      },
+      {
+        "rank": 18,
+        "id": "1479649251",
+        "name": "DJI Fly",
+        "developer": "DJI"
       },
       {
         "rank": 19,
@@ -5524,15 +5524,15 @@
       },
       {
         "rank": 20,
-        "id": "944097177",
-        "name": "Canon Camera Connect",
-        "developer": "Canon Inc."
-      },
-      {
-        "rank": 21,
         "id": "878783582",
         "name": "Lightroom Photo Editor & Video",
         "developer": "Adobe Inc."
+      },
+      {
+        "rank": 21,
+        "id": "650377962",
+        "name": "VLC media player",
+        "developer": "VideoLAN"
       },
       {
         "rank": 22,
@@ -5542,27 +5542,27 @@
       },
       {
         "rank": 23,
-        "id": "650377962",
-        "name": "VLC media player",
-        "developer": "VideoLAN"
+        "id": "944097177",
+        "name": "Canon Camera Connect",
+        "developer": "Canon Inc."
       },
       {
         "rank": 24,
+        "id": "1343581380",
+        "name": "VN: Photo & Video Editor",
+        "developer": "Ubiquiti Labs, LLC"
+      },
+      {
+        "rank": 25,
         "id": "6744095828",
         "name": "Crsel: 2026 Recap Maker",
         "developer": "Crsel Sp. z o.o."
       },
       {
-        "rank": 25,
+        "rank": 26,
         "id": "1478853024",
         "name": "instax mini Link",
         "developer": "FUJIFILM Corporation"
-      },
-      {
-        "rank": 26,
-        "id": "1343581380",
-        "name": "VN: Photo & Video Editor",
-        "developer": "Ubiquiti Labs, LLC"
       },
       {
         "rank": 27,
@@ -5584,9 +5584,9 @@
       },
       {
         "rank": 30,
-        "id": "1438779037",
-        "name": "Skylight App",
-        "developer": "Skylight Frame"
+        "id": "460177396",
+        "name": "Twitch: Live Streaming",
+        "developer": "Twitch Interactive, Inc."
       },
       {
         "rank": 31,
@@ -5596,27 +5596,27 @@
       },
       {
         "rank": 32,
-        "id": "460177396",
-        "name": "Twitch: Live Streaming",
-        "developer": "Twitch Interactive, Inc."
+        "id": "1438779037",
+        "name": "Skylight App",
+        "developer": "Skylight Frame"
       },
       {
         "rank": 33,
+        "id": "1594288016",
+        "name": "Wink: Video Enhancer & Editor",
+        "developer": "Meitu Technology Co., Ltd."
+      },
+      {
+        "rank": 34,
         "id": "6449580241",
         "name": "Blackmagic Camera",
         "developer": "Blackmagic Design Inc"
       },
       {
-        "rank": 34,
+        "rank": 35,
         "id": "1149994032",
         "name": "Facetune: Video & Photo Editor",
         "developer": "Lightricks Ltd."
-      },
-      {
-        "rank": 35,
-        "id": "1594288016",
-        "name": "Wink: Video Enhancer & Editor",
-        "developer": "Meitu Technology Co., Ltd."
       },
       {
         "rank": 36,
@@ -5626,51 +5626,51 @@
       },
       {
         "rank": 37,
-        "id": "1477796092",
-        "name": "Epson Smart Panel",
-        "developer": "Seiko Epson Corporation"
-      },
-      {
-        "rank": 38,
         "id": "1580668065",
         "name": "ism: Vintage Cam & 90s Filter",
         "developer": "MWM"
       },
       {
-        "rank": 39,
-        "id": "1488127870",
-        "name": "Celebs - Celebrity Look Alike",
-        "developer": "Sociaaal LLC"
-      },
-      {
-        "rank": 40,
-        "id": "1497035087",
-        "name": "Kmart Photos",
-        "developer": "Kodak Alaris Inc."
-      },
-      {
-        "rank": 41,
-        "id": "1454762989",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD"
-      },
-      {
-        "rank": 42,
+        "rank": 38,
         "id": "6743162587",
         "name": "ElevenLabs: AI Voice Generator",
         "developer": "ElevenLabs, Inc."
       },
       {
+        "rank": 39,
+        "id": "1477796092",
+        "name": "Epson Smart Panel",
+        "developer": "Seiko Epson Corporation"
+      },
+      {
+        "rank": 40,
+        "id": "1488127870",
+        "name": "Celebs - Celebrity Look Alike",
+        "developer": "Sociaaal LLC"
+      },
+      {
+        "rank": 41,
+        "id": "997362197",
+        "name": "InShot - AI Video Editor",
+        "developer": "SHANTANU PTE. LTD."
+      },
+      {
+        "rank": 42,
+        "id": "1497035087",
+        "name": "Kmart Photos",
+        "developer": "Kodak Alaris Inc."
+      },
+      {
         "rank": 43,
-        "id": "1325756279",
-        "name": "Prequel: Photo Editor, Filters",
-        "developer": "Prequel Inc."
+        "id": "1454762989",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD"
       },
       {
         "rank": 44,
-        "id": "448639966",
-        "name": "PicCollage: Magic Photo Editor",
-        "developer": "Cardinal Blue"
+        "id": "1325756279",
+        "name": "Prequel: Photo Editor, Filters",
+        "developer": "Prequel Inc."
       },
       {
         "rank": 45,
@@ -5680,15 +5680,15 @@
       },
       {
         "rank": 46,
-        "id": "561350520",
-        "name": "GoPro Quik",
-        "developer": "GoPro, Inc."
+        "id": "448639966",
+        "name": "PicCollage: Magic Photo Editor",
+        "developer": "Cardinal Blue"
       },
       {
         "rank": 47,
-        "id": "997362197",
-        "name": "InShot - AI Video Editor",
-        "developer": "SHANTANU PTE. LTD."
+        "id": "561350520",
+        "name": "GoPro Quik",
+        "developer": "GoPro, Inc."
       },
       {
         "rank": 48,
@@ -5698,9 +5698,9 @@
       },
       {
         "rank": 49,
-        "id": "1349015402",
-        "name": "SELPHY Photo Layout",
-        "developer": "Canon Inc."
+        "id": "6478151677",
+        "name": "TikTok Studio",
+        "developer": "TikTok Ltd."
       },
       {
         "rank": 50,
@@ -5710,57 +5710,57 @@
       },
       {
         "rank": 51,
+        "id": "1349015402",
+        "name": "SELPHY Photo Layout",
+        "developer": "Canon Inc."
+      },
+      {
+        "rank": 52,
         "id": "1359161090",
         "name": "Journi Print: 5 min. Photobook",
         "developer": "Journi GmbH"
       },
       {
-        "rank": 52,
-        "id": "6478151677",
-        "name": "TikTok Studio",
-        "developer": "TikTok Ltd."
-      },
-      {
         "rank": 53,
-        "id": "6466298983",
-        "name": "Retake AI Face & Selfie Editor",
-        "developer": "CODEWAY TECHNOLOGIES - FZCO"
-      },
-      {
-        "rank": 54,
         "id": "6618119931",
         "name": "FaceAlly: AI Baby & Age Editor",
         "developer": "Chengdu Dance Elephant Technology Co., LTD."
       },
       {
+        "rank": 54,
+        "id": "6466298983",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO"
+      },
+      {
         "rank": 55,
+        "id": "416048305",
+        "name": "Meitu: AI Photo & Video Editor",
+        "developer": "Meitu Technology Co., Ltd."
+      },
+      {
+        "rank": 56,
         "id": "6447604690",
         "name": "AI Photo Video Editor, Enhance",
         "developer": "COOL SUMMER LIMITED"
       },
       {
-        "rank": 56,
+        "rank": 57,
         "id": "517539894",
         "name": "PhotoCircle",
         "developer": "PhotoCircle, Inc."
       },
       {
-        "rank": 57,
-        "id": "936799728",
-        "name": "Popsa | Print Your Photos",
-        "developer": "Popsa"
-      },
-      {
         "rank": 58,
-        "id": "6739957316",
-        "name": "Zoombo: AI Image&Video Editor",
-        "developer": "CoNext Limited"
+        "id": "6476327393",
+        "name": "YouTube Create: Video editor",
+        "developer": "Google"
       },
       {
         "rank": 59,
-        "id": "416048305",
-        "name": "Meitu: AI Photo & Video Editor",
-        "developer": "Meitu Technology Co., Ltd."
+        "id": "936799728",
+        "name": "Popsa | Print Your Photos",
+        "developer": "Popsa"
       },
       {
         "rank": 60,
@@ -5776,9 +5776,9 @@
       },
       {
         "rank": 62,
-        "id": "6476327393",
-        "name": "YouTube Create: Video editor",
-        "developer": "Google"
+        "id": "6739957316",
+        "name": "Zoombo: AI Image&Video Editor",
+        "developer": "CoNext Limited"
       },
       {
         "rank": 63,
@@ -5806,15 +5806,15 @@
       },
       {
         "rank": 67,
-        "id": "6763578186",
-        "name": "AI Trendy Photo Editor",
-        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
-      },
-      {
-        "rank": 68,
         "id": "6767802142",
         "name": "PixVerse Lite",
         "developer": "AIVORA PTE. LTD."
+      },
+      {
+        "rank": 68,
+        "id": "6763578186",
+        "name": "AI Trendy Photo Editor",
+        "developer": "MOR TOSBAA MOBIL COZUMLER ANONIM"
       },
       {
         "rank": 69,
@@ -5842,15 +5842,15 @@
       },
       {
         "rank": 73,
-        "id": "6785147120",
-        "name": "Nola: Photo Collage Maker",
-        "developer": "Bigrowth Ltd."
-      },
-      {
-        "rank": 74,
         "id": "6446202561",
         "name": "KICK - Live Streaming",
         "developer": "Kick Streaming"
+      },
+      {
+        "rank": 74,
+        "id": "6785147120",
+        "name": "Nola: Photo Collage Maker",
+        "developer": "Bigrowth Ltd."
       },
       {
         "rank": 75,
@@ -5860,39 +5860,39 @@
       },
       {
         "rank": 76,
-        "id": "1665024375",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml"
+        "id": "6761681524",
+        "name": "Squeeze - Video Compressor",
+        "developer": "Milad Atef"
       },
       {
         "rank": 77,
-        "id": "1586089681",
-        "name": "FUJIFILM XApp",
-        "developer": "FUJIFILM Corporation"
-      },
-      {
-        "rank": 78,
         "id": "6742757464",
         "name": "Adobe Premiere: Video Editor",
         "developer": "Adobe Inc."
       },
       {
-        "rank": 79,
-        "id": "886947564",
-        "name": "EZVIZ",
-        "developer": "EZVIZ Inc."
+        "rank": 78,
+        "id": "1665024375",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml"
       },
       {
-        "rank": 80,
+        "rank": 79,
         "id": "409838725",
         "name": "Splice - Video Editor & Maker",
         "developer": "BENDING SPOONS OPERATIONS SPA"
       },
       {
+        "rank": 80,
+        "id": "1586089681",
+        "name": "FUJIFILM XApp",
+        "developer": "FUJIFILM Corporation"
+      },
+      {
         "rank": 81,
-        "id": "1518008441",
-        "name": "Medal - Game Clipping",
-        "developer": "Medal B.V."
+        "id": "886947564",
+        "name": "EZVIZ",
+        "developer": "EZVIZ Inc."
       },
       {
         "rank": 82,
@@ -5902,75 +5902,75 @@
       },
       {
         "rank": 83,
-        "id": "6751760948",
-        "name": "Atlas Photo – Photo Companion",
-        "developer": "Ensemble Technologies Incorporated"
+        "id": "1518008441",
+        "name": "Medal - Game Clipping",
+        "developer": "Medal B.V."
       },
       {
         "rank": 84,
-        "id": "1578325069",
-        "name": "Setty: Photo Editor & Filters",
-        "developer": "Midtone LLC"
-      },
-      {
-        "rank": 85,
         "id": "6479585500",
         "name": "GoPhoto:AI Photo/Video Creator",
         "developer": "AIX Studio"
       },
       {
-        "rank": 86,
-        "id": "998411110",
-        "name": "Airbrush: Face Photo Editor",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
-      },
-      {
-        "rank": 87,
+        "rank": 85,
         "id": "6782184354",
         "name": "PromoCut: AI Video Editor",
         "developer": "PromoCut LLC"
       },
       {
-        "rank": 88,
-        "id": "530957474",
-        "name": "Collage Maker - LiveCollage",
-        "developer": "VIDEO EDITOR PTE. LTD."
+        "rank": 86,
+        "id": "6751760948",
+        "name": "Atlas Photo – Photo Companion",
+        "developer": "Ensemble Technologies Incorporated"
       },
       {
-        "rank": 89,
+        "rank": 87,
         "id": "6786117030",
         "name": "SuperZoom: Camera HD Clear",
         "developer": "REFIS"
       },
       {
+        "rank": 88,
+        "id": "1578325069",
+        "name": "Setty: Photo Editor & Filters",
+        "developer": "Midtone LLC"
+      },
+      {
+        "rank": 89,
+        "id": "998411110",
+        "name": "Airbrush: Face Photo Editor",
+        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
+      },
+      {
         "rank": 90,
+        "id": "530957474",
+        "name": "Collage Maker - LiveCollage",
+        "developer": "VIDEO EDITOR PTE. LTD."
+      },
+      {
+        "rank": 91,
         "id": "1671843069",
         "name": "BeautyUp－AI Face Editor",
         "developer": "EXITEK LTD"
       },
       {
-        "rank": 91,
+        "rank": 92,
         "id": "6447152460",
         "name": "Motion Track: Stabilise Video",
         "developer": "Morning Avocado LLC"
       },
       {
-        "rank": 92,
+        "rank": 93,
         "id": "834494217",
         "name": "TV Cast for LG webOS",
         "developer": "Kraus und Karnath GbR 2Kit Consulting"
       },
       {
-        "rank": 93,
+        "rank": 94,
         "id": "1489090807",
         "name": "Viidure",
         "developer": "Shenzhen Xiaozhen Technology Co.,Ltd."
-      },
-      {
-        "rank": 94,
-        "id": "840110184",
-        "name": "Timestamp Camera Basic",
-        "developer": "玉彬 陈"
       },
       {
         "rank": 95,
@@ -5980,33 +5980,33 @@
       },
       {
         "rank": 96,
+        "id": "840110184",
+        "name": "Timestamp Camera Basic",
+        "developer": "玉彬 陈"
+      },
+      {
+        "rank": 97,
         "id": "6761751034",
         "name": "DanceHit: AI Dance Generator",
         "developer": "SCALEUP YAZILIM HIZMETLERI"
       },
       {
-        "rank": 97,
-        "id": "6761681524",
-        "name": "Squeeze - Video Compressor",
-        "developer": "Milad Atef"
-      },
-      {
         "rank": 98,
-        "id": "6799978162",
-        "name": "Empose: Aesthetic Poses",
-        "developer": "Hakan Bayindir"
-      },
-      {
-        "rank": 99,
-        "id": "6457366208",
-        "name": "Esti: Vintage Camera Filters",
-        "developer": "Prequel Inc."
-      },
-      {
-        "rank": 100,
         "id": "1598997500",
         "name": "Video Lite",
         "developer": "Video Lite, Inc."
+      },
+      {
+        "rank": 99,
+        "id": "1470373330",
+        "name": "Remini - AI Photo Editor",
+        "developer": "BENDING SPOONS OPERATIONS SPA"
+      },
+      {
+        "rank": 100,
+        "id": "6457366208",
+        "name": "Esti: Vintage Camera Filters",
+        "developer": "Prequel Inc."
       }
     ]
   }
