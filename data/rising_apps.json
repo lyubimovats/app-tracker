@@ -1,743 +1,551 @@
 {
   "rising": [
     {
-      "country": "BR",
-      "name": "Remini - Realçador de Fotos IA",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 75,
-      "curr_rank": 37,
-      "delta": 38
-    },
-    {
-      "country": "BR",
-      "name": "FaceApp: Editor facial ideal",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 65,
-      "curr_rank": 30,
-      "delta": 35
-    },
-    {
-      "country": "US",
-      "name": "AI Catch: AI Video Generator",
-      "developer": "Prominent Fortune PTE. LTD",
-      "prev_rank": 76,
-      "curr_rank": 42,
-      "delta": 34
-    },
-    {
-      "country": "DE",
-      "name": "FaceApp: Gesichtsbearbeitung",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 73,
-      "curr_rank": 44,
-      "delta": 29
-    },
-    {
-      "country": "US",
-      "name": "Esti: Aesthetic Photo Editor",
-      "developer": "Prequel Inc.",
-      "prev_rank": 53,
-      "curr_rank": 26,
+      "country": "AU",
+      "name": "Retake AI Face & Selfie Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 68,
+      "curr_rank": 41,
       "delta": 27
     },
     {
-      "country": "JP",
-      "name": "Animator: 写真が動く！AI動画メーカー",
-      "developer": "Shenzhen RenRenLian Technology Co., Ltd.",
-      "prev_rank": 79,
-      "curr_rank": 53,
-      "delta": 26
-    },
-    {
-      "country": "US",
-      "name": "Collage Maker - LiveCollage AI",
-      "developer": "VIDEO EDITOR PTE. LTD.",
-      "prev_rank": 100,
-      "curr_rank": 75,
-      "delta": 25
-    },
-    {
-      "country": "FR",
-      "name": "Éditeur photo AI, Renforceur",
-      "developer": "COOL SUMMER LIMITED",
-      "prev_rank": 66,
-      "curr_rank": 42,
+      "country": "BR",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 80,
+      "curr_rank": 56,
       "delta": 24
     },
     {
-      "country": "AU",
-      "name": "Vids AI - Reels Video Editor",
-      "developer": "Viral Vision Ltd.",
-      "prev_rank": 81,
-      "curr_rank": 58,
-      "delta": 23
+      "country": "IN",
+      "name": "Photogenik: Pose & Photo Coach",
+      "developer": "Photogenik Inc.",
+      "prev_rank": 67,
+      "curr_rank": 43,
+      "delta": 24
     },
     {
-      "country": "US",
-      "name": "GoPhoto:AI Photo & Video Maker",
-      "developer": "AIX Studio",
-      "prev_rank": 74,
-      "curr_rank": 52,
-      "delta": 22
+      "country": "KR",
+      "name": "Posera: 사진 포즈 가이드 카메라",
+      "developer": "Homer Street Labs Inc.",
+      "prev_rank": 50,
+      "curr_rank": 30,
+      "delta": 20
     },
     {
-      "country": "BR",
-      "name": "Meitu - Editor de Foto e Vídeo",
-      "developer": "Meitu Technology Co., Ltd.",
-      "prev_rank": 57,
-      "curr_rank": 35,
-      "delta": 22
-    },
-    {
-      "country": "JP",
-      "name": "PixAI - Anime Art Generator",
-      "developer": "Dzhulija Belezhkova",
-      "prev_rank": 78,
-      "curr_rank": 56,
-      "delta": 22
-    },
-    {
-      "country": "DE",
-      "name": "Facetune: KI Foto Video Editor",
-      "developer": "Lightricks Ltd.",
-      "prev_rank": 66,
-      "curr_rank": 47,
+      "country": "GB",
+      "name": "Cantina: AI Video & Characters",
+      "developer": "Cantina, Inc",
+      "prev_rank": 56,
+      "curr_rank": 37,
       "delta": 19
     },
     {
       "country": "FR",
-      "name": "FaceApp: Editor facial idéal",
-      "developer": "FaceApp Technology Limited",
-      "prev_rank": 77,
-      "curr_rank": 59,
+      "name": "Higgsfield: AI Video and Image",
+      "developer": "Higgsfield, Inc.",
+      "prev_rank": 89,
+      "curr_rank": 71,
       "delta": 18
     },
     {
-      "country": "ID",
-      "name": "SNOW - AI Profile",
-      "developer": "SNOW Corporation",
-      "prev_rank": 80,
-      "curr_rank": 63,
+      "country": "BR",
+      "name": "Retake AI: Editor de Fotos",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 71,
+      "curr_rank": 54,
       "delta": 17
     },
     {
       "country": "GB",
-      "name": "GoPhoto:AI Photo & Video Maker",
-      "developer": "AIX Studio",
-      "prev_rank": 87,
-      "curr_rank": 71,
+      "name": "Higgsfield: AI Video and Image",
+      "developer": "Higgsfield, Inc.",
+      "prev_rank": 85,
+      "curr_rank": 69,
       "delta": 16
     },
     {
-      "country": "IN",
-      "name": "Cantina: AI Video & Characters",
-      "developer": "Cantina, Inc",
-      "prev_rank": 74,
-      "curr_rank": 59,
-      "delta": 15
+      "country": "DE",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 42,
+      "curr_rank": 26,
+      "delta": 16
     },
     {
-      "country": "ID",
-      "name": "Kiva: AI Product Video & Ads",
-      "developer": "Artemis NovoCore Limited",
-      "prev_rank": 69,
-      "curr_rank": 54,
-      "delta": 15
-    },
-    {
-      "country": "US",
-      "name": "Prequel: Photo & Video Editor",
-      "developer": "Prequel Inc.",
-      "prev_rank": 70,
-      "curr_rank": 56,
-      "delta": 14
+      "country": "AU",
+      "name": "Runway: AI Image & Video",
+      "developer": "runwayml",
+      "prev_rank": 92,
+      "curr_rank": 76,
+      "delta": 16
     },
     {
       "country": "US",
-      "name": "Citrus 1 Tap Photo Enhancer AI",
-      "developer": "Wemagine.ai LLP",
-      "prev_rank": 94,
-      "curr_rank": 80,
-      "delta": 14
+      "name": "AI Photo Generator: ARTA",
+      "developer": "AIBY",
+      "prev_rank": 67,
+      "curr_rank": 52,
+      "delta": 15
     },
     {
       "country": "DE",
-      "name": "Mosaik+ Unschärfe Foto",
-      "developer": "Shiho Sadamizu",
-      "prev_rank": 81,
-      "curr_rank": 67,
+      "name": "Cantina: AI Video & Characters",
+      "developer": "Cantina, Inc",
+      "prev_rank": 87,
+      "curr_rank": 72,
+      "delta": 15
+    },
+    {
+      "country": "GB",
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 54,
+      "curr_rank": 40,
       "delta": 14
-    },
-    {
-      "country": "JP",
-      "name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "prev_rank": 25,
-      "curr_rank": 11,
-      "delta": 14
-    },
-    {
-      "country": "US",
-      "name": "PicCollage: Magic Photo Editor",
-      "developer": "Cardinal Blue",
-      "prev_rank": 50,
-      "curr_rank": 37,
-      "delta": 13
-    },
-    {
-      "country": "US",
-      "name": "AI Photo Video Editor, Enhance",
-      "developer": "COOL SUMMER LIMITED",
-      "prev_rank": 67,
-      "curr_rank": 54,
-      "delta": 13
     },
     {
       "country": "FR",
-      "name": "AI Catch: Générateur vidéo IA",
-      "developer": "Prominent Fortune PTE. LTD",
-      "prev_rank": 42,
-      "curr_rank": 29,
+      "name": "ElevenLabs: AI Voice Generator",
+      "developer": "ElevenLabs, Inc.",
+      "prev_rank": 49,
+      "curr_rank": 35,
+      "delta": 14
+    },
+    {
+      "country": "AU",
+      "name": "Setty: Photo Editor & Filters",
+      "developer": "Midtone LLC",
+      "prev_rank": 89,
+      "curr_rank": 75,
+      "delta": 14
+    },
+    {
+      "country": "US",
+      "name": "Drma: AI Short Drama Maker",
+      "developer": "Video AI Generator",
+      "prev_rank": 69,
+      "curr_rank": 56,
+      "delta": 13
+    },
+    {
+      "country": "DE",
+      "name": "Pollo AI: KI-Video & KI-Bilder",
+      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+      "prev_rank": 58,
+      "curr_rank": 45,
+      "delta": 13
+    },
+    {
+      "country": "DE",
+      "name": "Vids AI - Reels Video Editor",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 73,
+      "curr_rank": 60,
       "delta": 13
     },
     {
       "country": "BR",
-      "name": "Facetune: Editor de fotos IA",
-      "developer": "Lightricks Ltd.",
-      "prev_rank": 26,
-      "curr_rank": 13,
+      "name": "Criador de Video IA - Vimo AI",
+      "developer": "Mobile Ocean",
+      "prev_rank": 72,
+      "curr_rank": 59,
       "delta": 13
     },
     {
       "country": "BR",
       "name": "Fotura: AI PhotoKit",
       "developer": "Thanh Nguyen Duy",
-      "prev_rank": 91,
+      "prev_rank": 78,
+      "curr_rank": 65,
+      "delta": 13
+    },
+    {
+      "country": "US",
+      "name": "DanceHit: AI Dance Generator",
+      "developer": "SCALEUP YAZILIM HIZMETLERI",
+      "prev_rank": 48,
+      "curr_rank": 36,
+      "delta": 12
+    },
+    {
+      "country": "US",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 74,
+      "curr_rank": 62,
+      "delta": 12
+    },
+    {
+      "country": "BR",
+      "name": "Instories: AI Fotos & Videos",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 90,
       "curr_rank": 78,
-      "delta": 13
+      "delta": 12
     },
     {
-      "country": "IN",
-      "name": "AirPlay Cast",
-      "developer": "Taro Aso",
+      "country": "AU",
+      "name": "BeautyUp－AI Face Editor",
+      "developer": "EXITEK LTD",
       "prev_rank": 85,
-      "curr_rank": 72,
-      "delta": 13
-    },
-    {
-      "country": "AU",
-      "name": "Facetune: Video & Photo Editor",
-      "developer": "Lightricks Ltd.",
-      "prev_rank": 39,
-      "curr_rank": 26,
-      "delta": 13
-    },
-    {
-      "country": "GB",
-      "name": "Facetune: Video & Photo Editor",
-      "developer": "Lightricks Ltd.",
-      "prev_rank": 44,
-      "curr_rank": 32,
+      "curr_rank": 73,
       "delta": 12
     },
     {
-      "country": "GB",
-      "name": "Airbrush: Face Photo Editor",
-      "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-      "prev_rank": 65,
-      "curr_rank": 53,
-      "delta": 12
-    },
-    {
-      "country": "GB",
-      "name": "Photoroom: AI Photo & Video",
-      "developer": "Photoroom",
-      "prev_rank": 88,
-      "curr_rank": 76,
-      "delta": 12
-    },
-    {
-      "country": "IN",
-      "name": "B612 AI Photo&Video Editor",
-      "developer": "SNOW Corporation",
-      "prev_rank": 61,
-      "curr_rank": 49,
-      "delta": 12
-    },
-    {
-      "country": "AU",
-      "name": "PromoCut: AI Video Editor",
-      "developer": "PromoCut LLC",
-      "prev_rank": 94,
+      "country": "US",
+      "name": "Glowify - AI Hairstyle Try On",
+      "developer": "Flarial Interactive",
+      "prev_rank": 93,
       "curr_rank": 82,
-      "delta": 12
-    },
-    {
-      "country": "GB",
-      "name": "Runway: AI Image & Video",
-      "developer": "runwayml",
-      "prev_rank": 80,
-      "curr_rank": 69,
       "delta": 11
     },
     {
-      "country": "DE",
-      "name": "Mosaik&Gesicht verpixeln/blur",
-      "developer": "GIGABUBBLE INC.",
-      "prev_rank": 49,
-      "curr_rank": 38,
+      "country": "GB",
+      "name": "Retake AI: Face & Photo Editor",
+      "developer": "CODEWAY TECHNOLOGIES - FZCO",
+      "prev_rank": 72,
+      "curr_rank": 61,
+      "delta": 11
+    },
+    {
+      "country": "ID",
+      "name": "Empose: Aesthetic Poses",
+      "developer": "Hakan Bayindir",
+      "prev_rank": 72,
+      "curr_rank": 61,
       "delta": 11
     },
     {
       "country": "AU",
       "name": "Cantina: AI Video & Characters",
       "developer": "Cantina, Inc",
-      "prev_rank": 87,
-      "curr_rank": 76,
+      "prev_rank": 76,
+      "curr_rank": 65,
       "delta": 11
     },
     {
       "country": "US",
-      "name": "FaceAlly: AI Baby & Age Editor",
-      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-      "prev_rank": 23,
-      "curr_rank": 13,
-      "delta": 10
-    },
-    {
-      "country": "US",
-      "name": "Templify・AI Video & Reel Maker",
-      "developer": "Templify Media, Inc.",
-      "prev_rank": 43,
-      "curr_rank": 33,
-      "delta": 10
-    },
-    {
-      "country": "US",
-      "name": "Pollo AI: AI Video & Image",
-      "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
-      "prev_rank": 97,
-      "curr_rank": 87,
-      "delta": 10
-    },
-    {
-      "country": "GB",
-      "name": "FaceAlly: AI Baby & Age Editor",
-      "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-      "prev_rank": 32,
-      "curr_rank": 22,
-      "delta": 10
-    },
-    {
-      "country": "FR",
-      "name": "AirPlay Cast",
-      "developer": "Taro Aso",
+      "name": "VideoGPT - AI Video Generator",
+      "developer": "ElevenThirteen LLC",
       "prev_rank": 88,
       "curr_rank": 78,
       "delta": 10
     },
     {
-      "country": "ID",
-      "name": "Instories: AI Photo & Video",
-      "developer": "Ylee Studio LTD",
-      "prev_rank": 38,
-      "curr_rank": 28,
-      "delta": 10
-    },
-    {
-      "country": "ID",
-      "name": "Muse: Reels Video Editor",
-      "developer": "Bigrowth",
+      "country": "GB",
+      "name": "PromoCut: AI Video Editor",
+      "developer": "PromoCut LLC",
       "prev_rank": 75,
       "curr_rank": 65,
       "delta": 10
     },
     {
+      "country": "GB",
+      "name": "Vids AI - Reels Video Editor",
+      "developer": "Viral Vision Ltd.",
+      "prev_rank": 84,
+      "curr_rank": 74,
+      "delta": 10
+    },
+    {
       "country": "AU",
-      "name": "Remini - AI Photo Editor",
-      "developer": "BENDING SPOONS OPERATIONS SPA",
-      "prev_rank": 100,
-      "curr_rank": 90,
+      "name": "Prequel: Photo Editor, Filters",
+      "developer": "Prequel Inc.",
+      "prev_rank": 33,
+      "curr_rank": 23,
+      "delta": 10
+    },
+    {
+      "country": "AU",
+      "name": "Instories: AI Photo & Video",
+      "developer": "Ylee Studio LTD",
+      "prev_rank": 41,
+      "curr_rank": 31,
       "delta": 10
     }
   ],
   "by_country": {
+    "AU": [
+      {
+        "country": "AU",
+        "name": "Retake AI Face & Selfie Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 68,
+        "curr_rank": 41,
+        "delta": 27
+      },
+      {
+        "country": "AU",
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml",
+        "prev_rank": 92,
+        "curr_rank": 76,
+        "delta": 16
+      },
+      {
+        "country": "AU",
+        "name": "Setty: Photo Editor & Filters",
+        "developer": "Midtone LLC",
+        "prev_rank": 89,
+        "curr_rank": 75,
+        "delta": 14
+      },
+      {
+        "country": "AU",
+        "name": "BeautyUp－AI Face Editor",
+        "developer": "EXITEK LTD",
+        "prev_rank": 85,
+        "curr_rank": 73,
+        "delta": 12
+      },
+      {
+        "country": "AU",
+        "name": "Cantina: AI Video & Characters",
+        "developer": "Cantina, Inc",
+        "prev_rank": 76,
+        "curr_rank": 65,
+        "delta": 11
+      },
+      {
+        "country": "AU",
+        "name": "Prequel: Photo Editor, Filters",
+        "developer": "Prequel Inc.",
+        "prev_rank": 33,
+        "curr_rank": 23,
+        "delta": 10
+      },
+      {
+        "country": "AU",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 41,
+        "curr_rank": 31,
+        "delta": 10
+      }
+    ],
     "BR": [
       {
         "country": "BR",
-        "name": "Remini - Realçador de Fotos IA",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 75,
-        "curr_rank": 37,
-        "delta": 38
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 80,
+        "curr_rank": 56,
+        "delta": 24
       },
       {
         "country": "BR",
-        "name": "FaceApp: Editor facial ideal",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 65,
-        "curr_rank": 30,
-        "delta": 35
+        "name": "Retake AI: Editor de Fotos",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 71,
+        "curr_rank": 54,
+        "delta": 17
       },
       {
         "country": "BR",
-        "name": "Meitu - Editor de Foto e Vídeo",
-        "developer": "Meitu Technology Co., Ltd.",
-        "prev_rank": 57,
-        "curr_rank": 35,
-        "delta": 22
-      },
-      {
-        "country": "BR",
-        "name": "Facetune: Editor de fotos IA",
-        "developer": "Lightricks Ltd.",
-        "prev_rank": 26,
-        "curr_rank": 13,
+        "name": "Criador de Video IA - Vimo AI",
+        "developer": "Mobile Ocean",
+        "prev_rank": 72,
+        "curr_rank": 59,
         "delta": 13
       },
       {
         "country": "BR",
         "name": "Fotura: AI PhotoKit",
         "developer": "Thanh Nguyen Duy",
-        "prev_rank": 91,
+        "prev_rank": 78,
+        "curr_rank": 65,
+        "delta": 13
+      },
+      {
+        "country": "BR",
+        "name": "Instories: AI Fotos & Videos",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 90,
         "curr_rank": 78,
+        "delta": 12
+      }
+    ],
+    "IN": [
+      {
+        "country": "IN",
+        "name": "Photogenik: Pose & Photo Coach",
+        "developer": "Photogenik Inc.",
+        "prev_rank": 67,
+        "curr_rank": 43,
+        "delta": 24
+      }
+    ],
+    "KR": [
+      {
+        "country": "KR",
+        "name": "Posera: 사진 포즈 가이드 카메라",
+        "developer": "Homer Street Labs Inc.",
+        "prev_rank": 50,
+        "curr_rank": 30,
+        "delta": 20
+      }
+    ],
+    "GB": [
+      {
+        "country": "GB",
+        "name": "Cantina: AI Video & Characters",
+        "developer": "Cantina, Inc",
+        "prev_rank": 56,
+        "curr_rank": 37,
+        "delta": 19
+      },
+      {
+        "country": "GB",
+        "name": "Higgsfield: AI Video and Image",
+        "developer": "Higgsfield, Inc.",
+        "prev_rank": 85,
+        "curr_rank": 69,
+        "delta": 16
+      },
+      {
+        "country": "GB",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 54,
+        "curr_rank": 40,
+        "delta": 14
+      },
+      {
+        "country": "GB",
+        "name": "Retake AI: Face & Photo Editor",
+        "developer": "CODEWAY TECHNOLOGIES - FZCO",
+        "prev_rank": 72,
+        "curr_rank": 61,
+        "delta": 11
+      },
+      {
+        "country": "GB",
+        "name": "PromoCut: AI Video Editor",
+        "developer": "PromoCut LLC",
+        "prev_rank": 75,
+        "curr_rank": 65,
+        "delta": 10
+      },
+      {
+        "country": "GB",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 84,
+        "curr_rank": 74,
+        "delta": 10
+      }
+    ],
+    "FR": [
+      {
+        "country": "FR",
+        "name": "Higgsfield: AI Video and Image",
+        "developer": "Higgsfield, Inc.",
+        "prev_rank": 89,
+        "curr_rank": 71,
+        "delta": 18
+      },
+      {
+        "country": "FR",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 49,
+        "curr_rank": 35,
+        "delta": 14
+      }
+    ],
+    "DE": [
+      {
+        "country": "DE",
+        "name": "ElevenLabs: AI Voice Generator",
+        "developer": "ElevenLabs, Inc.",
+        "prev_rank": 42,
+        "curr_rank": 26,
+        "delta": 16
+      },
+      {
+        "country": "DE",
+        "name": "Cantina: AI Video & Characters",
+        "developer": "Cantina, Inc",
+        "prev_rank": 87,
+        "curr_rank": 72,
+        "delta": 15
+      },
+      {
+        "country": "DE",
+        "name": "Pollo AI: KI-Video & KI-Bilder",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+        "prev_rank": 58,
+        "curr_rank": 45,
+        "delta": 13
+      },
+      {
+        "country": "DE",
+        "name": "Vids AI - Reels Video Editor",
+        "developer": "Viral Vision Ltd.",
+        "prev_rank": 73,
+        "curr_rank": 60,
         "delta": 13
       }
     ],
     "US": [
       {
         "country": "US",
-        "name": "AI Catch: AI Video Generator",
-        "developer": "Prominent Fortune PTE. LTD",
-        "prev_rank": 76,
-        "curr_rank": 42,
-        "delta": 34
-      },
-      {
-        "country": "US",
-        "name": "Esti: Aesthetic Photo Editor",
-        "developer": "Prequel Inc.",
-        "prev_rank": 53,
-        "curr_rank": 26,
-        "delta": 27
-      },
-      {
-        "country": "US",
-        "name": "Collage Maker - LiveCollage AI",
-        "developer": "VIDEO EDITOR PTE. LTD.",
-        "prev_rank": 100,
-        "curr_rank": 75,
-        "delta": 25
-      },
-      {
-        "country": "US",
-        "name": "GoPhoto:AI Photo & Video Maker",
-        "developer": "AIX Studio",
-        "prev_rank": 74,
-        "curr_rank": 52,
-        "delta": 22
-      },
-      {
-        "country": "US",
-        "name": "Prequel: Photo & Video Editor",
-        "developer": "Prequel Inc.",
-        "prev_rank": 70,
-        "curr_rank": 56,
-        "delta": 14
-      },
-      {
-        "country": "US",
-        "name": "Citrus 1 Tap Photo Enhancer AI",
-        "developer": "Wemagine.ai LLP",
-        "prev_rank": 94,
-        "curr_rank": 80,
-        "delta": 14
-      },
-      {
-        "country": "US",
-        "name": "PicCollage: Magic Photo Editor",
-        "developer": "Cardinal Blue",
-        "prev_rank": 50,
-        "curr_rank": 37,
-        "delta": 13
-      },
-      {
-        "country": "US",
-        "name": "AI Photo Video Editor, Enhance",
-        "developer": "COOL SUMMER LIMITED",
+        "name": "AI Photo Generator: ARTA",
+        "developer": "AIBY",
         "prev_rank": 67,
-        "curr_rank": 54,
-        "delta": 13
+        "curr_rank": 52,
+        "delta": 15
       },
       {
         "country": "US",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 23,
-        "curr_rank": 13,
-        "delta": 10
-      },
-      {
-        "country": "US",
-        "name": "Templify・AI Video & Reel Maker",
-        "developer": "Templify Media, Inc.",
-        "prev_rank": 43,
-        "curr_rank": 33,
-        "delta": 10
-      },
-      {
-        "country": "US",
-        "name": "Pollo AI: AI Video & Image",
-        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
-        "prev_rank": 97,
-        "curr_rank": 87,
-        "delta": 10
-      }
-    ],
-    "DE": [
-      {
-        "country": "DE",
-        "name": "FaceApp: Gesichtsbearbeitung",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 73,
-        "curr_rank": 44,
-        "delta": 29
-      },
-      {
-        "country": "DE",
-        "name": "Facetune: KI Foto Video Editor",
-        "developer": "Lightricks Ltd.",
-        "prev_rank": 66,
-        "curr_rank": 47,
-        "delta": 19
-      },
-      {
-        "country": "DE",
-        "name": "Mosaik+ Unschärfe Foto",
-        "developer": "Shiho Sadamizu",
-        "prev_rank": 81,
-        "curr_rank": 67,
-        "delta": 14
-      },
-      {
-        "country": "DE",
-        "name": "Mosaik&Gesicht verpixeln/blur",
-        "developer": "GIGABUBBLE INC.",
-        "prev_rank": 49,
-        "curr_rank": 38,
-        "delta": 11
-      }
-    ],
-    "JP": [
-      {
-        "country": "JP",
-        "name": "Animator: 写真が動く！AI動画メーカー",
-        "developer": "Shenzhen RenRenLian Technology Co., Ltd.",
-        "prev_rank": 79,
-        "curr_rank": 53,
-        "delta": 26
-      },
-      {
-        "country": "JP",
-        "name": "PixAI - Anime Art Generator",
-        "developer": "Dzhulija Belezhkova",
-        "prev_rank": 78,
+        "name": "Drma: AI Short Drama Maker",
+        "developer": "Video AI Generator",
+        "prev_rank": 69,
         "curr_rank": 56,
-        "delta": 22
-      },
-      {
-        "country": "JP",
-        "name": "Shots: Photo & Video Generator",
-        "developer": "DeePix AI",
-        "prev_rank": 25,
-        "curr_rank": 11,
-        "delta": 14
-      }
-    ],
-    "FR": [
-      {
-        "country": "FR",
-        "name": "Éditeur photo AI, Renforceur",
-        "developer": "COOL SUMMER LIMITED",
-        "prev_rank": 66,
-        "curr_rank": 42,
-        "delta": 24
-      },
-      {
-        "country": "FR",
-        "name": "FaceApp: Editor facial idéal",
-        "developer": "FaceApp Technology Limited",
-        "prev_rank": 77,
-        "curr_rank": 59,
-        "delta": 18
-      },
-      {
-        "country": "FR",
-        "name": "AI Catch: Générateur vidéo IA",
-        "developer": "Prominent Fortune PTE. LTD",
-        "prev_rank": 42,
-        "curr_rank": 29,
         "delta": 13
       },
       {
-        "country": "FR",
-        "name": "AirPlay Cast",
-        "developer": "Taro Aso",
-        "prev_rank": 88,
-        "curr_rank": 78,
-        "delta": 10
-      }
-    ],
-    "AU": [
-      {
-        "country": "AU",
-        "name": "Vids AI - Reels Video Editor",
-        "developer": "Viral Vision Ltd.",
-        "prev_rank": 81,
-        "curr_rank": 58,
-        "delta": 23
-      },
-      {
-        "country": "AU",
-        "name": "Facetune: Video & Photo Editor",
-        "developer": "Lightricks Ltd.",
-        "prev_rank": 39,
-        "curr_rank": 26,
-        "delta": 13
-      },
-      {
-        "country": "AU",
-        "name": "PromoCut: AI Video Editor",
-        "developer": "PromoCut LLC",
-        "prev_rank": 94,
-        "curr_rank": 82,
+        "country": "US",
+        "name": "DanceHit: AI Dance Generator",
+        "developer": "SCALEUP YAZILIM HIZMETLERI",
+        "prev_rank": 48,
+        "curr_rank": 36,
         "delta": 12
       },
       {
-        "country": "AU",
-        "name": "Cantina: AI Video & Characters",
-        "developer": "Cantina, Inc",
-        "prev_rank": 87,
-        "curr_rank": 76,
+        "country": "US",
+        "name": "Instories: AI Photo & Video",
+        "developer": "Ylee Studio LTD",
+        "prev_rank": 74,
+        "curr_rank": 62,
+        "delta": 12
+      },
+      {
+        "country": "US",
+        "name": "Glowify - AI Hairstyle Try On",
+        "developer": "Flarial Interactive",
+        "prev_rank": 93,
+        "curr_rank": 82,
         "delta": 11
       },
       {
-        "country": "AU",
-        "name": "Remini - AI Photo Editor",
-        "developer": "BENDING SPOONS OPERATIONS SPA",
-        "prev_rank": 100,
-        "curr_rank": 90,
+        "country": "US",
+        "name": "VideoGPT - AI Video Generator",
+        "developer": "ElevenThirteen LLC",
+        "prev_rank": 88,
+        "curr_rank": 78,
         "delta": 10
       }
     ],
     "ID": [
       {
         "country": "ID",
-        "name": "SNOW - AI Profile",
-        "developer": "SNOW Corporation",
-        "prev_rank": 80,
-        "curr_rank": 63,
-        "delta": 17
-      },
-      {
-        "country": "ID",
-        "name": "Kiva: AI Product Video & Ads",
-        "developer": "Artemis NovoCore Limited",
-        "prev_rank": 69,
-        "curr_rank": 54,
-        "delta": 15
-      },
-      {
-        "country": "ID",
-        "name": "Instories: AI Photo & Video",
-        "developer": "Ylee Studio LTD",
-        "prev_rank": 38,
-        "curr_rank": 28,
-        "delta": 10
-      },
-      {
-        "country": "ID",
-        "name": "Muse: Reels Video Editor",
-        "developer": "Bigrowth",
-        "prev_rank": 75,
-        "curr_rank": 65,
-        "delta": 10
-      }
-    ],
-    "GB": [
-      {
-        "country": "GB",
-        "name": "GoPhoto:AI Photo & Video Maker",
-        "developer": "AIX Studio",
-        "prev_rank": 87,
-        "curr_rank": 71,
-        "delta": 16
-      },
-      {
-        "country": "GB",
-        "name": "Facetune: Video & Photo Editor",
-        "developer": "Lightricks Ltd.",
-        "prev_rank": 44,
-        "curr_rank": 32,
-        "delta": 12
-      },
-      {
-        "country": "GB",
-        "name": "Airbrush: Face Photo Editor",
-        "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
-        "prev_rank": 65,
-        "curr_rank": 53,
-        "delta": 12
-      },
-      {
-        "country": "GB",
-        "name": "Photoroom: AI Photo & Video",
-        "developer": "Photoroom",
-        "prev_rank": 88,
-        "curr_rank": 76,
-        "delta": 12
-      },
-      {
-        "country": "GB",
-        "name": "Runway: AI Image & Video",
-        "developer": "runwayml",
-        "prev_rank": 80,
-        "curr_rank": 69,
+        "name": "Empose: Aesthetic Poses",
+        "developer": "Hakan Bayindir",
+        "prev_rank": 72,
+        "curr_rank": 61,
         "delta": 11
-      },
-      {
-        "country": "GB",
-        "name": "FaceAlly: AI Baby & Age Editor",
-        "developer": "Chengdu Dance Elephant Technology Co., LTD.",
-        "prev_rank": 32,
-        "curr_rank": 22,
-        "delta": 10
-      }
-    ],
-    "IN": [
-      {
-        "country": "IN",
-        "name": "Cantina: AI Video & Characters",
-        "developer": "Cantina, Inc",
-        "prev_rank": 74,
-        "curr_rank": 59,
-        "delta": 15
-      },
-      {
-        "country": "IN",
-        "name": "AirPlay Cast",
-        "developer": "Taro Aso",
-        "prev_rank": 85,
-        "curr_rank": 72,
-        "delta": 13
-      },
-      {
-        "country": "IN",
-        "name": "B612 AI Photo&Video Editor",
-        "developer": "SNOW Corporation",
-        "prev_rank": 61,
-        "curr_rank": 49,
-        "delta": 12
       }
     ]
   },
@@ -745,27 +553,27 @@
     {
       "type": "trending",
       "icon": "🔥",
-      "text": "Remini - Realçador de Fotos IA leads with +38 jump in BR"
+      "text": "Retake AI Face & Selfie Editor leads with +27 jump in AU"
     },
     {
       "type": "market",
       "icon": "🌍",
-      "text": "US has 11 rising apps - highest activity today"
+      "text": "AU has 7 rising apps - highest activity today"
     },
     {
       "type": "app-note",
       "icon": "📱",
-      "text": "AI Catch apps trending with 2 variants rising"
+      "text": "Vids AI apps trending with 2 variants rising"
     },
     {
       "type": "trending",
       "icon": "🚀",
-      "text": "GoPhoto:AI Photo & Video Maker rising in 2 markets: US, GB"
+      "text": "ElevenLabs: AI Voice Generator rising in 4 markets: BR, DE, GB, FR"
     }
   ],
   "meta": {
-    "prev_date": "2026-12-31",
-    "curr_date": "2027-01-01",
+    "prev_date": "2027-01-01",
+    "curr_date": "2027-01-02",
     "days": 1
   }
 }
